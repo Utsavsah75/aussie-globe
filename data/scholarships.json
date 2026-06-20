@@ -1,0 +1,246 @@
+{
+  "australia": {
+  "hero": {
+    "heading": "Scholarships in Australia",
+    "colorText": "", 
+    "breadcrumb": [
+      { "label": "Scholarships", "href": "/scholarships" },
+      { "label": "Scholarships in Australia", "href": "/scholarships/australia" }
+    ],
+    "description": "Australia offers many scholarships for international students — funded by the government, universities, and private institutions. These scholarships may cover tuition fees, living allowances, travel costs, and other expenses.",
+    "image": "/images/flag/australia.png",
+    "redCTA": { "show": true, "text": "Start My Application", "href": "/contact#location" },
+    "outlineCTA": { "show": true, "text": "Book Consultation", "href": "/contact" }
+  },
+ "sections": [
+  {
+    "title": "Overview",
+    "content": [
+      "Australia offers a wide range of scholarships for international students, funded by the government, universities, and private institutions. These scholarships support academic excellence, leadership development, and cultural exchange. They help cover tuition fees, living allowances, travel costs, and health insurance. Many scholarships also provide research opportunities, professional development programs, and networking with global academic communities, giving students financial support as well as experiential benefits during their study in Australia."
+    ]
+  },
+  {
+    "title": "Notable Scholarships",
+    "type": "table",
+    "columns": ["Scholarship Name", "Type / Level", "Benefit Summary"],
+    "rows": [
+      {
+        "Scholarship Name": "Australia Awards Scholarships",
+        "Description": "Government‑funded scholarship for eligible international students from developing countries, promoting sustainable development and international engagement.",
+        "Link": "<a href=\"https://www.dfat.gov.au/people-to-people/australia-awards\" class=\"text-blue-600 underline\">Official</a>",
+        "Level": "Undergraduate / Postgraduate",
+        "Benefit": "Full tuition, return airfare, living allowance, OSHC health cover, and leadership development programs."
+      },
+      {
+        "Scholarship Name": "Melbourne International Undergraduate Scholarship",
+        "Description": "Merit‑based scholarship for academically outstanding international undergraduates at the University of Melbourne.",
+        "Level": "Undergraduate",
+        "Benefit": "25% tuition fee remission for the full duration of the program."
+      },
+      {
+        "Scholarship Name": "University of Sydney International Scholarships",
+        "Description": "Scholarships for high-achieving international students enrolling in undergraduate or postgraduate coursework programs.",
+        "Level": "Undergraduate / Postgraduate",
+        "Benefit": "Up to 50% tuition coverage and additional stipends for exceptional candidates."
+      },
+      {
+        "Scholarship Name": "Adelaide Graduate Research Scholarships",
+        "Description": "Scholarships supporting international students pursuing research higher degrees, fostering innovation and advanced research skills.",
+        "Level": "Postgraduate Research",
+        "Benefit": "Full tuition coverage plus living allowance and access to research training support."
+      }
+    ]
+  },
+  {
+    "title": "Eligibility & Application Guidelines",
+    "content": [
+      "Applicants must demonstrate strong academic merit and English language proficiency. Undergraduate scholarships typically require top-ranked high school results, while postgraduate applicants need distinguished academic records.",
+      "Government scholarships, such as Australia Awards, have country-specific eligibility. Students should verify if their country is eligible under the respective scheme.",
+      "Application procedures generally include submission of academic transcripts, IELTS/TOEFL scores, a confirmed university offer, a statement of purpose, recommendation letters, and any additional documentation requested by the scholarship. Meeting deadlines and providing complete documentation is essential for consideration."
+    ]
+  }
+]
+
+},
+
+  "canada": {
+    "hero": {
+      "heading": "Scholarships in Canada",
+      "breadcrumb": [
+      { "label": "Scholarships", "href": "/scholarships" },
+      { "label": "Scholarships in Canada", "href": "/scholarships/canada" }
+    ],
+      "image": "/images/flag/canada.png"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Canada offers a wide range of scholarships for international students — from fully‑funded PhD fellowships to undergraduate merit scholarships. The system attracts global talent through generous funding and research support. "
+        ]
+      },
+      {
+        "title": "Notable Scholarships",
+        "type": "table",
+        "columns": ["Scholarship Name", "Type / Level", "Benefit Summary"],
+        "rows": [
+          {
+            "Scholarship Name": "Vanier Canada Graduate Scholarships (Vanier CGS)",
+            "Description": "Prestigious three‑year doctoral scholarship awarded to high‑achieving doctoral candidates (any nationality).",
+            "Level": "PhD",
+            "Benefit": "$50,000 CAD/year for 3 years. "
+          },
+          {
+            "Scholarship Name": "Lester B. Pearson International Scholarship (University of Toronto)",
+            "Description": "Undergraduate scholarship for outstanding international students at U of T.",
+            "Level": "Undergraduate",
+            "Benefit": "Covers tuition, books, incidental fees, and residence support. "
+          }
+        ]
+      },
+      {
+        "title": "Eligibility & Application Guidelines",
+        "content": [
+          "For graduate‑level scholarships like Vanier CGS, applicants must demonstrate research excellence, leadership skills, and be nominated by a Canadian university. ",
+          "Undergraduate merit scholarships often require exceptional academic records, extracurricular achievements, and strong reference letters. Students must apply to the university and scholarship before deadlines.",
+          "International students should verify visa requirements, proof of funds, and English/French language proficiency depending on the province and university."
+        ]
+      }
+    ]
+  },
+
+  "united-kingdom": {
+    "hero": {
+      "heading": "Scholarships in United Kingdom",
+      "breadcrumb": [
+      { "label": "Scholarships", "href": "/scholarships" },
+      { "label": "Scholarships in UK", "href": "/scholarships/uk" }
+    ],
+      "image": "/images/flag/uk.png"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The UK remains a top destination for international students because of renowned universities, flexible courses, and generous scholarship programmes that support study expenses. "
+        ]
+      },
+      {
+        "title": "Notable Scholarships",
+        "type": "table",
+        "columns": ["Scholarship Name", "Type / Level", "Benefit Summary"],
+        "rows": [
+          {
+            "Scholarship Name": "Chevening Scholarships",
+            "Description": "UK government’s global scholarship programme for outstanding students worldwide to pursue 1‑year master’s degrees in the UK.",
+            "Level": "Master’s",
+            "Benefit": "Full tuition, living allowance, travel costs, visas/fees covered. "
+          }
+        ]
+      },
+      {
+        "title": "Eligibility & Application Guidelines",
+        "content": [
+          "Applicants must have a bachelor’s degree (generally with upper second-class honours), at least two years of work experience (or 2,800 working hours), and meet English language requirements. ",
+          "Applications are submitted online once per year; shortlisting includes academic merit, leadership potential, and clarity of goals. Prepare statement of purpose, references, previous transcripts, and work history.",
+          "Once awarded, recipients must comply with scholarship terms including course attendance, performance, and possible return obligations (depending on nationality)."
+        ]
+      }
+    ]
+  },
+
+  "new-zealand": {
+    "hero": {
+      "heading": "Scholarships in New Zealand",
+      "breadcrumb": [
+      { "label": "Scholarships", "href": "/scholarships" },
+      { "label": "Scholarships in New Zealand", "href": "/scholarships/new-zealand" }
+    ],
+      "image": "/images/flag/newzealand.png"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "New Zealand offers government and university scholarships for international students to support undergraduate, postgraduate, and research studies. Scholarships typically cover tuition, living costs, and travel expenses."
+        ]
+      },
+      {
+        "title": "Notable Scholarships",
+        "type": "table",
+        "columns": ["Scholarship Name", "Type / Level", "Benefit Summary"],
+        "rows": [
+          {
+            "Scholarship Name": "New Zealand International Scholarships",
+            "Description": "Funded by the New Zealand government for eligible international students from developing countries.",
+            "Level": "Undergraduate / Postgraduate",
+            "Benefit": "Full tuition fees, travel allowance, health insurance, and living allowance.",
+            "Link": "<a href='https://www.mfat.govt.nz/en/aid-and-development/new-zealand-scholarships/' class='text-blue-600 underline'>Official</a>"
+          },
+          {
+            "Scholarship Name": "University of Auckland International Student Excellence Scholarship",
+            "Description": "Merit-based scholarship for top international students enrolling in undergraduate and postgraduate programs.",
+            "Level": "Undergraduate / Postgraduate",
+            "Benefit": "Partial tuition coverage based on academic merit."
+          }
+        ]
+      },
+      {
+        "title": "Eligibility & Application Guidelines",
+        "content": [
+          "Applicants must meet academic excellence criteria and demonstrate English proficiency (IELTS/TOEFL).",
+          "Check eligibility based on your nationality and intended course of study.",
+          "Applications usually require academic transcripts, recommendation letters, and a personal statement. Deadlines vary per scholarship."
+        ]
+      }
+    ]
+  },
+
+  "usa": {
+    "hero": {
+      "heading": "Scholarships in USA",
+      "breadcrumb": [
+      { "label": "Scholarships", "href": "/scholarships" },
+      { "label": "Scholarships in USA", "href": "/scholarships/usa" }
+    ],
+      "image": "/images/flag/usa.png"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The United States provides extensive scholarship opportunities for international students, covering undergraduates, graduates, and research-based programs. These include government, university, and private-funded scholarships."
+        ]
+      },
+      {
+        "title": "Notable Scholarships",
+        "type": "table",
+        "columns": ["Scholarship Name", "Type / Level", "Benefit Summary"],
+        "rows": [
+          {
+            "Scholarship Name": "Fulbright Foreign Student Program",
+            "Description": "Fully-funded scholarships for graduate students, young professionals, and artists to study in the U.S.",
+            "Level": "Master’s / PhD",
+            "Benefit": "Full tuition, living stipend, travel costs, and health insurance.",
+            "Link": "<a href='https://foreign.fulbrightonline.org/' class='text-blue-600 underline'>Official</a>"
+          },
+          {
+            "Scholarship Name": "Stanford University Knight-Hennessy Scholars",
+            "Description": "Scholarship program for high-achieving graduate students across all disciplines at Stanford University.",
+            "Level": "Graduate",
+            "Benefit": "Full tuition, living stipend, mentorship, and leadership training."
+          }
+        ]
+      },
+      {
+        "title": "Eligibility & Application Guidelines",
+        "content": [
+          "Applicants must demonstrate academic excellence, leadership, and English proficiency (TOEFL/IELTS).",
+          "Most programs require recommendation letters, academic transcripts, and a detailed personal statement.",
+          "Check individual scholarship websites for deadlines, eligibility, and country-specific conditions."
+        ]
+      }
+    ]
+  }
+}
+

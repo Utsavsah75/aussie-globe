@@ -1,0 +1,1051 @@
+{
+  "steps": [
+    {
+      "number": 1,
+      "title": "Free Consultation",
+      "description": "Discuss your goals and options with our experts"
+    },
+    {
+      "number": 2,
+      "title": "Personalized Plan",
+      "description": "Get a customized study and visa strategy"
+    },
+    {
+      "number": 3,
+      "title": "Application Support",
+      "description": "We handle your applications and documentation"
+    },
+    {
+      "number": 4,
+      "title": "Visa Success",
+      "description": "Achieve your dreams of studying abroad"
+    }
+  ],
+  "offices": [
+    {
+      "city": "Sydney Office",
+      "phoneNumbers": ["028 592 4713", "040 257 5591"],
+      "img": "/australia-flag.svg",
+      "address": "Suite 604, Level 6 / 379-383 Pitt Street, Fayworth House, Sydney NSW 2000 Australia",
+      "email": "info@aussieglobe.com.au"
+    },
+    {
+      "city": "Rockdale Office",
+      "phoneNumbers": ["028 958 9089", "040 118 8281"],
+      "img": "/australia-flag.svg",
+      "address": "12/10 King St Rockdale NSW 2216 Australia",
+      "email": "info@aussieglobe.com.au"
+    },
+    {
+      "city": "Canberra Office",
+      "phoneNumbers": ["026 156 2625", "040 229 0760"],
+      "img": "/australia-flag.svg",
+      "address": "9 / 7 Beissel Street, Belconnen, ACT 2617, Australia",
+      "email": "info@aussieglobe.com.au"
+    },
+    {
+      "city": "Kathmandu Office, Nepal",
+      "phoneNumbers": ["+977-1-4490101", "98510 89751"],
+      "img": "/nepal-flag.svg",
+      "address": "Mid Baneshwor, Kathmandu (Near Global College of Management)",
+      "email": "info@aussieglobe.com.au"
+    }
+  ],
+  "services": [
+    {
+      "icon": "/icons/university.svg",
+      "title": "Education Counselling",
+      "description": "Our education counsellors understand your goals and provide tailored study and career guidance.",
+      "button": "Get Counselling",
+      "href": "/services/international-education-counselling"
+    },
+    {
+      "icon": "/icons/copy.svg",
+      "title": "Application Process",
+      "description": "We assist you in shortlisting institutions and submitting applications to the programs you’re eligible for.",
+      "button": "Start Application",
+      "href": "/services/university-application-process"
+    },
+    {
+      "icon": "/icons/success.svg",
+      "title": "Scholarship Guidance",
+      "description": "Find and apply to scholarships across partner institutions with guidance from our consultants.",
+      "button": "Explore Scholarships",
+      "href": "/scholarships/australia"
+    },
+    {
+      "icon": "/icons/plane.svg",
+      "title": "Test Preparation",
+      "description": "Our education experts understand your goals and provide tailored study guidance to prepare for your tests.",
+      "button": "Apply for Visa",
+      "href": "/english-coaching/ielts/"
+    },
+    {
+      "icon": "/icons/health.svg",
+      "title": "Student Health Insurance",
+      "description": "We help you select the best health cover policies to ensure you’re fully protected while studying abroad.",
+      "button": "Get Health Cover",
+      "href": "/health-insurance-for-students/health-insurance-australia/"
+    },
+    {
+      "icon": "/icons/copy.svg",
+      "title": "Student Accommodation",
+      "description": "Plan cost-effective, secure, and convenient housing options using one of the world's largest student accommodation portals.",
+      "button": "Find Accommodation",
+      "href": "/services/student-accommodation"
+    }
+  ],
+  "featureList": [
+    "Guidance on university and course selection",
+    "Scholarship opportunities and advice",
+    "Visa support and document assistance",
+    "Step-by-step guidance for study abroad",
+    "Advice from experienced education consultants"
+  ],
+  "WhyChooseList": [
+    "Free consultation with education experts",
+    "Guidance for university admissions",
+    "Tailored visa support services",
+    "Assistance with documentation and SOPs",
+    "Expert counseling for course selection",
+    "Ongoing support throughout your journey"
+  ],
+  "testimonialsData": [
+    {
+      "profileImage": "/images/testimonial/bimala.png",
+      "reviewText": "I am truly grateful to Aussi Global and especially to Chintan Dai for all the incredible support they gave me throughout my journey. During some of the hardest times in my life, they stood by me not just as consultants, but as family.",
+      "userName": "Bimala Poudel",
+      "userRole": "Google Review",
+      "branch": "Sydney",
+      "rating": 5
+    },
+    {
+      "profileImage": "/images/testimonial/mina.png",
+      "reviewText": "A big thank you to Aussieglobe Education and Migration. Even though our situation was very risky, they put in their full effort and made the whole process smooth and easy step by step. Finally our visa got approved today.",
+      "userName": "Mina Thapa",
+      "userRole": "Google Review",
+      "branch": "Sydney",
+      "rating": 5
+    },
+    {
+      "profileImage": "/images/testimonial/babita.png",
+      "reviewText": "I am very grateful for the service and advice from Chintan Sir. He is truly the best. He gives honest, clear, and straightforward suggestions that really help me understand everything. I highly recommend him to anyone looking for the right guidance.",
+      "userName": "Babita Gauchan",
+      "userRole": "Google Review",
+      "branch": "Sydney",
+      "rating": 5
+    },
+    {
+      "profileImage": "/images/testimonial/mohit.png",
+      "reviewText": "Aussieglobe has been with me since 2020, guiding me through every step of my visa journey. Their expertise and care are unmatched. My recent visa approval in 2025 was smooth and stress-free. Truly a top-notch service I would highly recommend to everyone!.",
+      "userName": "Mohit Thapa",
+      "userRole": "Google Review",
+      "branch": "Rockdale",
+      "rating": 5
+    },
+    {
+      "profileImage": "/images/testimonial/samina.png",
+      "reviewText": "Special thanks to Aussieglobe Education and Migration team for their dedication, personal approach and guidiance throughout visa process with clarity. I would definitely recommend Aussieglobe consultancy to anyone seeking reliable and trustworthy service.",
+      "userName": "Samina Shrestha",
+      "userRole": "Google Review",
+      "branch": "Rockdale",
+      "rating": 5
+    },
+    {
+      "profileImage": "/images/testimonial/manika.png",
+      "reviewText": "AussieGlobe Education and Migration made my journey to Australia stress-free and smooth .They guided me through every step with care and professionalism. Their team was always available, answered all my questions, and truly cared about my success.",
+      "userName": "Manika Paudel",
+      "userRole": "Google Review",
+      "branch": "Rockdale",
+      "rating": 5
+    }
+  ],
+  "videos": [
+    {
+      "src": "/videos/sabin.mp4",
+      "title": "Mr. Sabin",
+      "desc": "Success story to Australia",
+      "link": "https://www.tiktok.com/@aussieglobeeducation_/video/7287476396883037442"
+      
+    },
+    {
+      "src": "/videos/rejina.mp4",
+      "title": "Ms. Rejina",
+      "desc": "Visa to Canada granted",
+      "link": "https://www.tiktok.com/@aussieglobeeducation_/video/7267075189433765128"
+      
+    },
+    {
+      "src": "/videos/manish.mp4",
+      "title": "Mr. Manish Baral",
+      "desc": "Visa granted to study in Canada",
+      "link": "https://www.tiktok.com/@aussieglobeeducation_/video/7256319327765417218"
+    },
+    {
+      "src": "/videos/rajkumar.mp4",
+      "title": "Mr. Rajkumar",
+      "desc": "Success story to Australia",
+      "link": "https://www.tiktok.com/@aussieglobeeducation_/video/7252298895009697026"
+    },
+    {
+      "src": "/videos/rik.mp4",
+      "title": "Rik Neupane",
+      "desc": "Student Visa to Australia granted",
+      "link": "https://www.tiktok.com/@aussieglobeeducation_/video/7221124414186720514"
+    },
+    {
+      "src": "/videos/pragya.mp4",
+      "title": "Pragya Parajuli",
+      "desc": "Student Visa to Australia granted",
+      "link": "https://www.tiktok.com/@aussieglobeeducation_/video/7218503500391632130"
+    }
+  ],
+  "benefits": [
+    {
+      "icon": "/icons/affordable.svg",
+      "title": "Affordable & Competitive",
+      "description": "Quality guidance without breaking your budget."
+    },
+    {
+      "icon": "/icons/success.svg",
+      "title": "Thousands of Successes",
+      "description": "Helping students achieve visas and study goals every year."
+    },
+    {
+      "icon": "/icons/tailored.svg",
+      "title": "Tailored Migration Plans",
+      "description": "Personalised plans for your study and career path."
+    },
+    {
+      "icon": "/icons/support.svg",
+      "title": "Responsive Support Team",
+      "description": "Always available to guide you at every step."
+    },
+    {
+      "icon": "/icons/fast.svg",
+      "title": "Faster Visa Processing",
+      "description": "Speedy applications with fewer delays."
+    },
+    {
+      "icon": "/icons/error-free.svg",
+      "title": "Error-Free Applications",
+      "description": "Applications reviewed carefully to avoid mistakes."
+    }
+  ],
+  "navItems": [
+    {
+      "title": "About Us",
+      "link": "/about-us",
+      "submenu": []
+    },
+    {
+      "title": "Services",
+      "link": "/services",
+      "submenu": [
+        {
+          "title": "International Education Counselling",
+          "link": "/services/international-education-counselling"
+        },
+        {
+          "title": "University Application Process",
+          "link": "/services/university-application-process"
+        },
+        {
+          "title": "International Student Visa Guidance",
+          "link": "/services/international-student-visa-guidance"
+        },
+        {
+          "title": "University Scholarships Guidance",
+          "link": "/services/university-scholarships-guidance"
+        },
+        {
+          "title": "Student Accomodation",
+          "link": "/services/student-accommodation"
+        }
+      ]
+    },
+    {
+      "title": "Study Abroad",
+      "link": "/study-abroad",
+      "submenu": [
+        {
+          "title": "Study in Australia",
+          "link": "/study-abroad/study-in-australia"
+        },
+        {
+          "title": "Study in Canada",
+          "link": "/study-abroad/study-in-canada"
+        },
+        {
+          "title": "Study in Ireland",
+          "link": "/study-abroad/study-in-ireland"
+        },
+        {
+          "title": "Study in New Zealand",
+          "link": "/study-abroad/study-in-new-zealand"
+        },
+        {
+          "title": "Study in UK",
+          "link": "/study-abroad/study-in-uk"
+        },
+        {
+          "title": "Study in USA",
+          "link": "/study-abroad/study-in-usa"
+        },
+        {
+          "title": "Study in Malaysia",
+          "link": "/study-abroad/study-in-malaysia"
+        },
+        {
+          "title": "Study in Indonesia",
+          "link": "/study-abroad/study-in-indonesia"
+        },
+        {
+          "title": "Study in UAE",
+          "link": "/study-abroad/study-in-uae"
+        },
+        {
+          "title": "Study in Thailand",
+          "link": "/study-abroad/study-in-thailand"
+        },
+        {
+          "title": "Study in Singapore",
+          "link": "/study-abroad/study-in-singapore"
+        }
+      ]
+    },
+    {
+      "title": "English Coaching",
+      "link": "/english-coaching",
+      "submenu": [
+        {
+          "title": "IELTS",
+          "link": "/english-coaching/ielts"
+        },
+        {
+          "title": "TOEFL",
+          "link": "/english-coaching/toefl"
+        },
+        {
+          "title": "PTE",
+          "link": "/english-coaching/pte"
+        },
+        {
+          "title": "SAT",
+          "link": "/english-coaching/sat"
+        },
+        {
+          "title": "OET",
+          "link": "/english-coaching/oet"
+        }
+      ]
+    },
+    {
+      "title": "Scholarships",
+      "link": "/scholarships",
+      "submenu": [
+        {
+          "title": "Scholarships in Australia",
+          "link": "/scholarships/scholarships-in-australia"
+        },
+        {
+          "title": "Scholarships in New Zealand",
+          "link": "/scholarships/scholarships-in-new-zealand"
+        },
+        {
+          "title": "Scholarships in Canada",
+          "link": "/scholarships/scholarships-in-canada"
+        },
+        {
+          "title": "Scholarships in USA",
+          "link": "/scholarships/scholarships-in-usa"
+        },
+        {
+          "title": "Scholarships in United Kingdom",
+          "link": "/scholarships/scholarships-in-uk"
+        }
+      ]
+    },
+    {
+      "title": "Resources",
+      "link": "",
+      "submenu": [
+        {
+          "title": "Blogs",
+          "link": "/blogs"
+        },
+                {
+          "title": "Health Insurance for Students",
+          "link": "/health-insurance-for-students",
+          "submenu": [
+            {
+              "title": "Health Insurance in Australia",
+              "link": "/health-insurance-for-students/health-insurance-australia"
+            },
+            {
+              "title": "Health Insurance in Canada",
+              "link": "/health-insurance-for-students/health-insurance-canada"
+            },
+            {
+              "title": "Health Insurance in USA",
+              "link": "/health-insurance-for-students/health-insurance-usa"
+            },
+            {
+              "title": "Health Insurance in UK",
+              "link": "/health-insurance-for-students/health-insurance-uk"
+            },
+            {
+              "title": "Health Insurance in New Zealand",
+              "link": "/health-insurance-for-students/health-insurance-newzealand"
+            }
+          ]
+        },
+        {
+          "title": "Frequently Asked Questions",
+          "link": "/faqs",
+          "submenu": [
+            {
+              "title": "General FAQ's",
+              "link": "/faqs/general"
+            },
+            {
+              "title": "Study in Australia FAQ's",
+              "link": "/faqs/australia"
+            },
+            {
+              "title": "Study in Canada FAQ's",
+              "link": "/faqs/canada"
+            },
+            {
+              "title": "Study in Ireland FAQ's",
+              "link": "/faqs/ireland"
+            },
+            {
+              "title": "Study in New Zealand FAQ's",
+              "link": "/faqs/new-zealand"
+            },
+            {
+              "title": "Study in UK FAQ's",
+              "link": "/faqs/uk"
+            },
+            {
+              "title": "Study in USA FAQ's",
+              "link": "/faqs/usa"
+            }
+          ]
+        }        
+      ]
+    },
+    {
+      "title": "Contact Us",
+      "link": "/contact",
+      "submenu": []
+    }
+  ],
+  "locations": [
+    {
+      "name": "Sydney, City",
+      "phone": "028 592 4713",
+      "mobile": "040 257 5591"
+    },
+    {
+      "name": "Rockdale, Sydney",
+      "phone": "028 958 9089",
+      "mobile": "040 118 8281"
+    },
+    {
+      "name": "Canberra, ACT",
+      "phone": "026 156 2625",
+      "mobile": "040 229 0760"
+    },
+    {
+      "name": "Kathmandu, Nepal",
+      "phone": "+977-1-4490101 / +977-1-4490102",
+      "mobile": "98510 89751"
+    }
+  ],
+  "footerSections": [
+    {
+      "title": "About AussieGlobe",
+      "submenu": [
+        {
+          "title": "Who We Are",
+          "link": "/about-us"
+        },
+        {
+          "title": "Contact Us",
+          "link": "/contact"
+        }
+      ]
+    },
+    {
+      "title": "Services",
+      "submenu": [
+        {
+          "title": "International Education Counselling",
+          "link": "/services/international-education-counselling"
+        },
+        {
+          "title": "Student Accommodation",
+          "link": "/services/student-accommodation"
+        },
+        {
+          "title": "Student Visa Guidance",
+          "link": "/services/student-visa-guidance"
+        },
+        {
+          "title": "University Scholarships Guidance",
+          "link": "/services/scholarships-guidance"
+        }
+      ]
+    },
+    {
+      "title": "Study Abroad",
+      "submenu": [
+        {
+          "title": "Study in Australia",
+          "link": "/study-abroad/study-in-australia"
+        },
+        {
+          "title": "Study in Canada",
+          "link": "/study-abroad/study-in-canada"
+        },
+        {
+          "title": "Study in UK",
+          "link": "/study-abroad/study-in-uk"
+        },
+        {
+          "title": "Study in USA",
+          "link": "/study-abroad/study-in-usa"
+        }
+      ]
+    }
+  ],
+  "advisors": [
+    {
+      "quote": "Our mission is to simplify your migration journey and achieve the best outcome for you.",
+      "name": "Chintan Dhungel",
+      "designation": "Migration Specialist",
+      "registrationNumber": "N/A",
+      "socialLinks": {
+        "facebook": "https://facebook.com/janesmith",
+        "email": "mailto:jane@example.com",
+        "phone": "tel:+987654321",
+        "website": "https://janesmith.com"
+      },
+      "image": "/images/chinta-dhungel.png"
+    },
+    {
+      "quote": "Your goals are our priority. Let's make your Australian dream a reality.",
+      "name": "Chintan Dhungel",
+      "designation": "Migration Specialist",
+      "registrationNumber": "N/A",
+      "socialLinks": {
+        "facebook": "https://facebook.com/robertjohnson",
+        "email": "mailto:robert@example.com",
+        "phone": "tel:+192837465",
+        "website": "https://robertjohnson.com"
+      },
+      "image": "/images/chinta-dhungel.png"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Chintan Dhungel",
+      "role": "Founder - MARA Agent",
+      "bio": "He is known for expert knowledge, attention to detail, and clear communication. With a client-focused and empathetic approach, Chintan provides tailored advice and ensures a smooth, stress-free migration journey.",
+      "img": "/images/testimonial/img1.jpg"
+    },
+    {
+      "name": "Jaden Smith",
+      "role": "Co-Founder",
+      "bio": "Jaden focuses on strategic growth and client success, ensuring high-quality service and support across all operations.",
+      "img": "/images/testimonial/img2.jpg"
+    },
+    {
+      "name": "Sophia Lee",
+      "role": "Co-Founder",
+      "bio": "Sophia ensures operational excellence and client satisfaction with a data-driven approach.",
+      "img": "/images/testimonial/img3.jpg"
+    }
+  ],
+  "blogs": [
+    {
+      "id": 1,
+      "date": "2025-11-20",
+      "duration": "6 min read",
+      "heading": "Navigating Australia’s Skilled Migration Pathways",
+      "description": "A practical guide for international professionals exploring skilled migration options in Australia, including visas, requirements, and tips for success.",
+      "author": {
+        "name": "Chintan Dhungel",
+        "avatar": "/images/chinta-dhungel.png",
+        "testimonial": "Ethan’s expertise in migration law has guided hundreds of skilled professionals toward successful relocation."
+      },
+      "authorImage": "/images/testimonial/img2.jpg",
+      "tags": ["Skilled Visa", "Work Opportunities"],
+      "coverImage": "/images/blog.svg",
+      "sections": [
+        {
+          "id": 1,
+          "title": "Overview of Skilled Migration",
+          "content": [
+            "Australia offers multiple skilled migration options for qualified professionals, catering to diverse occupations and experience levels.",
+            "Understanding eligibility criteria, points systems, and visa categories is essential to streamline the application process.",
+            "Proactive planning and preparation can significantly improve your chances of approval."
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Choosing the Right Visa",
+          "content": [
+            "The General Skilled Migration (GSM) program is popular among professionals in high-demand occupations.",
+            "Temporary and permanent visas offer different benefits, and choosing the correct pathway depends on personal circumstances and career goals.",
+            "Applicants should carefully assess occupation lists, nomination requirements, and regional incentives."
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Maximizing Points and Eligibility",
+          "content": [
+            "Points are awarded based on age, English proficiency, work experience, and educational qualifications.",
+            "Strategic planning, such as pursuing recognized qualifications or gaining relevant work experience, can improve point scores.",
+            "Professional migration agents can provide tailored advice to ensure compliance and maximize success."
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Conclusion",
+          "content": [
+            "Australia remains an attractive destination for skilled professionals seeking career growth and lifestyle opportunities.",
+            "Understanding the migration pathways and requirements is critical for a smooth application process.",
+            "With proper guidance and planning, aspiring migrants can achieve successful relocation and professional advancement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "date": "2025-11-22",
+      "duration": "4 min read",
+      "heading": "Top Australian Cities for International Students",
+      "description": "Discover the best cities for studying in Australia, including lifestyle, education quality, and career prospects after graduation.",
+      "author": {
+        "name": "Chintan Dhungel",
+        "avatar": "/images/chinta-dhungel.png",
+        "testimonial": "Lila has guided students worldwide in selecting cities and institutions that align with their academic and career aspirations."
+      },
+      "authorImage": "/images/testimonial/img3.jpg",
+      "tags": ["Student Life", "Cities"],
+      "coverImage": "/images/blog2.svg",
+      "sections": [
+        {
+          "id": 1,
+          "title": "Why Location Matters",
+          "content": [
+            "City selection affects living costs, cultural experience, and access to work opportunities.",
+            "Students should consider factors such as public transport, safety, and lifestyle when choosing a city.",
+            "Proximity to industry hubs can enhance internship and employment prospects."
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Top Cities for Students",
+          "content": [
+            "Sydney offers world-class universities and vibrant multicultural communities but has higher living costs.",
+            "Melbourne is known for its creative culture, student-friendly infrastructure, and strong job market.",
+            "Brisbane and Perth provide more affordable living with growing opportunities in technology and healthcare sectors."
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Balancing Study and Lifestyle",
+          "content": [
+            "International students should explore cultural events, outdoor activities, and networking opportunities in their city.",
+            "Maintaining work-study balance is critical for both academic success and personal well-being.",
+            "Choosing a city that matches lifestyle preferences can improve overall student satisfaction."
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Conclusion",
+          "content": [
+            "Selecting the right city is as important as choosing a university or course.",
+            "Students should weigh education quality, affordability, and lifestyle to make informed decisions.",
+            "With the right environment, students can thrive academically while enjoying an enriching Australian experience."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "date": "2025-11-24",
+      "duration": "5 min read",
+      "heading": "Mastering Australia’s Post-Study Work Options",
+      "description": "A detailed guide for international graduates on navigating post-study work visas, career planning, and building professional networks in Australia.",
+      "author": {
+        "name": "Chintan Dhungel",
+        "avatar": "/images/chinta-dhungel.png",
+        "testimonial": "Noah specializes in helping international graduates transition seamlessly into Australia’s workforce and career pathways."
+      },
+      "authorImage": "/images/testimonial/img4.jpg",
+      "tags": ["Career", "International Graduates"],
+      "coverImage": "/images/blog3.svg",
+      "sections": [
+        {
+          "id": 1,
+          "title": "Introduction",
+          "content": [
+            "Australia offers international graduates structured pathways to gain valuable work experience after completing their studies.",
+            "Understanding post-study work visa options is essential to align career ambitions with immigration requirements.",
+            "These pathways enable graduates to contribute meaningfully to Australia’s economy while developing professional skills."
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Post-Study Work Visa Options",
+          "content": [
+            "The Temporary Graduate Visa (subclass 485) allows eligible graduates to work in Australia for 18 months to 4 years depending on their qualifications.",
+            "Graduates in high-demand fields like STEM may qualify for longer durations and additional benefits.",
+            "Applicants must satisfy English language proficiency, health requirements, and qualification recognition standards."
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Building a Career",
+          "content": [
+            "Networking through internships, industry events, and online platforms is key to professional growth.",
+            "Understanding local work culture, expectations, and employment laws enhances integration and career advancement.",
+            "Graduates should target high-demand sectors such as healthcare, IT, engineering, and finance to maximize opportunities."
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Tips for Success",
+          "content": [
+            "Plan early by reviewing visa eligibility and career options before graduation.",
+            "Seek guidance from career counselors, mentors, and alumni networks for actionable advice.",
+            "Continuously upskill with certifications, workshops, and practical experience to improve employability."
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Conclusion",
+          "content": [
+            "Australia provides international graduates with a unique environment for professional development and long-term career growth.",
+            "Careful planning, networking, and continuous learning are critical to maximizing post-study work opportunities.",
+            "These experiences can also pave the way for permanent residency and long-term career success in Australia."
+          ]
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "icon": "MapPinIcon",
+      "title": "Age Requirement",
+      "description": "Must be under 45 years of age at the time of invitation"
+    },
+    {
+      "icon": "ChartBarIcon",
+      "title": "English Proficiency",
+      "description": "Have competent English language proficiency"
+    },
+    {
+      "icon": "BriefcaseIcon",
+      "title": "Skilled Occupation",
+      "description": "Nominate an occupation on the relevant skilled occupation list"
+    },
+    {
+      "icon": "BookOpenIcon",
+      "title": "Skills Assessment",
+      "description": "Receive a suitable skills assessment for your nominated occupation"
+    },
+    {
+      "icon": "ShieldCheckIcon",
+      "title": "Character & Health",
+      "description": "Meet health and character requirements"
+    },
+    {
+      "icon": "CheckBadgeIcon",
+      "title": "No Government Debts",
+      "description": "Have no debts to the Australian government"
+    }
+  ],
+  "pointsCriteria": [
+    {
+      "topic": "Age",
+      "subpoints": [
+        "Maximum points for 25–32 year olds",
+        "Points range: 15–25 pts"
+      ]
+    },
+    {
+      "topic": "English Language Proficiency",
+      "subpoints": [
+        "Competent English: 0 points",
+        "Proficient English: 10 points",
+        "Superior English: 20 points"
+      ]
+    },
+    {
+      "topic": "Education",
+      "subpoints": ["Doctorate: 20 pts", "Bachelor: 15 pts", "Diploma: 10 pts"]
+    },
+    {
+      "topic": "Work Experience",
+      "subpoints": [
+        "3–5 years: 10 pts",
+        "5–8 years: 15 pts",
+        "8+ years: 20 pts"
+      ]
+    },
+    {
+      "topic": "Australian Study Requirement",
+      "subpoints": ["Yes: 5 pts", "No: 0 pts"]
+    },
+    {
+      "topic": "Other Factors",
+      "subpoints": ["Partner skills: 5 pts", "Nomination: 10 pts"]
+    }
+  ],
+  "documentList": [
+    "Passport copy",
+    "English language test results",
+    "Educational certificates",
+    "Work reference letters",
+    "Skills assessment",
+    "Proof of relationship (if applicable)"
+  ],
+  "visaSteps": [
+    {
+      "number": 1,
+      "icon": "ChatBubbleLeftRightIcon",
+      "title": "Free Consultation",
+      "description": "Discuss your goals and options with our experts to find the best study and migration pathway."
+    },
+    {
+      "number": 2,
+      "icon": "ClipboardDocumentCheckIcon",
+      "title": "Personalized Plan",
+      "description": "Receive a customized study and visa strategy tailored to your needs and career goals."
+    },
+    {
+      "number": 3,
+      "icon": "DocumentArrowUpIcon",
+      "title": "Application Support",
+      "description": "We handle your applications and documentation to ensure a smooth and accurate submission process."
+    },
+    {
+      "number": 4,
+      "icon": "DocumentCheckIcon",
+      "title": "Visa Processing",
+      "description": "Our team guides you through visa procedures, tracking progress to avoid delays or mistakes."
+    },
+    {
+      "number": 5,
+      "icon": "TrophyIcon",
+      "title": "Visa Success",
+      "description": "Achieve your dreams of studying or migrating abroad with our expert support and guidance."
+    }
+  ],
+  "visaBenefits": [
+    {
+      "title": "Work Opportunities",
+      "description": "Apply independently based on your skills.",
+      "icon": "BriefcaseIcon"
+    },
+    {
+      "title": "Permanent Residency",
+      "description": "Pathway to live and work in Australia permanently.",
+      "icon": "HomeIcon"
+    },
+    {
+      "title": "Family Inclusion",
+      "description": "Bring eligible family members with you.",
+      "icon": "UserIcon"
+    },
+    {
+      "title": "Recognition & Benefits",
+      "description": "Access to healthcare, education, and social visaCategory.",
+      "icon": "TrophyIcon"
+    },
+    {
+      "title": "Location Flexibility",
+      "description": "Work in different regions across Australia.",
+      "icon": "MapPinIcon"
+    },
+    {
+      "title": "Skill Recognition",
+      "description": "Your qualifications and experience are assessed fairly.",
+      "icon": "CheckBadgeIcon"
+    }
+  ],
+  "visaTypes": [
+    {
+      "hero_icon": "BriefcaseIcon",
+      "title": "Skilled Visa",
+      "value": 500,
+      "description": "Expert guidance to secure a Skilled Visa for Australia.",
+      "button": "Learn More",
+      "href": "/visa/skilled-visa",
+      "tag": "Popular"
+    },
+    {
+      "hero_icon": "BookOpenIcon",
+      "title": "Study Visa",
+      "value": 300,
+      "description": "Comprehensive support to get your Study Visa approved.",
+      "button": "Learn More",
+      "href": "/visa/student-visa",
+      "tag": "New"
+    },
+    {
+      "hero_icon": "AcademicCapIcon",
+      "title": "Test Preparation",
+      "value": 400,
+      "description": "Preparation courses to help you excel in required tests.",
+      "button": "Learn More",
+      "href": "/services/test-preparation",
+      "tag": "Recommended"
+    },
+    {
+      "hero_icon": "ShieldCheckIcon",
+      "title": "Health Cover",
+      "value": 250,
+      "description": "Get the right health insurance for international students and visitors.",
+      "button": "Learn More",
+      "href": "/health-coverage",
+      "tag": "Important"
+    },
+    {
+      "hero_icon": "DocumentCheckIcon",
+      "title": "Professional Year",
+      "value": 350,
+      "description": "Advance your career with professional year programs and skill assessments.",
+      "button": "Learn More",
+      "href": "/courses",
+      "tag": "Trending"
+    },
+    {
+      "hero_icon": "ChartBarIcon",
+      "title": "Tax & Accounting",
+      "value": 200,
+      "description": "Professional tax return and accounting services for skilled migrants.",
+      "button": "Learn More",
+      "href": "/services/tax-accounting",
+      "tag": "Essential"
+    }
+  ],
+  "courses": [
+    {
+      "title": "IELTS",
+      "slug": "ielts",
+      "image": "/images/ielts.webp",
+      "href": "/english-coaching/ielts/",
+      "sections": [
+        {
+          "title": "Overview",
+          "content": [
+            "Complete IELTS preparation for Academic and General Training."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TOEFL",
+      "slug": "toefl",
+      "image": "/images/toefl.webp",
+      "href": "/english-coaching/toefl/",
+      "sections": [
+        {
+          "title": "Overview",
+          "content": [
+            "Targeted TOEFL preparation to improve your reading, writing, listening, and speaking scores."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PTE",
+      "slug": "pte",
+      "image": "/images/pte.webp",
+      "href": "/english-coaching/pte/",
+      "sections": [
+        {
+          "title": "Overview",
+          "content": [
+            "Focused PTE Academic preparation including practice tests and skill-building exercises."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "SAT",
+      "slug": "sat",
+      "image": "/images/sat.webp",
+      "href": "/english-coaching/sat/",
+      "sections": [
+        {
+          "title": "Overview",
+          "content": [
+            "SAT coaching for Math, Reading, Writing, and Essay to maximize your scores."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "OET",
+      "slug": "oet",
+      "image": "/images/oet.webp",
+      "href": "/english-coaching/oet/",
+      "sections": [
+        {
+          "title": "Overview",
+          "content": [
+            "Specialized training for healthcare professionals to excel in the OET."
+          ]
+        }
+      ]
+    }
+  ],
+  "whatWeDo": {
+    "topSection": {
+      "heading": "What We Do For You",
+      "paragraphs": [
+        "At Aussieglobe Education and Migration, we guide students through every step of studying and migrating abroad with clarity and confidence. Whether you are exploring universities, choosing the right course, preparing for exams, or navigating complex visa requirements, we provide expert advice tailored to your individual goals. Our team of registered migration agents and experienced education counsellors ensures that every decision you make is informed, practical, and aligned with your future ambitions.",
+        "We also provide comprehensive support for pre-departure planning, accommodation, and settlement so that your transition to a new country is smooth and stress-free. From career-focused course selection to guidance on scholarships, language tests, and immigration pathways, we create a structured plan that makes your goals achievable. With Aussieglobe, you benefit from personalized solutions, professional expertise, and a proven approach that prioritizes your success.",
+        "No matter which country you are considering, which university you aspire to join, or what career path you want to pursue, we are here to guide you at every stage. Reach out today to speak with a friendly expert, call, email, or submit your query and let us create a clear, actionable plan for your study and migration journey."
+      ],
+      "image": {
+        "src": "/images/smiling-girl.png",
+        "alt": "Students studying and migrating"
+      }
+    },
+    "bottomBanner": {
+      "bgColor": "bg-blue-100",
+      "heading": "Our Certifications & Accreditations",
+      "certifications": [
+        {
+          "src": "/1.png",
+          "alt": "Certification 1"
+        },
+        {
+          "src": "/2.png",
+          "alt": "Certification 2"
+        },
+        {
+          "src": "/mia.png",
+          "alt": "Certification 2"
+        },
+        {
+          "src": "/mma.png",
+          "alt": "Certification 2"
+        },
+        {
+          "src": "/qeac.png",
+          "alt": "Certification 2"
+        }
+      ]
+    }
+  }
+}

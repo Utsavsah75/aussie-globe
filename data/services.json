@@ -1,0 +1,712 @@
+{
+  "servicesData": {
+   "international-education-counselling": {
+  "hero": {
+    "breadcrumb": [
+    { "label": "Services", "href":"/services" },
+    { "label": "International Education Counselling", "href": "" }
+  ],
+    "heading": "Guidance for Your",
+    "colorText": "International Education",
+    "description": "Expert, personalized advice to help students navigate the complexities of studying abroad, from university selection to career planning.",
+    "image": "/images/hero/student-visa.svg",
+     "testimonial": {
+      "text": "I am truly grateful to Aussi Global and especially to Chintan Dai for all the incredible support they gave me throughout my journey. During some of the hardest times in my life, they stood by me not just as consultants, but as family.",
+      "author": "Bimala Poudel",
+      "image": "/images/testimonial/bimala.png",
+      "stars": 5
+    }
+  },
+  "knowService": {
+    "heading": "What is International Education Counselling?",
+    "description": "International Education Counselling offers strategic, personalized guidance to empower students to make informed decisions about studying abroad. It goes beyond simple course selection by providing insights into admission requirements, scholarship opportunities, visa compliance, and long-term career planning.\n\nOur counsellors work closely with students to understand their academic strengths, personal preferences, and professional goals. We provide comprehensive advice on selecting the right universities and programs, ensuring a strong alignment with both short-term educational objectives and long-term career aspirations.\n\nIn addition to academic guidance, we also support students in understanding the cultural, social, and professional aspects of studying overseas. This holistic approach ensures a smooth transition, maximizes academic success, and prepares students for thriving careers internationally.",
+    "types": [
+      {
+        "title": "University Selection",
+        "description": "Identify universities that match your academic performance, career objectives, and personal preferences for location and culture.",
+        "icon": "AcademicCapIcon"
+      },
+      {
+        "title": "Course Guidance",
+        "description": "Receive expert advice to choose courses that align with your skills, interests, and future career aspirations.",
+        "icon": "BookOpenIcon"
+      },
+      {
+        "title": "Application Assistance",
+        "description": "Step-by-step support for completing applications, essays, and supporting documents to maximize admission success.",
+        "icon": "DocumentCheckIcon"
+      },
+      {
+        "title": "Career Path Advice",
+        "description": "Strategic guidance for shaping your academic journey to match long-term career goals and international opportunities.",
+        "icon": "UserIcon"
+      }
+    ]
+  },
+  "benefit": {
+    "heading": "Key Benefits",
+    "types": [
+      {
+        "icon": "MapPinIcon",
+        "title": "Tailored Guidance",
+        "description": "Support specifically designed to fit your academic profile and personal aspirations.",
+        "list": ["Personalized Study Plan", "University Matching", "Course Selection"],
+        "button": "Get Consultation",
+        "href": "/contact"
+      },
+      {
+        "icon": "ClockIcon",
+        "title": "Time & Effort Savings",
+        "description": "Avoid common mistakes and save valuable time with structured guidance throughout the application process.",
+        "list": ["Document Preparation", "Application Support", "Deadline Management"],
+        "button": "Learn More",
+        "href": "/contact#location"
+      },
+      {
+        "icon": "ShieldCheckIcon",
+        "title": "Expert Insights",
+        "description": "Access professional knowledge and first-hand experience to make informed, confident decisions.",
+        "list": ["Education Planning", "University & Course Advice", "Visa Recommendations"],
+        "button": "Learn More",
+        "href": "/contact"
+      }
+    ]
+  },
+  "support": [
+    {
+      "icon": "UserIcon",
+      "title": "Dedicated Counsellor",
+      "description": "A single point of contact to guide you throughout the entire study abroad process."
+    },
+    {
+      "icon": "BookOpenIcon",
+      "title": "Resource Materials",
+      "description": "Access comprehensive study guides, checklists, templates, and insider tips for university applications."
+    }
+  ],
+  "expectation": [
+    {
+      "icon": "CheckBadgeIcon",
+      "title": "Transparent Process",
+      "description": "Clear communication and step-by-step guidance throughout your application journey."
+    },
+    {
+      "icon": "UserIcon",
+      "title": "Personal Mentorship",
+      "description": "Ongoing mentorship tailored to your academic and career ambitions."
+    },
+    {
+      "icon": "ClockIcon",
+      "title": "Timely Updates",
+      "description": "Receive regular notifications on application status, deadlines, and new opportunities."
+    },
+    {
+      "icon": "ClockIcon",
+      "title": "Timely Updates",
+      "description": "Receive regular notifications on application status, deadlines, and new opportunities."
+    }
+  ],
+  "steps": {
+    "heading": "How It Works",
+    "description": "Our structured counselling process ensures clarity and confidence at every step of your study abroad journey.",
+    "list": [
+      {
+        "icon": "UserIcon",
+        "title": "Initial Consultation",
+        "description": "Discuss your goals, academic profile, career ambitions, and preferred study destinations."
+      },
+      {
+        "icon": "BookOpenIcon",
+        "title": "University & Course Selection",
+        "description": "Shortlist universities and programs that align with your profile and aspirations."
+      },
+      {
+        "icon": "DocumentCheckIcon",
+        "title": "Application Support",
+        "description": "Guidance on completing application forms, essays, and supporting documents accurately and efficiently."
+      },
+      {
+        "icon": "CheckBadgeIcon",
+        "title": "Follow-Up & Mentorship",
+        "description": "Track applications, provide updates, and maintain ongoing mentorship until admission is secured."
+      }
+    ],
+    "button": "Start Consultation"
+  },
+  "documents": {
+    "heading": "Required Documents",
+    "description": "Prepare the following documents to streamline your counselling and application process:",
+    "list": [
+      "Academic Transcripts",
+      "English Proficiency Scores (IELTS, TOEFL, PTE, etc.)",
+      "Passport Copy",
+      "Recommendation Letters",
+      "Statement of Purpose / Personal Essay"
+    ]
+  }
+},
+"university-application-process": {
+  "hero": {
+     "breadcrumb": [
+    { "label": "Services", "href":"/services" },
+    { "label": "University Application Process", "href": "" }
+  ],
+    "heading": "Build Strong Applications for",
+    "colorText": "Dream Universities",
+    "description": "Aussieglobe offers comprehensive guidance and end-to-end consultation services for international university admissions, helping students secure placements abroad with confidence.",
+    "image": "/images/hero/student-visa.svg",
+    "testimonial": {
+      "text": "I am very grateful for the service and advice from Chintan Sir. He is truly the best. He gives honest, clear, and straightforward suggestions that really help me understand everything. I highly recommend him to anyone looking for the right guidance.",
+      "author": "Babita Gauchan",
+      "image": "/images/testimonial/babita.png",
+      "stars": 5
+    }
+  },
+  "knowService": {
+    "heading": "Step-by-Step Support for Your University Applications",
+    "description": "Aussieglobe provides personalized guidance to help students prepare and submit applications for overseas universities. From evaluating your academic background and reviewing your extracurriculars to assessing your English proficiency, we ensure every application maximizes your chances of acceptance.\n\nWe support you in selecting suitable universities and courses, preparing the required documents, and submitting your application efficiently. Our experts remain with you throughout your journey abroad, providing advice and assistance whenever needed.",
+    "types": [
+      {
+        "title": "University & Course Shortlisting",
+        "description": "Select universities and programs where your profile meets eligibility criteria.",
+        "icon": "AcademicCapIcon"
+      },
+      {
+        "title": "Application Preparation",
+        "description": "Guidance for completing application forms, essays, and personal statements accurately.",
+        "icon": "DocumentCheckIcon"
+      },
+      {
+        "title": "Document Review",
+        "description": "Check academic transcripts, recommendations, and supporting documents for completeness and correctness.",
+        "icon": "BookOpenIcon"
+      },
+      {
+        "title": "Submission Assistance",
+        "description": "Ensure applications are submitted efficiently and on time, avoiding delays and errors.",
+        "icon": "UserIcon"
+      }
+    ]
+  },
+  "benefit": {
+    "heading": "Key Benefits",
+    "types": [
+      {
+        "icon": "ClockIcon",
+        "title": "Time-Saving",
+        "description": "Structured guidance helps you complete applications quickly and efficiently.",
+        "list": ["Document Preparation", "Form Completion Support", "Deadline Management"],
+        "button": "Get Consultation",
+        "href": "/contact"
+      },
+      {
+        "icon": "ShieldCheckIcon",
+        "title": "Error-Free Submission",
+        "description": "Reduce mistakes with professional application review and advice.",
+        "list": ["Form Verification", "Essay Review", "Document Check"],
+        "button": "Learn More",
+        "href": "/contact#location"
+      },
+      {
+        "icon": "UserIcon",
+        "title": "Personal Guidance",
+        "description": "Receive step-by-step support from a dedicated counsellor throughout the application process.",
+        "list": ["Shortlisting Advice", "Application Strategy", "Ongoing Mentorship"],
+        "button": "Learn More",
+        "href": "/contact"
+      }
+    ]
+  },
+  "support": [
+    {
+      "icon": "UserIcon",
+      "title": "Dedicated Counsellor",
+      "description": "A single point of contact to guide you through each step of your application journey."
+    },
+    {
+      "icon": "BookOpenIcon",
+      "title": "Comprehensive Resources",
+      "description": "Access templates, checklists, and guides to help prepare your applications efficiently."
+    }
+  ],
+  "expectation": [
+    {
+      "icon": "CheckBadgeIcon",
+      "title": "Transparent Process",
+      "description": "Clear guidance on each step, ensuring you know what to expect throughout your application."
+    },
+    {
+      "icon": "UserIcon",
+      "title": "Personal Mentorship",
+      "description": "Ongoing mentorship tailored to your academic profile and career goals."
+    },
+    {
+      "icon": "ClockIcon",
+      "title": "Timely Updates",
+      "description": "Receive regular notifications about application status, deadlines, and next steps."
+    }
+  ],
+  "steps": {
+    "heading": "How It Works",
+    "description": "Our structured process ensures clarity, accuracy, and confidence in every step of your application journey.",
+    "list": [
+      {
+        "icon": "UserIcon",
+        "title": "Initial Consultation",
+        "description": "Discuss goals, academic background, career ambitions, and preferred universities."
+      },
+      {
+        "icon": "BookOpenIcon",
+        "title": "Shortlisting Universities & Courses",
+        "description": "Identify programs that align with your profile and aspirations."
+      },
+      {
+        "icon": "DocumentCheckIcon",
+        "title": "Application Preparation",
+        "description": "Complete forms, essays, and supporting documents accurately with expert guidance."
+      },
+      {
+        "icon": "CheckBadgeIcon",
+        "title": "Submission & Follow-Up",
+        "description": "Submit your applications efficiently and track progress until offers are received."
+      }
+    ],
+    "button": "Start Consultation"
+  },
+  "documents": {
+    "heading": "Required Documents",
+    "description": "Prepare the following documents to streamline your university application process:",
+    "list": [
+      "Academic Transcripts",
+      "English Proficiency Scores (IELTS, TOEFL, PTE, etc.)",
+      "Passport Copy",
+      "Recommendation Letters",
+      "Statement of Purpose / Personal Essay"
+    ]
+  }
+},
+"international-student-visa-guidance": {
+  "hero": {
+     "breadcrumb": [
+    { "label": "Services", "href":"/services" },
+    { "label": "International Student Visa Guidance", "href": "" }
+  ],
+    "heading": "Navigate Your",
+    "colorText": "Student Visa Journey",
+    "description": "Aussieglobe provides expert guidance to help students secure their international student visas efficiently and with confidence.",
+    "image": "/images/hero/student-visa.svg",
+     "testimonial": {
+      "text": "A big thank you to Aussieglobe Education and Migration. Even though our situation was very risky, they put in their full effort and made the whole process smooth and easy step by step. Finally our visa got approved today.",
+      "author": "Mina Thapa",
+      "image": "/images/testimonial/mina.png",
+      "stars": 5
+    }
+  },
+  "knowService": {
+    "heading": "What is International Student Visa Guidance?",
+    "description": "Our visa guidance service helps students navigate the complex process of securing a student visa for studying abroad. We provide personalized advice, review eligibility requirements, and ensure that applications meet immigration standards.\n\nFrom document preparation to understanding visa conditions and compliance, Aussieglobe supports you at every step, reducing the risk of delays or rejections. We also provide tips on interview preparation and maintaining your visa status while studying overseas.",
+    "types": [
+      {
+        "title": "Eligibility Assessment",
+        "description": "Check visa requirements and evaluate your eligibility for different countries.",
+        "icon": "CheckBadgeIcon"
+      },
+      {
+        "title": "Document Preparation",
+        "description": "Guidance on compiling required visa documents, including financial proof, academic records, and identification.",
+        "icon": "DocumentCheckIcon"
+      },
+      {
+        "title": "Application Submission",
+        "description": "Ensure your visa application is completed accurately and submitted on time.",
+        "icon": "PaperAirplaneIcon"
+      },
+      {
+        "title": "Post-Submission Support",
+        "description": "Advice on interview preparation, tracking application status, and fulfilling visa conditions.",
+        "icon": "UserIcon"
+      }
+    ]
+  },
+  "benefit": {
+    "heading": "Key Benefits",
+    "types": [
+      {
+        "icon": "ShieldCheckIcon",
+        "title": "Reduced Risk of Rejection",
+        "description": "Expert review and guidance help ensure your visa application is complete and accurate.",
+        "list": ["Eligibility Verification", "Document Accuracy", "Application Compliance"],
+        "button": "Get Consultation",
+        "href": "/contact"
+      },
+      {
+        "icon": "ClockIcon",
+        "title": "Faster Processing",
+        "description": "Avoid delays with organized submission and professional support throughout the process.",
+        "list": ["Document Checklist", "Timely Submission", "Status Monitoring"],
+        "button": "Learn More",
+        "href": "/contact#location"
+      },
+      {
+        "icon": "UserIcon",
+        "title": "Personalised Guidance",
+        "description": "Receive one-on-one support from a dedicated counsellor for your visa journey.",
+        "list": ["Step-by-Step Advice", "Interview Preparation", "Ongoing Support"],
+        "button": "Learn More",
+        "href": "/contact"
+      }
+    ]
+  },
+  "support": [
+    {
+      "icon": "UserIcon",
+      "title": "Dedicated Counsellor",
+      "description": "A single point of contact for personalized visa guidance and assistance."
+    },
+    {
+      "icon": "BookOpenIcon",
+      "title": "Resource Materials",
+      "description": "Access checklists, templates, and guides for smooth visa application preparation."
+    }
+  ],
+  "expectation": [
+    {
+      "icon": "CheckBadgeIcon",
+      "title": "Clear Process",
+      "description": "Transparent guidance so you understand every step of your visa application."
+    },
+    {
+      "icon": "UserIcon",
+      "title": "Ongoing Support",
+      "description": "Continuous mentorship tailored to your visa and study abroad requirements."
+    },
+    {
+      "icon": "ClockIcon",
+      "title": "Timely Updates",
+      "description": "Regular notifications regarding application status, interview schedules, and document requirements."
+    }
+  ],
+  "steps": {
+    "heading": "How It Works",
+    "description": "Our structured visa guidance process ensures clarity, compliance, and confidence from start to finish.",
+    "list": [
+      {
+        "icon": "UserIcon",
+        "title": "Initial Consultation",
+        "description": "Assess your eligibility, visa options, and requirements for your destination country."
+      },
+      {
+        "icon": "BookOpenIcon",
+        "title": "Document Preparation",
+        "description": "Prepare and review all necessary documents, financial proof, and academic records."
+      },
+      {
+        "icon": "DocumentCheckIcon",
+        "title": "Application Submission",
+        "description": "Complete and submit your visa application accurately and on time."
+      },
+      {
+        "icon": "CheckBadgeIcon",
+        "title": "Approval & Compliance",
+        "description": "Track your visa status, prepare for interviews, and understand conditions to maintain your visa."
+      }
+    ],
+    "button": "Start Consultation"
+  },
+  "documents": {
+    "heading": "Required Documents",
+    "description": "Prepare the following documents to support your student visa application:",
+    "list": [
+      "Passport Copy",
+      "Academic Transcripts",
+      "English Language Proficiency Scores (IELTS, TOEFL, PTE, etc.)",
+      "Financial Proof",
+      "Admission Offer from University",
+      "Statement of Purpose / Personal Essay"
+    ]
+  }
+},
+"university-scholarships-guidance": {
+  "hero": {
+     "breadcrumb": [
+    { "label": "Services", "href":"/services" },
+    { "label": "University Scholarship Guidance", "href": "" }
+  ],
+    "heading": "Explore",
+    "colorText": "International Scholarships",
+    "description": "Aussieglobe provides expert guidance to help students identify and apply for international scholarships, maximizing financial aid opportunities to study abroad.",
+    "image": "/images/hero/student-visa.svg",
+     "testimonial": {
+      "text": "Aussieglobe has been with me since 2020, guiding me through every step of my visa journey. Their expertise and care are unmatched. My recent visa approval in 2025 was smooth and stress-free. Truly a top-notch service I would highly recommend to everyone!",
+      "author": "Mohit Thapa",
+      "image": "/images/testimonial/mohit.png",
+      "stars": 5
+    }
+  },
+  "knowService": {
+    "heading": "What is University Scholarships Guidance?",
+    "description": "Studying abroad can be expensive, but scholarships and financial aid can make a huge difference. Aussieglobe helps students discover and apply for scholarships offered by international universities. We evaluate your academic background, achievements, and eligibility to match you with opportunities that can ease financial burdens and let you focus on your studies.\n\nOur counsellors provide end-to-end support—from identifying suitable scholarships to assisting with application forms and supporting documents, ensuring the highest chance of success.",
+    "types": [
+      {
+        "title": "Scholarship Matching",
+        "description": "Identify scholarships that best fit your course, destination, and eligibility criteria.",
+        "icon": "MagnifyingGlassIcon"
+      },
+      {
+        "title": "Application Guidance",
+        "description": "Receive step-by-step assistance in preparing scholarship applications and supporting documents.",
+        "icon": "DocumentCheckIcon"
+      },
+      {
+        "title": "Financial Aid Support",
+        "description": "Understand the types of aid available including merit-based, need-based, and government scholarships.",
+        "icon": "CurrencyDollarIcon"
+      },
+      {
+        "title": "Ongoing Advice",
+        "description": "Get expert guidance on deadlines, eligibility requirements, and maximizing your chances of success.",
+        "icon": "UserIcon"
+      }
+    ]
+  },
+  "benefit": {
+    "heading": "Key Benefits",
+    "types": [
+      {
+        "icon": "MapPinIcon",
+        "title": "Maximize Savings",
+        "description": "Find scholarships that can significantly reduce tuition costs and living expenses.",
+        "list": ["Merit-Based Scholarships", "Need-Based Grants", "Tuition Waivers"],
+        "button": "Get Consultation",
+        "href": "/contact"
+      },
+      {
+        "icon": "ClockIcon",
+        "title": "Save Time & Effort",
+        "description": "Streamlined process to identify, apply, and track multiple scholarship opportunities.",
+        "list": ["Eligibility Screening", "Application Assistance", "Deadline Tracking"],
+        "button": "Learn More",
+        "href": "/contact#location"
+      },
+      {
+        "icon": "ShieldCheckIcon",
+        "title": "Expert Guidance",
+        "description": "Professional advice on scholarship strategy, eligibility, and document preparation.",
+        "list": ["Personalized Matching", "Essay & Recommendation Support", "Application Review"],
+        "button": "Learn More",
+        "href": "/contact"
+      }
+    ]
+  },
+  "support": [
+    {
+      "icon": "UserIcon",
+      "title": "Dedicated Counsellor",
+      "description": "Your point of contact for tailored scholarship guidance and application support."
+    },
+    {
+      "icon": "BookOpenIcon",
+      "title": "Scholarship Resources",
+      "description": "Access lists, templates, and guides for international scholarships."
+    }
+  ],
+  "expectation": [
+    {
+      "icon": "CheckBadgeIcon",
+      "title": "Transparent Process",
+      "description": "Clear guidance on application requirements and eligibility criteria for each scholarship."
+    },
+    {
+      "icon": "UserIcon",
+      "title": "Personal Mentorship",
+      "description": "Step-by-step support to maximize your chances of securing financial aid."
+    },
+    {
+      "icon": "ClockIcon",
+      "title": "Timely Updates",
+      "description": "Receive notifications on deadlines, application status, and new scholarship opportunities."
+    }
+  ],
+  "steps": {
+    "heading": "How It Works",
+    "description": "Our structured scholarship guidance ensures clarity and confidence at every step of the application process.",
+    "list": [
+      {
+        "icon": "UserIcon",
+        "title": "Initial Consultation",
+        "description": "Assess your academic profile and scholarship eligibility."
+      },
+      {
+        "icon": "BookOpenIcon",
+        "title": "Scholarship Matching",
+        "description": "Identify scholarships that align with your course, destination, and achievements."
+      },
+      {
+        "icon": "DocumentCheckIcon",
+        "title": "Application Preparation",
+        "description": "Prepare documents, essays, and forms for submission."
+      },
+      {
+        "icon": "CheckBadgeIcon",
+        "title": "Submission & Follow-Up",
+        "description": "Submit applications and track progress until decisions are received."
+      }
+    ],
+    "button": "Start Consultation"
+  },
+  "documents": {
+    "heading": "Required Documents",
+    "description": "Prepare the following documents to apply for international scholarships:",
+    "list": [
+      "Academic Transcripts",
+      "Statement of Purpose / Personal Essay",
+      "Recommendation Letters",
+      "English Language Proficiency Scores (IELTS, TOEFL, PTE, etc.)",
+      "Financial Statements (if applicable)",
+      "Portfolio or Achievements Certificates (if applicable)"
+    ]
+  }
+},
+"student-accommodation": {
+  "hero": {
+     "breadcrumb": [
+    { "label": "Services", "href":"/services" },
+    { "label": "Student Accommodation", "href": "" }
+  ],
+    "heading": "Find the Best",
+    "colorText": "Student Accommodation",
+    "description": "Discover ideal student accommodation options through our trusted partners and make your academic journey stress-free and comfortable.",
+    "image": "/images/hero/student-visa.svg",
+    "testimonial": {
+      "text": "Aussieglobe helped me find the perfect student apartment close to campus. The process was seamless, and they guided me through every step, from documents to lease signing. Highly recommend their support!",
+      "author": "Bimala Poudel",
+      "image": "/images/testimonial/bimala.png",
+      "stars": 5
+    }
+  },
+  "knowService": {
+    "heading": "What is Student Accommodation Guidance?",
+    "description": "Our Student Accommodation Guidance helps students identify, compare, and secure safe and comfortable housing options near their educational institutions. We go beyond just listings — we provide advice on location, budget, cultural fit, and lease terms, ensuring a worry-free experience.",
+    "types": [
+      {
+        "title": "Location Advice",
+        "description": "Assess proximity to campus, transport links, and essential amenities to save time and costs.",
+        "icon": "MapPinIcon"
+      },
+      {
+        "title": "Budget Planning",
+        "description": "Determine the right accommodation based on your budget and anticipated additional expenses.",
+        "icon": "CurrencyDollarIcon"
+      },
+      {
+        "title": "Type of Accommodation",
+        "description": "Compare options such as dormitories, private apartments, shared flats, homestays, or student hostels to match your lifestyle and preferences.",
+        "icon": "HomeIcon"
+      },
+      {
+        "title": "Lease Terms & Support",
+        "description": "Understand lease agreements, deposits, payment schedules, and your tenant rights in a foreign country.",
+        "icon": "DocumentCheckIcon"
+      }
+    ]
+  },
+  "benefit": {
+    "heading": "Key Benefits",
+    "types": [
+      {
+        "icon": "MapPinIcon",
+        "title": "Optimal Location",
+        "description": "Find accommodations near your university and essential services.",
+        "list": ["Proximity to Campus", "Nearby Grocery & Pharmacy", "Public Transport Access"],
+        "button": "Get Consultation",
+        "href": "/contact"
+      },
+      {
+        "icon": "ClockIcon",
+        "title": "Save Time & Effort",
+        "description": "Avoid wasted time searching for apartments and navigating complex rental processes.",
+        "list": ["Curated Options", "Document Assistance", "Lease Guidance"],
+        "button": "Learn More",
+        "href": "/contact#location"
+      },
+      {
+        "icon": "ShieldCheckIcon",
+        "title": "Safe & Reliable",
+        "description": "We connect you only with trusted providers, ensuring a secure and smooth experience.",
+        "list": ["Verified Landlords", "Safe Neighborhoods", "Transparent Lease Terms"],
+        "button": "Learn More",
+        "href": "/contact"
+      }
+    ]
+  },
+  "support": [
+    {
+      "icon": "UserIcon",
+      "title": "Dedicated Consultant",
+      "description": "A single point of contact to guide you through your accommodation search and lease process."
+    },
+    {
+      "icon": "BookOpenIcon",
+      "title": "Resources & Tips",
+      "description": "Access checklists, packing guides, and tips for settling into your new home."
+    }
+  ],
+  "expectation": [
+    {
+      "icon": "CheckBadgeIcon",
+      "title": "Transparent Process",
+      "description": "Clear guidance on available options, costs, and lease terms."
+    },
+    {
+      "icon": "UserIcon",
+      "title": "Personalized Support",
+      "description": "Ongoing guidance tailored to your preferences, budget, and lifestyle."
+    },
+    {
+      "icon": "ClockIcon",
+      "title": "Timely Updates",
+      "description": "Regular notifications on available accommodations, lease deadlines, and provider communication."
+    }
+  ],
+  "steps": {
+    "heading": "How It Works",
+    "description": "Our structured approach ensures you find the right student accommodation without stress.",
+    "list": [
+      {
+        "icon": "UserIcon",
+        "title": "Initial Consultation",
+        "description": "Discuss your budget, preferred location, type of accommodation, and lifestyle needs."
+      },
+      {
+        "icon": "BookOpenIcon",
+        "title": "Option Shortlisting",
+        "description": "We identify and present suitable housing options based on your preferences."
+      },
+      {
+        "icon": "DocumentCheckIcon",
+        "title": "Application & Lease Support",
+        "description": "Assist with required documents, deposits, and lease agreements."
+      },
+      {
+        "icon": "CheckBadgeIcon",
+        "title": "Move-In & Follow-Up",
+        "description": "Ensure a smooth transition to your new accommodation and provide ongoing support if needed."
+      }
+    ],
+    "button": "Start Consultation"
+  },
+  "documents": {
+    "heading": "Required Documents",
+    "description": "Prepare the following documents to secure your student accommodation smoothly:",
+    "list": [
+      "Passport or valid ID",
+      "Proof of Enrollment at the university (e.g., admission letter)",
+      "Rental History or References (from previous landlords, if available)",
+      "Financial Proof (bank statements, scholarship letter, or guarantor details)",
+      "Deposit Payment Receipt or Bank Guarantee",
+      "Signed Lease Agreement / Contract"
+    ]
+  }
+}
+  }
+}

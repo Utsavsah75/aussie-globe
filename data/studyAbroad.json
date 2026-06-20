@@ -1,0 +1,2740 @@
+{
+  "australia": {
+    "title": "Study in Australia",
+    "slug": "australia",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in Australia",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in Australia",
+      "description": "Your pathway to world-class universities, industry-aligned curriculum, and strong post-study opportunities.",
+      "image": "/images/study/australia.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Australia is recognized globally for its high-quality education, innovative research, and multicultural environment. Students from all over the world come to Australia to pursue undergraduate, postgraduate, and doctoral programs.",
+          "The country combines academic excellence with a vibrant lifestyle. From bustling cities like Sydney and Melbourne to serene natural landscapes, students enjoy a holistic experience that balances studies with cultural immersion, networking, and personal development.",
+          "Australian universities focus not only on theoretical learning but also on practical exposure through internships, co-op programs, and research projects. This approach equips students with real-world skills and enhances employability in a global job market.",
+          "With a strong emphasis on student welfare, universities provide dedicated support for academic guidance, career counselling, mental health, and cultural integration, making it one of the most student-friendly destinations worldwide."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "English is the primary medium of instruction and communication across all universities and communities."
+            ]
+          },
+          {
+            "subtitle": "Cost of Study",
+            "content": [
+              "Tuition fees vary by program and university. Undergraduate courses typically range from AUD 20,000–35,000 per year, while postgraduate programs range from AUD 25,000–40,000."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "Students can fund their studies through scholarships, grants, personal savings, part-time work, or student loans. Various universities also provide financial aid packages for international students."
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "English proficiency exams like IELTS, TOEFL, or PTE are mandatory. Specific universities may also require aptitude tests or subject-specific entrance exams."
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Undergraduate, Postgraduate, Doctoral, Diplomas, and Research programs are available across multiple disciplines."
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Major intakes are in February (Semester 1) and July (Semester 2), with some courses offering mid-year entry options."
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "The Student Visa (subclass 500) allows full-time study, work rights, and family sponsorship opportunities for eligible students."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in Australia",
+        "content": [
+          "Australia provides a globally recognized education system that combines academic excellence with practical exposure, ensuring students are prepared for the modern workforce."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Practical learning: Australian universities emphasize hands-on training, internships, fieldwork, and research projects that provide real-world experience.",
+              "Globally recognized degrees: Qualifications from Australia are recognized internationally, enhancing career prospects and credibility.",
+              "Cultural exchange: Students interact with peers from diverse backgrounds, fostering global perspectives and lifelong networks.",
+              "Innovative curriculum: Universities offer cutting-edge programs aligned with industry needs, incorporating emerging technologies and practices.",
+              "Support services: Comprehensive academic and personal support services ensure students can focus on learning while maintaining well-being.",
+              "Work opportunities: Students can gain work experience during their studies, which may lead to better post-graduation employment opportunities.",
+              "Safe and inclusive environment: Australia ranks among the safest study destinations, with a strong focus on diversity, equity, and inclusion."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "Australia is home to a diverse range of programs tailored to evolving industry demands and emerging global trends."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Medicine: Comprehensive medical programs with practical hospital training and research opportunities.",
+              "Engineering: Civil, mechanical, electrical, software, and aerospace engineering programs with a focus on innovation and sustainability.",
+              "Business Management: Courses in entrepreneurship, international business, finance, and marketing to equip future business leaders.",
+              "Information Technology: Programs covering AI, cybersecurity, data analytics, and software development.",
+              "Environmental Sciences: Programs addressing climate change, sustainability, and ecological research.",
+              "Tourism and Hospitality: Industry-aligned training with internships in luxury hotels, resorts, and tourism companies.",
+              "Law: Nationally and internationally recognized law degrees with practical legal training and global career pathways.",
+              "Design and Creative Arts: Courses in architecture, visual arts, digital media, and multimedia design."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Top Universities",
+        "subsections": [
+          {
+            "subtitle": "University of Sydney",
+            "content": [
+              "Ranked among the top 20 globally, offers programs in Business, Law, Medicine, and Engineering. Strong industry connections and research facilities."
+            ]
+          },
+          {
+            "subtitle": "University of Melbourne",
+            "content": [
+              "Known for excellence in Research, Innovation, and Arts. QS Ranking 2023: 14. Offers strong postgraduate programs and industry partnerships."
+            ]
+          },
+          {
+            "subtitle": "University of Queensland",
+            "content": [
+              "Excels in Sciences and Engineering, offers cutting-edge research opportunities, and strong global academic collaborations."
+            ]
+          },
+          {
+            "subtitle": "Monash University",
+            "content": [
+              "Multidisciplinary programs in Medicine, IT, and Business. QS Ranking 2023: 42. Offers scholarships and global student exchange programs."
+            ]
+          },
+          {
+            "subtitle": "Australian National University (ANU)",
+            "content": [
+              "Focuses on research excellence, politics, and international relations. Offers unique scholarships for international students."
+            ]
+          },
+          {
+            "subtitle": "University of New South Wales (UNSW)",
+            "content": [
+              "Renowned for Engineering, IT, and Business programs. Strong industry ties and work-integrated learning options."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of Year 12 or equivalent from a recognized board.",
+              "Minimum English proficiency through IELTS, TOEFL, or PTE.",
+              "Submission of academic transcripts, reference letters, and personal statement."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate",
+            "content": [
+              "Relevant bachelor’s degree from a recognized institution.",
+              "English proficiency (IELTS/TOEFL/PTE).",
+              "Statement of Purpose, CV, and academic references required.",
+              "Some courses may require work experience or portfolio submissions."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Australia Study Visa",
+        "content": [
+          "International students must obtain a student visa (subclass 500) to study in Australia. Visa approval depends on fulfilling eligibility criteria, demonstrating financial capacity, and commitment to study."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Valid passport with at least 6 months validity beyond course end date.",
+              "Confirmation of Enrolment (CoE) from a recognized Australian university.",
+              "Genuine Temporary Entrant (GTE) statement explaining study intentions.",
+              "Proof of sufficient funds to cover tuition, living expenses, and return travel.",
+              "Overseas Student Health Cover (OSHC) for the duration of stay.",
+              "English proficiency evidence (IELTS, TOEFL, PTE).",
+              "Passport-sized photographs as per specifications."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Semester 1",
+            "content": [
+              "February (applications open October–November of previous year)."
+            ]
+          },
+          {
+            "subtitle": "Semester 2",
+            "content": [
+              "July (applications open April–June). Some courses may allow mid-year entry."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Bachelor’s",
+            "content": [
+              "AUD 20,000–35,000 per year depending on the program and university."
+            ]
+          },
+          {
+            "subtitle": "Master’s",
+            "content": [
+              "AUD 25,000–40,000 per year. Includes tuition, materials, and lab access."
+            ]
+          },
+          {
+            "subtitle": "Doctorate",
+            "content": [
+              "AUD 18,000–32,000 per year. Funding and scholarships may be available for research programs."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships",
+        "subsections": [
+          {
+            "subtitle": "Australia Awards",
+            "content": [
+              "Full tuition and living expenses for students from Asia, Pacific, and Middle East regions."
+            ]
+          },
+          {
+            "subtitle": "UNSW International Scholarships",
+            "content": [
+              "Partial tuition coverage for high academic achievers demonstrating exceptional performance."
+            ]
+          },
+          {
+            "subtitle": "Monash International Merit Scholarship",
+            "content": [
+              "Up to AUD 10,000 for outstanding international students excelling academically or in leadership."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Living Expenses",
+        "subsections": [
+          {
+            "subtitle": "Accommodation",
+            "content": [
+              "AUD 1,000–1,700/month depending on location and type (on-campus or private rental)."
+            ]
+          },
+          {
+            "subtitle": "Food",
+            "content": [
+              "AUD 300–600/month for groceries, eating out, and dietary requirements."
+            ]
+          },
+          {
+            "subtitle": "Transportation",
+            "content": [
+              "AUD 100–150/month for public transport, biking, or ride-sharing."
+            ]
+          },
+          {
+            "subtitle": "Miscellaneous",
+            "content": [
+              "AUD 200–400/month for clothing, leisure, study materials, and personal expenses."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Post-study Work Opportunities",
+        "content": [
+          "After graduation, Australia provides multiple post-study work pathways. Students can apply for Temporary Graduate visa (subclass 485) to gain work experience in their field of study."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "IT & Tech: AUD 60,000–80,000/year, opportunities in software development, AI, cybersecurity, and data analytics.",
+              "Business & Management: AUD 65,000–85,000/year, roles in finance, marketing, HR, and operations management.",
+              "Health & Medicine: AUD 70,000–90,000/year, including nursing, physiotherapy, medical research, and hospital management.",
+              "Engineering: AUD 65,000–88,000/year across civil, mechanical, electrical, and environmental sectors.",
+              "Emerging sectors: Renewable energy, robotics, AI-driven startups, and digital marketing offer competitive salaries and growth opportunities."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "canada": {
+    "title": "Study in Canada",
+    "slug": "canada",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in Canada",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in Canada",
+      "description": "A globally respected education ecosystem with high employability and multicultural learning environments.",
+      "image": "/images/study/canada.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Canada is known for its high‑quality education system, globally recognized degrees, and a multicultural, student‑friendly environment.",
+          "International students benefit from access to research‑oriented universities, a safe society, and opportunities to work during and after study — making Canada one of the world’s most preferred study destinations.",
+          "Canadian institutions offer a blend of theoretical education and practical/work-integrated learning, setting students up for strong global and local employability.",
+          "With two official languages (English and French) and a diverse student population, Canada offers a rich cultural experience and welcoming social environment."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "English and French are widely used; many courses are offered in English."
+            ]
+          },
+          {
+            "subtitle": "Cost of Study",
+            "content": [
+              "Tuition fees vary by program and university. For many undergraduate programs, international tuition falls roughly in CAD 25,000–30,000 per year."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "Scholarships, grants, personal savings, part‑time work, or student loans. Some universities and external bodies offer scholarships and financial aid to international students."
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "English proficiency tests like IELTS or TOEFL (and sometimes PTE) are widely accepted."
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Diploma, Undergraduate (Bachelor’s), Postgraduate (Masters), Doctoral, and Certificate/ Vocational courses across many disciplines."
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Common intakes are September (Fall), January (Winter), and May (Summer)."
+            ]
+          },
+          {
+            "subtitle": "Visa / Permit",
+            "content": [
+              "International students need a Study Permit to study full‑time. Additional requirements such as proof of funds, biometrics, and acceptance letter from a recognized institution apply."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in Canada",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Globally recognized degrees: Canadian qualifications are respected internationally, increasing employability worldwide.",
+              "Quality education & research: Universities focus on innovation, research and practical learning tied to industry needs.",
+              "Multicultural & inclusive environment: Canada is known for cultural diversity, welcoming communities, and support for international students.",
+              "Work while studying: International students are often allowed to work part‑time during studies and full-time during scheduled breaks (subject to permit rules).",
+              "Post‑study work & immigration pathways: Canada provides opportunities for graduates to stay and work; many use this as a pathway to permanent residency.",
+              "High standard of living: Safe society, strong public services, and balanced quality of life make Canada desirable for students and families.",
+              "Bilingual opportunities: Exposure to English and French can enhance global employability and cultural experience."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "Canadian institutions offer a wide range of programs tailored to global demand and diverse career paths."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Engineering: Civil, Mechanical, Electrical, Computer, Environmental, and other engineering specialities with strong industry connections.",
+              "Information Technology & Computer Science: Software development, Data Science, AI, Cybersecurity among popular courses.",
+              "Business & Management: Courses in International Business, Finance, Marketing, Human Resources, Accounting, Entrepreneurship.",
+              "Health & Life Sciences: Nursing, Public Health, Biomedical Sciences, Pharmacy, and allied health programs.",
+              "Environmental Sciences & Sustainability: Programs focusing on climate change, ecology, environmental engineering and sustainable development.",
+              "Arts & Social Sciences: Humanities, Psychology, Social Work, International Relations, Media & Communication.",
+              "Hospitality & Tourism Management: Courses aligned with Canada's robust tourism and hospitality industry.",
+              "Design & Creative Arts: Architecture, Graphic Design, Digital Media, Animation, Fine Arts."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high‑school / equivalent qualification from a recognized board.",
+              "Proof of English proficiency (IELTS, TOEFL or equivalent) if program instruction is in English.",
+              "Academic transcripts, reference letters (if required), statement of purpose / personal statement, and acceptance from a recognized institution."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Graduate",
+            "content": [
+              "Relevant bachelor’s degree from a recognized university.",
+              "English proficiency (if applicable), Statement of Purpose / CV / resume, academic references.",
+              "Some courses may require previous work experience, portfolio, or subject prerequisites depending on discipline."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Bachelor’s (Undergraduate)",
+            "content": [
+              "Approximately CAD 25,000–30,000 per year (varies based on university, program, and location)."
+            ]
+          },
+          {
+            "subtitle": "Master’s / Postgraduate",
+            "content": [
+              "Varies widely; fees depend on institution and program."
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Students should budget for accommodation, food, transport, health insurance, books, personal expenses — varies by city.",
+              "Typical living cost estimates vary depending on lifestyle, city (big cities cost more)."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Funding",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "There are university‑level scholarships, merit‑based and need‑based grants for international students.",
+              "Graduate scholarships, research assistantships, fellowships are available for postgraduate and PhD candidates.",
+              "External scholarships and funding bodies (governmental and private) may also offer financial aid to eligible students."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit & Financial Proof",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "International students must obtain a Study Permit (student visa) before travelling to Canada.",
+              "Applicants must demonstrate sufficient funds to cover tuition fees, living expenses, and travel costs.",
+              "Biometrics and acceptance letter from a recognized Designated Learning Institution (DLI) are required.",
+              "Health insurance (or provincial health coverage) is often mandatory for international students depending on province and length of stay."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Main intakes",
+            "content": [
+              "September (Fall), January (Winter), May (Summer) — availability depends on course and institution."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cyprus": {
+    "title": "Study in Cyprus",
+    "slug": "cyprus",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in Cyprus",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in Cyprus",
+      "description": "A Mediterranean destination offering affordable, quality education, multicultural lifestyle and a welcoming environment for international students.",
+      "image": "/images/study/cyprus.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Cyprus combines historic charm and modern education — offering globally recognised degrees and a relaxed Mediterranean lifestyle. The country’s universities attract international students from across the world.",
+          "With many programs taught in English, Cyprus is accessible even if you don’t speak Greek or Turkish. Its safe environment, welcoming society, and diverse culture make it a comfortable choice for overseas students. "
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "Greek, English (many programs), Turkish"
+            ]
+          },
+          {
+            "subtitle": "Cost of Study (Tuition)",
+            "content": [
+              "Varies by institution and program. Undergraduate fees often range between ~€3,500 – €12,000/year; postgraduate may be higher depending on the program. "
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "Scholarships, scholarships/grants from universities, personal savings, part‑time work"
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "English proficiency tests such as IELTS or TOEFL (for English‑taught programs) "
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Bachelor’s, Master’s, PhD, Diplomas/Certificates — depending on institution "
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Typically Fall (September/October) and sometimes Spring entry depending on the course and university. "
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "International students need a Student Visa / residence permit to study in Cyprus (for non‑EU/EEA nationals). "
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in Cyprus",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Relatively affordable tuition compared to many Western countries — Cyprus offers budget‑friendly higher education. ",
+              "Multicultural & Welcoming Environment — international students come from many countries, making campuses diverse and friendly. ",
+              "English‑taught programs — many universities offer courses in English, even if local languages are Greek or Turkish. ",
+              "Affordable living costs — overall cost of living including accommodation, food, transport tends to be lower than many European study destinations. ",
+              "Opportunity to work part‑time while studying (often up to ~20 hours per week) which helps cover expenses. ",
+              "Mediterranean lifestyle & safe environment — beautiful landscapes, history, beach, warm climate, and a peaceful society add to the quality of life. "
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "Universities in Cyprus offer a wide range of programs — from engineering and IT to business, health, arts, and tourism — suitable for diverse academic and career interests."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Engineering: Civil, Mechanical, Electrical, Computer, Environmental etc.",
+              "Information Technology & Computer Science: Software, Data Science, Cybersecurity, AI, etc.",
+              "Business & Management: International Business, Finance, Marketing, Hospitality & Tourism Management.",
+              "Health & Life Sciences: Nursing, Biomedical Sciences, Public Health, Allied Health courses (depending on institution).",
+              "Arts & Social Sciences: Humanities, Media, Communication, Social Work, Psychology, etc.",
+              "Environmental & Sustainability Sciences: Environmental Engineering, Ecology, Renewable Energy studies.",
+              "Design, Media & Creative Arts: Digital Media, Graphic Design, Architecture, Fine Arts (depending on university offerings).",
+              "Hospitality & Tourism: Popular due to Cyprus tourism industry — courses aligned with tourism, hotel management, hospitality services."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high‑school (or equivalent) from a recognised board in your home country. ",
+              "Proof of English proficiency (IELTS or TOEFL) if applying for English‑taught program. ",
+              "Submission of academic transcripts, possible entrance requirements depending on the university."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Master’s or PhD",
+            "content": [
+              "Relevant bachelor’s degree from a recognised institution.",
+              "Academic transcripts, possibly recommendation letters and a study/research proposal (for PhD). ",
+              "English proficiency (if program in English), and any other specific prerequisites depending on subject or university requirements."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Typical Tuition (Undergraduate)",
+            "content": [
+              "~€3,500 – €12,000 per year (varies by program and university) "
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Accommodation (shared/apartment/dorm): variable depending on city and type — expect moderate rent compared to major European cities. ",
+              "Monthly living costs (food, transport, utilities, personal): generally affordable compared to many Western European countries. "
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Financial Aid",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Many universities offer merit‑based or need‑based scholarships and fee discounts, especially for international students. ",
+              "Some scholarship schemes and grants may be available to support tuition or living costs — check university websites for eligibility criteria. "
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Non‑EU/EEA students require a Student Visa and residence permit for full-degree studies in Cyprus. ",
+              "Admission letter from a recognised institution, proof of sufficient funds, passport validity, and possibly health insurance cover are generally required for visa application. "
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Common Intakes",
+            "content": [
+              "Fall (September/October), sometimes Spring depending on program and university. "
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ireland": {
+    "title": "Study in Ireland",
+    "slug": "ireland",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in Ireland",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in Ireland",
+      "description": "A modern, innovation-driven study destination offering globally recognised degrees, strong post-study work opportunities, and a vibrant multicultural environment.",
+      "image": "/images/study/ireland.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Ireland has emerged as one of Europe’s fastest-growing international education destinations, known for its world-class universities, research opportunities, and industry-connected degrees.",
+          "As an English-speaking country with a thriving economy, Ireland attracts thousands of international students seeking career-oriented education, affordability, and excellent post-study employment prospects."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "English (primary), Irish (Gaelic)"
+            ]
+          },
+          {
+            "subtitle": "Cost of Study (Tuition)",
+            "content": [
+              "Undergraduate: ~€10,000 – €25,000/year depending on program.",
+              "Postgraduate: ~€12,000 – €35,000/year for taught master’s programs."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "University scholarships",
+              "Government of Ireland scholarships",
+              "Merit-based and need-based financial aid",
+              "Part-time work income"
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "IELTS, TOEFL, PTE (for English-taught programs)"
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Bachelor’s, Master’s, PhD, Higher Diplomas, Postgraduate Certificates"
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Main Intake: September; Secondary Intake: January/February (limited)"
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "Non-EU/EEA students require a study visa and must show financial proof, admission confirmation, and medical insurance."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in Ireland",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Globally recognised universities — Ireland hosts several top-ranked institutions renowned for research and innovation.",
+              "English-speaking country — making it easier for international students to adapt and integrate.",
+              "Strong job opportunities in technology, pharmaceuticals, finance, and research sectors.",
+              "Post-Study Work Visa (1–2 years) depending on degree level.",
+              "Safe, welcoming, and multicultural society with a high quality of life.",
+              "Close proximity to major European cities for travel and cultural exposure."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "Irish universities offer a wide range of high-demand and industry-linked programs ideal for global careers."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Computer Science & IT: Software Engineering, AI, Data Science, Cybersecurity.",
+              "Business & Management: Finance, International Business, Marketing, HRM, Entrepreneurship.",
+              "Engineering: Mechanical, Electrical, Electronic, Civil, Renewable Energy Engineering.",
+              "Health & Life Sciences: Nursing, Biomedical Sciences, Pharmacy, Public Health.",
+              "Humanities & Social Sciences: Psychology, Sociology, Literature, Media, Journalism.",
+              "Hospitality, Tourism & Event Management.",
+              "Science & Research: Biotechnology, Environmental Science, Chemistry, Physics."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high-school or equivalent qualification.",
+              "English proficiency test scores (IELTS/TOEFL/PTE).",
+              "Academic transcripts and supporting documents."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Master’s or PhD",
+            "content": [
+              "Relevant bachelor’s degree from a recognised institution.",
+              "Academic transcripts, letters of recommendation, and CV.",
+              "Research proposal (for PhD).",
+              "English proficiency requirements depending on program."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Typical Tuition (Undergraduate)",
+            "content": [
+              "~€10,000 – €25,000 per year depending on university and field of study."
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Accommodation: ~€600 – €1,300/month based on city.",
+              "Monthly living costs (food, transport, utilities): ~€650 – €1,000."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Financial Aid",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Government of Ireland International Education Scholarship.",
+              "University-specific merit-based scholarships.",
+              "Tuition fee discounts for academic excellence.",
+              "Partial funding options depending on field of study."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Non-EU/EEA students must apply for an Irish study visa.",
+              "Documents typically required include: admission letter, financial proof, passport, health insurance, and English test scores.",
+              "Students may work part-time up to 20 hours per week during semesters."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Common Intakes",
+            "content": [
+              "September (Main Intake)",
+              "January/February (Limited programs depending on university)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "uk": {
+    "title": "Study in the UK",
+    "slug": "uk",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in the UK",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in the UK",
+      "description": "The United Kingdom offers world-class education, globally recognized degrees, rich cultural experiences, and excellent career opportunities for international students.",
+      "image": "/images/study/uk.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The UK is home to some of the world's most prestigious universities and colleges, offering a diverse range of programs from undergraduate to doctoral levels.",
+          "With strong international recognition, robust research opportunities, and cultural diversity, studying in the UK prepares students for global careers while immersing them in a rich academic and social environment."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "English"
+            ]
+          },
+          {
+            "subtitle": "Cost of Study (Tuition)",
+            "content": [
+              "Undergraduate: £12,000 – £25,000 per year depending on university and program.",
+              "Postgraduate: £13,000 – £30,000 per year for master’s programs."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "University scholarships",
+              "Chevening Scholarships and British Council programs",
+              "Merit-based or need-based financial aid",
+              "Part-time work opportunities for students"
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "IELTS, TOEFL, PTE (for English-taught programs)"
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Bachelor’s, Master’s, PhD, Diplomas, Certificates"
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Main Intake: September",
+              "Secondary Intake: January/February for select programs"
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "Non-EU/EEA students require a UK Student Visa with financial proof, admission letter, and health insurance."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in the UK",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Access to globally recognized universities and programs.",
+              "Strong post-study work opportunities: Graduate Visa allows up to 2 years work after study (3 years for PhD).",
+              "Diverse, multicultural society with vibrant student life.",
+              "World-class research facilities and practical learning opportunities.",
+              "Shorter degree durations: Undergraduate typically 3 years, Master’s 1 year.",
+              "Extensive alumni networks and global career connections."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "The UK offers a wide range of academic and professional courses aligned with global demand."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Computer Science & IT: Software Engineering, AI, Cybersecurity, Data Science.",
+              "Business & Management: Finance, Marketing, International Business, HRM, Entrepreneurship.",
+              "Engineering: Mechanical, Civil, Electrical, Chemical, Aerospace.",
+              "Health & Life Sciences: Medicine, Nursing, Biomedical Sciences, Public Health.",
+              "Arts & Humanities: Media, Design, Law, Literature, Social Sciences.",
+              "Hospitality, Tourism & Event Management.",
+              "Environmental & Sustainability Studies.",
+              "Education & Teaching Qualifications."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high-school or equivalent qualification.",
+              "English proficiency (IELTS/TOEFL/PTE).",
+              "Academic transcripts and supporting documents."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Master’s or PhD",
+            "content": [
+              "Relevant bachelor’s degree in the related field.",
+              "Academic transcripts, letters of recommendation, and CV.",
+              "Research proposal for research-based programs or PhD.",
+              "English proficiency depending on program requirements."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Typical Tuition (Undergraduate)",
+            "content": [
+              "£12,000 – £25,000 per year depending on program."
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Accommodation: £500 – £1,200/month depending on city and type.",
+              "Monthly living costs (food, transport, utilities): £600 – £1,000."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Financial Aid",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Chevening Scholarships and Commonwealth Scholarships.",
+              "University merit-based or need-based scholarships.",
+              "Tuition fee reductions for high academic achievers.",
+              "Limited grants for postgraduate research students."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "International students must apply for a UK Student Visa before arrival.",
+              "Requirements include admission offer, financial proof, health insurance, and English test scores.",
+              "Work rights: Students may work part-time up to 20 hours/week during term time, and full-time during vacations."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Common Intakes",
+            "content": [
+              "September (Main Intake)",
+              "January/February (Secondary Intake for select programs)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "usa": {
+    "title": "Study in the USA",
+    "slug": "usa",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in the USA",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in the USA",
+      "description": "The United States offers world-renowned universities, diverse programs, cutting-edge research opportunities, and vibrant cultural experiences for international students.",
+      "image": "/images/study/usa.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The USA is home to some of the most prestigious universities globally, offering flexible and diverse programs across undergraduate, postgraduate, and research levels.",
+          "International students benefit from a strong academic ecosystem, exposure to innovation and technology, and abundant networking and career opportunities."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "English"
+            ]
+          },
+          {
+            "subtitle": "Cost of Study (Tuition)",
+            "content": [
+              "Undergraduate: $20,000 – $50,000 per year depending on university and program.",
+              "Postgraduate: $25,000 – $55,000 per year for master’s programs."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "University scholarships and assistantships",
+              "Government-sponsored or merit-based scholarships",
+              "Private foundations and grants",
+              "Part-time work and internship opportunities"
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "IELTS, TOEFL, PTE",
+              "SAT/ACT for undergraduate programs",
+              "GRE/GMAT for selected graduate programs"
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Bachelor’s, Master’s, PhD, Diplomas, Certificates"
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Main Intake: August/September",
+              "Secondary Intake: January (select universities)"
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "Non-US students require an F-1 or J-1 visa with proof of admission and financial support."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in the USA",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Access to globally recognized universities and programs.",
+              "Diverse cultural experiences and multicultural student community.",
+              "Research opportunities in cutting-edge science, technology, and business.",
+              "Optional Practical Training (OPT) allows students to work post-graduation.",
+              "Strong networking and internship opportunities with leading global companies.",
+              "Flexible academic programs and multidisciplinary learning options."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "The USA offers a broad spectrum of programs aligned with global demand and career readiness."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Computer Science & IT: Software Engineering, Data Science, AI, Cybersecurity.",
+              "Business & Management: Finance, International Business, Marketing, HRM, Entrepreneurship.",
+              "Engineering: Mechanical, Civil, Electrical, Chemical, Aerospace.",
+              "Health Sciences: Nursing, Biomedical Sciences, Public Health, Medicine.",
+              "Arts & Humanities: Literature, Media, Design, Social Sciences, Communication.",
+              "Environmental & Life Sciences: Ecology, Biotechnology, Agriculture.",
+              "Hospitality, Tourism & Event Management.",
+              "Education & Teaching Programs."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high school or equivalent.",
+              "English proficiency (IELTS/TOEFL/PTE).",
+              "SAT/ACT scores for admission to most universities.",
+              "Academic transcripts, recommendation letters, and essays."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Master’s or PhD",
+            "content": [
+              "Relevant bachelor's degree from a recognized institution.",
+              "Academic transcripts, recommendation letters, CV/resume.",
+              "GRE/GMAT for selected programs.",
+              "Research proposal for PhD or research-focused programs.",
+              "English proficiency depending on program requirements."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Typical Tuition (Undergraduate)",
+            "content": [
+              "$20,000 – $50,000 per year depending on program and university."
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Accommodation: $800 – $2,000/month depending on city and housing type.",
+              "Monthly living costs (food, transport, utilities): $600 – $1,200."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Financial Aid",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "University merit-based scholarships and assistantships.",
+              "Government-sponsored and private scholarships for international students.",
+              "Partial tuition reductions based on academic or extracurricular achievements.",
+              "Grants for postgraduate and research students."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "International students must apply for an F-1 or J-1 visa before arrival.",
+              "Documents required: admission letter, proof of funds, health insurance, and valid passport.",
+              "Work rights: limited on-campus work during studies; OPT allows post-study work opportunities."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Common Intakes",
+            "content": [
+              "August/September (main intake for most universities).",
+              "January (secondary intake for select programs)."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "czech-republic": {
+    "title": "Study in Czech Republic",
+    "slug": "czech-republic",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in Czech Republic",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in Czech Republic",
+      "description": "Affordable European education with globally recognized degrees, strong academic tradition, and a safe multicultural environment.",
+      "image": "/images/study/czech-republic.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The Czech Republic offers internationally recognized higher education with many public universities and a blend of historic and modern campus environments.",
+          "Students benefit from a safe, multicultural environment, strong academic tradition, and access to both English-taught and Czech-taught programs.",
+          "Public universities often offer low tuition fees (or free for Czech-taught courses), making the Czech Republic an affordable European destination for international students.",
+          "Living costs are relatively modest compared to many Western European countries, helping students manage expenses while experiencing European culture, history, and student life."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "Czech is the official language, while many universities also offer English-taught programs for international students."
+            ]
+          },
+          {
+            "subtitle": "Cost of Study",
+            "content": [
+              "Czech-taught programs at public universities are often tuition-free for all nationalities. English-taught programs usually charge tuition ranging approximately from €1,000 to €12,000 per year depending on the university and program."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "Students can fund their studies through scholarships, grants, personal savings, part-time work, or student loans. Universities and the Czech government offer financial aid programs for eligible international students."
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "English proficiency tests (IELTS, TOEFL, PTE) for English-taught programs.",
+              "Czech proficiency tests for programs taught in Czech (typically B2 or higher)."
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Bachelor’s, Master’s, Doctorate (PhD), Diplomas, and certificates are available across multiple disciplines."
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Winter intake: Applications usually open in June–July.",
+              "Summer intake: Applications usually open in February–April, depending on the university."
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "International students must obtain a long-term student visa or residence permit to study in the Czech Republic. Approval depends on fulfilling eligibility criteria and proof of sufficient funds."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in Czech Republic",
+        "content": [
+          "The Czech Republic provides high-quality education in a safe, student-friendly environment with strong academic traditions and affordable living."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Affordable tuition: Public universities often charge no tuition for Czech-taught programs.",
+              "Moderate living costs: Accommodation, food, and transportation are less expensive than in Western Europe.",
+              "Diverse programs: Wide range of courses across engineering, IT, business, arts, sciences, and more.",
+              "European experience: Exposure to rich history, culture, and travel opportunities across Europe.",
+              "Work opportunities: International students may work part-time while studying.",
+              "Scholarships and grants: Available for eligible students at certain universities or programs."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "Universities in the Czech Republic offer courses catering to international demand across various fields."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Engineering & Technology: Civil, Mechanical, Electrical, Computer, Environmental, etc.",
+              "Information Technology & Computer Science: Software development, Data Science, AI, Cybersecurity, etc.",
+              "Business & Management: International Business, Finance, Marketing, Economics, etc.",
+              "Health & Life Sciences: Biomedical Sciences, Public Health, allied health courses.",
+              "Arts & Humanities: Social Sciences, Media, Arts, Languages, and Cultural Studies.",
+              "Environmental & Sustainability Studies: Ecology, Environmental Engineering, Renewable Energy.",
+              "Design & Creative Arts: Architecture, Digital Media, Graphic Design, depending on university offerings."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Top Universities",
+        "subsections": [
+          {
+            "subtitle": "Charles University (Prague)",
+            "content": [
+              "One of the oldest and most prestigious universities in Europe, offering a wide range of courses and globally recognized degrees."
+            ]
+          },
+          {
+            "subtitle": "Czech Technical University in Prague (CTU)",
+            "content": [
+              "Known for engineering, IT, and technical courses; popular among international STEM students."
+            ]
+          },
+          {
+            "subtitle": "Masaryk University (Brno)",
+            "content": [
+              "Offers a variety of programs with good student support and lower living costs than Prague."
+            ]
+          },
+          {
+            "subtitle": "Other public universities in smaller cities",
+            "content": [
+              "Provide more affordable living conditions and smaller communities suitable for international students on a budget."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high school or equivalent recognized by the university.",
+              "Proof of language proficiency (English for English-taught, Czech for Czech-taught programs).",
+              "Submission of academic transcripts, application form, admission letter, and proof of financial capability."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate",
+            "content": [
+              "Bachelor’s degree from a recognized institution.",
+              "Proof of language proficiency if required.",
+              "Statement of purpose, recommendation letters, CV/resume, and academic transcripts as requested by the university."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Czech Republic Study Visa",
+        "content": [
+          "International students must obtain a student visa or long-term residence permit. Approval depends on university admission and proof of financial resources."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Valid passport with at least 6 months validity beyond study period.",
+              "Letter of admission from a recognized Czech university.",
+              "Proof of sufficient funds to cover tuition, living expenses, and return travel.",
+              "Health insurance covering the duration of stay.",
+              "Passport-sized photographs as per specifications."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Winter Semester",
+            "content": [
+              "Applications usually open in June–July; classes start in September/October."
+            ]
+          },
+          {
+            "subtitle": "Summer Semester",
+            "content": [
+              "Applications usually open in February–April; classes start in February/March depending on the university."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Czech-taught Programs",
+            "content": [
+              "Often tuition-free at public universities (Czech language proficiency required)."
+            ]
+          },
+          {
+            "subtitle": "English-taught Programs",
+            "content": [
+              "Approx. €1,000–€12,000 per year depending on program and university."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships",
+        "subsections": [
+          {
+            "subtitle": "Government & University Scholarships",
+            "content": [
+              "Merit-based scholarships for eligible international students.",
+              "Some universities provide partial tuition coverage or research grants."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Living Expenses",
+        "subsections": [
+          {
+            "subtitle": "Accommodation",
+            "content": [
+              "€150–€500/month depending on type (dormitory, shared apartment, private rental) and city."
+            ]
+          },
+          {
+            "subtitle": "Food",
+            "content": [
+              "€150–€250/month depending on lifestyle and city."
+            ]
+          },
+          {
+            "subtitle": "Transportation",
+            "content": [
+              "€10–€20/month for public transport with student discount."
+            ]
+          },
+          {
+            "subtitle": "Miscellaneous",
+            "content": [
+              "€50–€100/month for personal expenses, study materials, leisure, and clothing."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Post-study Work Opportunities",
+        "content": [
+          "After graduation, students can apply for a work permit or EU Blue Card to gain professional experience in the Czech Republic or across the European Union."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Engineering & IT: Opportunities in software development, data science, AI, and technical fields.",
+              "Business & Management: Roles in finance, marketing, HR, international trade, and operations.",
+              "Health & Life Sciences: Opportunities in biomedical research, public health, and allied health.",
+              "Arts & Humanities: Careers in media, culture, design, and international business.",
+              "Emerging sectors: Renewable energy, digital services, research projects, and startups provide competitive opportunities."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "new-zealand": {
+    "title": "Study in New Zealand",
+    "slug": "new-zealand",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in New Zealand",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in New Zealand",
+      "description": "A globally respected education system, world-class universities, multicultural lifestyle, and exceptional post-study work opportunities in a safe and progressive country.",
+      "image": "/images/study/new-zealand.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "New Zealand is consistently recognised for its high-quality education system, research-intensive universities, and student-friendly lifestyle. The country offers a safe, innovative, and multicultural environment ideal for international students seeking academic excellence and global opportunities.",
+          "With strong ties to industry, flexible pathways, and strong post-study work rights, New Zealand is one of the most desirable destinations for students pursuing career-focused education."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "English (primary), Māori (official language), New Zealand Sign Language"
+            ]
+          },
+          {
+            "subtitle": "Cost of Study (Tuition)",
+            "content": [
+              "Undergraduate: ~NZ$22,000 – NZ$32,000/year depending on discipline.",
+              "Postgraduate: ~NZ$26,000 – NZ$37,000/year for taught master’s programs."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "University scholarships",
+              "New Zealand Government Scholarships (limited)",
+              "Merit-based financial aid",
+              "Part-time work during studies"
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "IELTS, TOEFL, PTE (English-taught programs)",
+              "Some programs may request portfolio or prior experience"
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Diplomas, Bachelor’s, Graduate Diplomas, Master’s, PhD"
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Main Intake: February",
+              "Secondary Intake: July",
+              "Additional intakes may be available for select programs"
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "International students require a Student Visa with proof of funds, medical insurance, and an admission letter."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in New Zealand",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "World-class universities ranked among the top globally, known for research and innovation.",
+              "Safe, peaceful, and multicultural environment with a high quality of life.",
+              "Flexible work rights: students can work up to 20 hours per week while studying.",
+              "Post-Study Work Visa (up to 3 years) for eligible qualifications.",
+              "Industry-aligned curriculum providing practical, hands-on learning.",
+              "Breathtaking natural landscapes and a balanced lifestyle supporting overall wellbeing."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "New Zealand universities offer a mix of academic, research, and vocational programs highly aligned with global industry needs."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Information Technology: Software Engineering, Cybersecurity, Data Science, Cloud Computing.",
+              "Business & Management: International Business, Accounting, Finance, Marketing.",
+              "Engineering: Civil, Mechanical, Electrical, Mechatronics, Environmental Engineering.",
+              "Health Sciences: Nursing, Public Health, Medical Laboratory Science.",
+              "Agriculture & Environmental Sciences: Forestry, Horticulture, Environmental Science, Sustainable Development.",
+              "Tourism & Hospitality Management.",
+              "Creative Arts & Media: Digital Media, Film, Animation, Design.",
+              "Education & Teaching Qualifications."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high-school or equivalent qualification.",
+              "English proficiency test results (IELTS/TOEFL/PTE).",
+              "Transcripts, academic documents, and identification proof."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Master’s or PhD",
+            "content": [
+              "Relevant bachelor's degree in a related field.",
+              "Academic transcripts, letters of recommendation, and CV.",
+              "Research proposal (for research-based programs or PhD).",
+              "English proficiency requirements depending on the university."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Typical Tuition (Undergraduate)",
+            "content": [
+              "~NZ$22,000 – NZ$32,000 per year depending on the program."
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Accommodation: ~NZ$800 – NZ$1,500/month depending on city.",
+              "Monthly living costs (food, transport, utilities): ~NZ$700 – NZ$1,200."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Financial Aid",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "New Zealand Government Scholarships (limited and competitive).",
+              "University-specific scholarships based on merit or research potential.",
+              "Partial tuition fee waivers depending on academic performance.",
+              "Grants for postgraduate and PhD students with strong research profiles."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "International students must apply for a New Zealand Student Visa before arrival.",
+              "Requirements include: offer letter, financial proof for tuition + living expenses, medical insurance, and a valid passport.",
+              "Students may work part-time (up to 20 hours/week) and full-time during holidays depending on visa conditions."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Common Intakes",
+            "content": [
+              "February (major intake across most universities)",
+              "July (secondary intake)",
+              "Rolling intakes for vocational/technical programs depending on the institution"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "malaysia": {
+    "title": "Study in Malaysia",
+    "slug": "malaysia",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in Malaysia",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in Malaysia",
+      "description": "Malaysia offers affordable, high-quality education with globally recognized universities, multicultural experiences, and a welcoming environment for international students.",
+      "image": "/images/study/malaysia.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Malaysia is a rapidly growing international education destination, offering globally recognized degrees, modern universities, and a safe, multicultural environment.",
+          "With English-taught programs, affordable tuition, and a diverse student community, Malaysia provides an ideal environment for students seeking international exposure without high living costs."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "Malay (official), English widely used in universities, Mandarin, Tamil"
+            ]
+          },
+          {
+            "subtitle": "Cost of Study (Tuition)",
+            "content": [
+              "Undergraduate: ~MYR 20,000 – MYR 40,000 per year depending on program and university.",
+              "Postgraduate: ~MYR 25,000 – MYR 50,000 per year."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "University scholarships and bursaries",
+              "Government-funded scholarships for international students",
+              "Merit-based or need-based financial aid",
+              "Part-time work opportunities allowed for eligible students"
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "IELTS, TOEFL, PTE for English-taught programs"
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Diplomas, Bachelor’s, Master’s, PhD, Certificates"
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Main Intake: September",
+              "Secondary Intake: February/April for select programs"
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "International students require a Student Pass issued by the Malaysian Immigration Department with proof of admission and financial capability."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in Malaysia",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Affordable tuition and living costs compared to many Western countries.",
+              "Globally recognized degrees and quality education standards.",
+              "Multicultural and English-friendly environment for international students.",
+              "Opportunities to work part-time while studying to cover expenses.",
+              "Proximity to other Southeast Asian countries for travel and cultural experiences.",
+              "Safe and welcoming environment with modern cities and campus facilities."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "Malaysia offers a wide range of academic programs aligned with global industry needs."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Information Technology & Computer Science: Software Engineering, Data Science, Cybersecurity, AI.",
+              "Business & Management: Finance, International Business, Marketing, Accounting, Entrepreneurship.",
+              "Engineering: Civil, Mechanical, Electrical, Chemical, Electronics.",
+              "Health Sciences: Nursing, Biomedical Sciences, Pharmacy, Public Health.",
+              "Hospitality & Tourism Management: Hotel management, Tourism studies, Event management.",
+              "Arts & Design: Multimedia, Graphic Design, Architecture, Fine Arts.",
+              "Environmental & Sustainability Studies."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high-school or equivalent qualification.",
+              "English proficiency test (IELTS/TOEFL/PTE).",
+              "Academic transcripts and certificates."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Master’s or PhD",
+            "content": [
+              "Relevant bachelor's degree from a recognized institution.",
+              "Academic transcripts, letters of recommendation, CV.",
+              "Research proposal for PhD or research-focused programs.",
+              "English proficiency depending on program requirements."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Typical Tuition (Undergraduate)",
+            "content": [
+              "~MYR 20,000 – MYR 40,000 per year depending on program and university."
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Accommodation: MYR 500 – MYR 1,500/month depending on city and type.",
+              "Monthly living costs (food, transport, utilities): MYR 800 – MYR 1,200."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Financial Aid",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "University-specific scholarships based on merit or need.",
+              "Government-funded international student scholarships.",
+              "Tuition fee discounts for high academic achievers.",
+              "Partial funding options for postgraduate and research students."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Students must obtain a Student Pass issued by the Malaysian Immigration Department.",
+              "Requirements: offer letter from a recognized university, proof of financial resources, valid passport, and health insurance.",
+              "Part-time work allowed for eligible students during term time, usually up to 20 hours/week."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Common Intakes",
+            "content": [
+              "September (Main Intake)",
+              "February/April (Secondary Intake for select programs)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "indonesia": {
+    "title": "Study in Indonesia",
+    "slug": "indonesia",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in Indonesia",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in Indonesia",
+      "description": "Indonesia offers a diverse cultural experience, affordable education, and growing universities with international programs suitable for global students.",
+      "image": "/images/study/indonesia.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Indonesia is an emerging destination for international students, providing affordable education and diverse cultural experiences.",
+          "With English-taught programs in many universities, Indonesia allows students to gain global exposure while exploring Southeast Asia."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "Indonesian (Bahasa Indonesia), English widely used in universities, regional languages"
+            ]
+          },
+          {
+            "subtitle": "Cost of Study (Tuition)",
+            "content": [
+              "Undergraduate: ~IDR 20,000,000 – IDR 50,000,000 per year depending on program and university.",
+              "Postgraduate: ~IDR 30,000,000 – IDR 60,000,000 per year."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "University scholarships and bursaries",
+              "Government scholarships for international students",
+              "Merit-based or need-based financial aid",
+              "Part-time work opportunities allowed for eligible students"
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "IELTS, TOEFL, PTE for English-taught programs"
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Diplomas, Bachelor’s, Master’s, PhD, Certificates"
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Main Intake: August/September",
+              "Secondary Intake: February/March for select programs"
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "International students require a student visa issued by the Indonesian Immigration authorities, with proof of admission and financial capability."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in Indonesia",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Affordable tuition and living costs compared to many countries.",
+              "Cultural diversity and a rich historical environment.",
+              "Growing universities offering internationally recognized degrees.",
+              "Opportunities to work part-time while studying to cover expenses.",
+              "Proximity to other Southeast Asian countries for travel and cultural experiences.",
+              "Safe and welcoming environment with modern campus facilities."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "Indonesia offers a wide range of academic programs aligned with global industry needs."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Information Technology & Computer Science: Software Engineering, Data Science, Cybersecurity, AI.",
+              "Business & Management: Finance, International Business, Marketing, Accounting, Entrepreneurship.",
+              "Engineering: Civil, Mechanical, Electrical, Chemical, Electronics.",
+              "Health Sciences: Nursing, Biomedical Sciences, Pharmacy, Public Health.",
+              "Hospitality & Tourism Management: Hotel management, Tourism studies, Event management.",
+              "Arts & Design: Multimedia, Graphic Design, Architecture, Fine Arts.",
+              "Environmental & Sustainability Studies."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high-school or equivalent qualification.",
+              "English proficiency test (IELTS/TOEFL/PTE).",
+              "Academic transcripts and certificates."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Master’s or PhD",
+            "content": [
+              "Relevant bachelor's degree from a recognized institution.",
+              "Academic transcripts, letters of recommendation, CV.",
+              "Research proposal for PhD or research-focused programs.",
+              "English proficiency depending on program requirements."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Typical Tuition (Undergraduate)",
+            "content": [
+              "~IDR 20,000,000 – IDR 50,000,000 per year depending on program and university."
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Accommodation: IDR 1,500,000 – IDR 5,000,000/month depending on city and type.",
+              "Monthly living costs (food, transport, utilities): IDR 2,000,000 – IDR 4,000,000."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Financial Aid",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "University-specific scholarships based on merit or need.",
+              "Government-funded international student scholarships.",
+              "Tuition fee discounts for high academic achievers.",
+              "Partial funding options for postgraduate and research students."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Students must obtain a student visa issued by Indonesian Immigration authorities.",
+              "Requirements: offer letter from a recognized university, proof of financial resources, valid passport, and health insurance.",
+              "Part-time work allowed for eligible students during term time, usually up to 20 hours/week."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Common Intakes",
+            "content": [
+              "August/September (Main Intake)",
+              "February/March (Secondary Intake for select programs)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "uae": {
+    "title": "Study in UAE",
+    "slug": "uae",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in UAE",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in UAE",
+      "description": "The UAE offers modern universities, globally recognized programs, and a multicultural environment with excellent infrastructure and career opportunities for international students.",
+      "image": "/images/study/uae.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The UAE is a hub for international education in the Middle East, offering high-quality programs in diverse fields.",
+          "Students benefit from English-taught courses, innovative teaching methodologies, and strong industry connections."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "Arabic (official), English widely used in universities"
+            ]
+          },
+          {
+            "subtitle": "Cost of Study (Tuition)",
+            "content": [
+              "Undergraduate: ~AED 40,000 – AED 80,000 per year depending on program and university.",
+              "Postgraduate: ~AED 50,000 – AED 100,000 per year."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "University scholarships and bursaries",
+              "Government scholarships for international students",
+              "Merit-based or need-based financial aid",
+              "Part-time work opportunities allowed for eligible students"
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "IELTS, TOEFL, PTE for English-taught programs"
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Diplomas, Bachelor’s, Master’s, PhD, Certificates"
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Main Intake: September",
+              "Secondary Intake: January/February for select programs"
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "International students require a Student Visa issued by the UAE authorities with proof of admission and financial capability."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in UAE",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "World-class infrastructure and modern campus facilities.",
+              "Globally recognized universities and high-quality education.",
+              "Multicultural and English-friendly environment for international students.",
+              "Opportunities for part-time work and internships in top industries.",
+              "Strategic location for travel and regional networking.",
+              "Safe, secure, and welcoming environment for students."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "The UAE offers a variety of programs catering to international standards and industry needs."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Information Technology & Computer Science: Software Engineering, Data Science, Cybersecurity, AI.",
+              "Business & Management: Finance, International Business, Marketing, Accounting, Entrepreneurship.",
+              "Engineering: Civil, Mechanical, Electrical, Chemical, Electronics.",
+              "Health Sciences: Nursing, Biomedical Sciences, Pharmacy, Public Health.",
+              "Hospitality & Tourism Management: Hotel management, Tourism studies, Event management.",
+              "Arts & Design: Multimedia, Graphic Design, Architecture, Fine Arts.",
+              "Environmental & Sustainability Studies."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high-school or equivalent qualification.",
+              "English proficiency test (IELTS/TOEFL/PTE).",
+              "Academic transcripts and certificates."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Master’s or PhD",
+            "content": [
+              "Relevant bachelor's degree from a recognized institution.",
+              "Academic transcripts, letters of recommendation, CV.",
+              "Research proposal for PhD or research-focused programs.",
+              "English proficiency depending on program requirements."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Typical Tuition (Undergraduate)",
+            "content": [
+              "~AED 40,000 – AED 80,000 per year depending on program and university."
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Accommodation: AED 2,500 – AED 6,000/month depending on city and type.",
+              "Monthly living costs (food, transport, utilities): AED 2,000 – AED 4,000."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Financial Aid",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "University-specific scholarships based on merit or need.",
+              "Government-funded international student scholarships.",
+              "Tuition fee discounts for high academic achievers.",
+              "Partial funding options for postgraduate and research students."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Students must obtain a student visa issued by UAE immigration authorities.",
+              "Requirements: offer letter from a recognized university, proof of financial resources, valid passport, and health insurance.",
+              "Part-time work allowed for eligible students during term time, usually up to 20 hours/week."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Common Intakes",
+            "content": [
+              "September (Main Intake)",
+              "January/February (Secondary Intake for select programs)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "thailand": {
+    "title": "Study in Thailand",
+    "slug": "thailand",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in Thailand",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in Thailand",
+      "description": "Thailand offers affordable and high-quality education with internationally recognized programs, vibrant culture, and a welcoming environment for international students.",
+      "image": "/images/study/thailand.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Thailand is a popular destination for international students seeking quality education at affordable costs.",
+          "Students benefit from English-taught programs, cultural experiences, and a friendly and safe environment."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "Thai (official), English widely used in universities"
+            ]
+          },
+          {
+            "subtitle": "Cost of Study (Tuition)",
+            "content": [
+              "Undergraduate: ~THB 150,000 – THB 300,000 per year depending on program and university.",
+              "Postgraduate: ~THB 200,000 – THB 400,000 per year."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "University scholarships and bursaries",
+              "Government-funded scholarships for international students",
+              "Merit-based or need-based financial aid",
+              "Part-time work opportunities allowed for eligible students"
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "IELTS, TOEFL, PTE for English-taught programs"
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Diplomas, Bachelor’s, Master’s, PhD, Certificates"
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Main Intake: August",
+              "Secondary Intake: January for select programs"
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "International students require a Non-Immigrant ED Visa issued by Thai authorities with proof of admission and financial capability."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in Thailand",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Affordable tuition and living costs compared to Western countries.",
+              "High-quality education with globally recognized universities.",
+              "Multicultural and English-friendly environment.",
+              "Opportunities to work part-time while studying to cover expenses.",
+              "Rich cultural experiences and proximity to other Southeast Asian countries.",
+              "Safe, welcoming, and vibrant student life with modern facilities."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "Thailand offers a wide range of academic programs aligned with global industry needs."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Information Technology & Computer Science: Software Engineering, Data Science, Cybersecurity, AI.",
+              "Business & Management: Finance, International Business, Marketing, Accounting, Entrepreneurship.",
+              "Engineering: Civil, Mechanical, Electrical, Chemical, Electronics.",
+              "Health Sciences: Nursing, Biomedical Sciences, Pharmacy, Public Health.",
+              "Hospitality & Tourism Management: Hotel management, Tourism studies, Event management.",
+              "Arts & Design: Multimedia, Graphic Design, Architecture, Fine Arts.",
+              "Environmental & Sustainability Studies."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high-school or equivalent qualification.",
+              "English proficiency test (IELTS/TOEFL/PTE).",
+              "Academic transcripts and certificates."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Master’s or PhD",
+            "content": [
+              "Relevant bachelor's degree from a recognized institution.",
+              "Academic transcripts, letters of recommendation, CV.",
+              "Research proposal for PhD or research-focused programs.",
+              "English proficiency depending on program requirements."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Typical Tuition (Undergraduate)",
+            "content": [
+              "~THB 150,000 – THB 300,000 per year depending on program and university."
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Accommodation: THB 5,000 – THB 15,000/month depending on city and type.",
+              "Monthly living costs (food, transport, utilities): THB 8,000 – THB 12,000."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Financial Aid",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "University-specific scholarships based on merit or need.",
+              "Government-funded scholarships for international students.",
+              "Tuition fee discounts for high academic achievers.",
+              "Partial funding options for postgraduate and research students."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Students must obtain a Non-Immigrant ED Visa issued by Thai authorities.",
+              "Requirements: offer letter from a recognized university, proof of financial resources, valid passport, and health insurance.",
+              "Part-time work allowed for eligible students during term time, usually up to 20 hours/week."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Common Intakes",
+            "content": [
+              "August (Main Intake)",
+              "January (Secondary Intake for select programs)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "singapore": {
+    "title": "Study in Singapore",
+    "slug": "singapore",
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Study Abroad",
+          "href": "/study-abroad"
+        },
+        {
+          "label": "Study in Singapore",
+          "href": ""
+        }
+      ],
+      "colorText": "Study in Singapore",
+      "description": "Singapore is a premier education hub in Asia, offering world-class universities, globally recognized degrees, a multicultural environment, and a safe, dynamic city for international students.",
+      "image": "/images/study/singapore.jpg"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Singapore is a top destination for international students seeking high-quality education with a global reputation.",
+          "English is the primary language of instruction, and the country offers cutting-edge facilities, research opportunities, and a vibrant multicultural environment."
+        ]
+      },
+      {
+        "title": "Key Facts",
+        "subsections": [
+          {
+            "subtitle": "Language Spoken",
+            "content": [
+              "English (official, primary language of instruction), Mandarin, Malay, Tamil"
+            ]
+          },
+          {
+            "subtitle": "Cost of Study (Tuition)",
+            "content": [
+              "Undergraduate: ~SGD 20,000 – SGD 50,000 per year depending on program and university.",
+              "Postgraduate: ~SGD 25,000 – SGD 60,000 per year."
+            ]
+          },
+          {
+            "subtitle": "Funding Sources",
+            "content": [
+              "University-specific scholarships for merit-based achievements",
+              "Government-funded scholarships for international students",
+              "Private scholarships and financial aid programs",
+              "Part-time work allowed under student pass regulations"
+            ]
+          },
+          {
+            "subtitle": "Exams Required",
+            "content": [
+              "IELTS, TOEFL, PTE for English-taught programs"
+            ]
+          },
+          {
+            "subtitle": "Degrees Offered",
+            "content": [
+              "Diplomas, Bachelor’s, Master’s, PhD, Certificates"
+            ]
+          },
+          {
+            "subtitle": "Intakes",
+            "content": [
+              "Main Intake: August",
+              "Secondary Intake: January/February for select programs"
+            ]
+          },
+          {
+            "subtitle": "Visa",
+            "content": [
+              "International students require a Student Pass issued by Singapore Immigration & Checkpoints Authority (ICA) with proof of admission and financial capability."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Studying in Singapore",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "High-quality education with globally recognized universities and degrees.",
+              "Safe, clean, and technologically advanced environment for international students.",
+              "English-taught programs with a multicultural student community.",
+              "Opportunities for internships and part-time work while studying.",
+              "Gateway to global business, research, and innovation opportunities in Asia.",
+              "Modern campuses with excellent facilities and support services."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Popular Courses",
+        "content": [
+          "Singapore offers a wide array of programs catering to global industry demands."
+        ],
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Information Technology & Computer Science: Software Engineering, Data Science, Cybersecurity, AI.",
+              "Business & Management: Finance, International Business, Marketing, Accounting, Entrepreneurship.",
+              "Engineering: Civil, Mechanical, Electrical, Chemical, Electronics.",
+              "Health Sciences: Nursing, Biomedical Sciences, Pharmacy, Public Health.",
+              "Hospitality & Tourism Management: Hotel management, Tourism studies, Event management.",
+              "Arts & Design: Multimedia, Graphic Design, Architecture, Fine Arts.",
+              "Environmental & Sustainability Studies."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Requirements to Study",
+        "subsections": [
+          {
+            "subtitle": "Undergraduate",
+            "content": [
+              "Completion of high-school or equivalent qualification.",
+              "English proficiency test (IELTS/TOEFL/PTE).",
+              "Academic transcripts and certificates."
+            ]
+          },
+          {
+            "subtitle": "Postgraduate / Master’s or PhD",
+            "content": [
+              "Relevant bachelor's degree from a recognized institution.",
+              "Academic transcripts, letters of recommendation, CV.",
+              "Research proposal for PhD or research-focused programs.",
+              "English proficiency depending on program requirements."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cost of Studying",
+        "subsections": [
+          {
+            "subtitle": "Typical Tuition (Undergraduate)",
+            "content": [
+              "~SGD 20,000 – SGD 50,000 per year depending on program and university."
+            ]
+          },
+          {
+            "subtitle": "Living Expenses (approx.)",
+            "content": [
+              "Accommodation: SGD 700 – SGD 2,000/month depending on city and type.",
+              "Monthly living costs (food, transport, utilities): SGD 800 – SGD 1,500."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Scholarships & Financial Aid",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Merit-based scholarships offered by universities.",
+              "Government-funded international student scholarships.",
+              "Partial tuition fee support and financial aid programs for eligible students.",
+              "Funding options for postgraduate and research students."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Visa / Study Permit",
+        "subsections": [
+          {
+            "subtitle": "",
+            "content": [
+              "Students must obtain a Student Pass issued by Singapore ICA.",
+              "Requirements: offer letter from a recognized university, proof of financial resources, valid passport, and health insurance.",
+              "Part-time work is allowed under Student Pass regulations, usually up to 16 hours/week during term time."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Intakes",
+        "subsections": [
+          {
+            "subtitle": "Common Intakes",
+            "content": [
+              "August (Main Intake)",
+              "January/February (Secondary Intake for select programs)"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

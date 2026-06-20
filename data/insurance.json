@@ -1,0 +1,503 @@
+{
+  "health-insurance-australia": {
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Health Insurance for Students",
+          "href": "/health-insurance-for-students"
+        },
+        {
+          "label": "Health Insurance in Australia",
+          "href": ""
+        }
+      ],
+      "heading": "Health Insurance for Students in",
+      "colorText": "Australia",
+      "description": "Comprehensive Overseas Student Health Cover (OSHC) designed to keep international students safe, healthy, and financially protected while studying in Australia.",
+      "image": "/images/australia/banner.png"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Australia offers a robust healthcare system that is safe, accessible, and student-friendly. With a combination of public and private healthcare services, students can receive medical attention without financial strain.",
+          "International students can also access scholarships and financial aid while enjoying the benefits of one of the world's best healthcare systems."
+        ],
+        "image": "/images/doctor-group.webp"
+      },
+      {
+        "title": "Types of Healthcare Systems in Australia",
+        "content": [
+          "The healthcare system is divided into public and private systems. Students may access either or both depending on their needs."
+        ],
+        "subsections": [
+          {
+            "subtitle": "Public Health System",
+            "content": [
+              "Public healthcare is provided through hospitals, community-based services, and affiliated organizations. Australian residents and eligible students can access services free or at a reduced cost through Medicare, the universal healthcare scheme."
+            ]
+          },
+          {
+            "subtitle": "Private Health System",
+            "content": [
+              "Private healthcare is delivered by private hospitals, specialists, and allied health clinics. Services are funded by a mix of government support and private payments, providing flexible and often faster access to care."
+            ]
+          }
+        ],
+        "image": "/images/australia/HealthInsuranceAustraliaTypesofHealthcareSystemsinAustralia.jpeg"
+      },
+      {
+        "title": "Overseas Student Health Cover (OSHC)",
+        "content": [
+          "OSHC is mandatory for international students to cover medical and hospital costs in Australia. It ensures access to essential healthcare without financial burden.",
+          "Basic OSHC covers doctor visits, hospital treatments, pharmaceuticals, ambulance services, and private hospital access. Additional coverage options for dental, optical, and physiotherapy may be available through some providers."
+        ],
+        "image": "/images/australia/HealthInsuranceAustraliaOverseasStudentHealthCoverOSHC.jpeg"
+      },
+      {
+        "title": "Why Health Cover is Required",
+        "content": [
+          "International students must maintain health insurance for the duration of their stay under visa condition 8501. Continuous coverage protects students from unexpected medical expenses and ensures visa compliance.",
+          "Coverage must remain valid if students extend their studies, requiring a new OSHC policy with no lapses."
+        ],
+        "image": "/images/australia/HealthInsuranceAustraliaWhyHealthCoverisRequire.jpeg"
+      },
+      {
+        "title": "Cost and Providers",
+        "content": [
+          "OSHC cost depends on study duration, visa type, and number of people covered. Approved providers include ahm OSHC, Allianz Care Australia, Bupa, Medibank, and nib.",
+          "Students should compare providers to select coverage that meets their medical and financial needs."
+        ],
+        "image": "/images/australia/HealthInsuranceAustraliaCostandProvider.jpeg"
+      },
+      {
+        "title": "Age and Coverage Options",
+        "content": [
+          "OSHC is required for all international students and dependent family members under 18. Exceptions exist for certain countries such as Belgium, Norway, and Sweden.",
+          "Coverage can be single, dual-family (student + partner/child), or multi-family (student + multiple dependents)."
+        ],
+        "image": "/images/australia/HealthInsuranceAustraliaAgeandCoverageOption.jpeg"
+      },
+      {
+        "title": "How to Apply",
+        "content": [
+          "Students can obtain OSHC through their education provider, who may schedule payments, or they can purchase directly from an approved health fund. Continuous coverage is mandatory throughout the study period."
+        ],
+        "image": "/images/doctors.webp"
+      }
+    ]
+  },
+  "health-insurance-canada": {
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Health Insurance for Students",
+          "href": "/health-insurance-for-students"
+        },
+        {
+          "label": "Health Insurance in Canada",
+          "href": ""
+        }
+      ],
+      "heading": "Health Insurance for Students in",
+      "colorText": "Canada",
+      "description": "Comprehensive health coverage for international students in Canada. Understand provincial healthcare options and private insurance plans to stay protected during your studies.",
+      "image": "/images/canada/banner.png"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "Canada has a high-quality healthcare system that is publicly funded but managed by each province individually. International students are not automatically covered by provincial plans in most provinces, so proper health insurance is essential.",
+          "Having insurance ensures students can access medical services without incurring large out-of-pocket costs and focus on their studies stress-free."
+        ]
+      },
+      {
+        "title": "Healthcare by Province",
+        "content": [
+          "Each Canadian province and territory has its own rules for international student health insurance. Some provinces offer coverage under their provincial plans, while others require private insurance."
+        ],
+        "subsections": [
+          {
+            "subtitle": "Provincial Coverage Examples",
+            "content": [
+              "Alberta: Coverage available; minimum 12-month study permit and residency required.",
+              "British Columbia: Coverage available; minimum 6-month study permit.",
+              "Manitoba: Coverage available; minimum 6-month study permit and residency.",
+              "Ontario: Government-funded insurance generally not available for international students.",
+              "Quebec: Coverage available with some exceptions.",
+              "Other provinces: Check specific requirements before arrival."
+            ]
+          }
+        ],
+        "image": "/images/canada/province.jpeg"
+      },
+      {
+        "title": "Types of Health Insurance Plans",
+        "content": [
+          "Students can choose from several types of insurance based on their needs, including emergency coverage, long-term major medical plans, and travel medical insurance."
+        ],
+        "subsections": [
+          {
+            "subtitle": "International Student Health Insurance",
+            "content": [
+              "Provides emergency medical evacuation, mental health coverage, and protection for sports injuries."
+            ]
+          },
+          {
+            "subtitle": "International Travel Medical Insurance",
+            "content": [
+              "Covers emergency medical situations during travel and supplements existing insurance plans."
+            ]
+          },
+          {
+            "subtitle": "International Major Medical Insurance",
+            "content": [
+              "Long-term coverage for students and their families, renewable annually, covering a wide range of medical expenses."
+            ]
+          }
+        ],
+        "image": "/images/canada/plans.jpeg"
+      },
+      {
+        "title": "Why Health Insurance is Required",
+        "content": [
+          "International students must maintain insurance for the duration of their studies. Without it, medical costs can be prohibitively expensive, for example, an MRI scan could cost CAD 900–2,400.",
+          "Proper coverage ensures students comply with university requirements and protects them financially in case of illness or accidents."
+        ],
+        "image": "/images/canada/why-health-insurance.jpeg"
+      },
+      {
+        "title": "Cost and Providers",
+        "content": [
+          "Health insurance costs vary depending on the province, study duration, and plan type. Average yearly premiums range from CAD 600–900.",
+          "Students should compare providers such as Guard.Me, Sun Life, and private insurers to select a plan that fits their needs."
+        ],
+        "image": "/images/canada/provider.jpeg"
+      },
+      {
+        "title": "Age and Coverage Options",
+        "content": [
+          "Coverage is typically required for all international students and their dependent family members. Students may select individual or family plans depending on their situation.",
+          "Some provinces may have specific eligibility requirements based on age or residency."
+        ],
+        "image": "/images/canada/coverage.jpeg"
+      },
+      {
+        "title": "How to Apply",
+        "content": [
+          "Students should check if their province offers a government plan. If yes, apply through the provincial website. If not, purchase a private plan before arrival.",
+          "Ensure continuous coverage throughout the study period to avoid lapses and maintain compliance with visa requirements."
+        ]
+      }
+    ]
+  },
+  "health-insurance-usa": {
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Health Insurance for Students",
+          "href": "/health-insurance-for-students"
+        },
+        {
+          "label": "Health Insurance in USA",
+          "href": ""
+        }
+      ],
+      "heading": "Health Insurance for Students in",
+      "colorText": "USA",
+      "description": "Comprehensive health coverage for international students in the United States. Understand university-sponsored and private insurance options to stay protected during your studies.",
+      "image": "/images/usa/banner.png"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The United States does not have a nationalized healthcare system, making health insurance essential for international students. Without coverage, students would have to pay out-of-pocket for all medical services, which can be extremely expensive.",
+          "Having health insurance ensures students can access medical care, protect their finances, and comply with university requirements."
+        ]
+      },
+      {
+        "title": "Why Health Insurance is Required",
+        "content": [
+          "Health insurance is crucial for international students in the USA. Although the government does not mandate coverage, nearly all universities do.",
+          "Lack of insurance can affect both health and financial stability due to the high cost of medical services."
+        ],
+        "image": "/images/usa/HealthInsuranceUSAWhyHealthInsuranceisRequire.jpeg"
+      },
+      {
+        "title": "Types of Health Insurance Plans",
+        "content": [
+          "International students can choose plans depending on their university requirements and personal preferences."
+        ],
+        "subsections": [
+          {
+            "subtitle": "Mandatory Group Plan",
+            "content": [
+              "Some universities require students to purchase a pre-defined insurance plan with specific coverage levels."
+            ]
+          },
+          {
+            "subtitle": "Mandatory Group with Waiver Option",
+            "content": [
+              "Certain universities allow students to opt out of the school's plan if they have adequate personal insurance. Approval requires submitting a waiver form signed by both the student and the insurance company."
+            ]
+          },
+          {
+            "subtitle": "Optional Plan",
+            "content": [
+              "Some institutions allow students to select any insurance plan. Students should compare multiple options to ensure sufficient coverage."
+            ]
+          }
+        ],
+        "image": "/images/HealthInsuranceUSATypesofHealthInsurancePlan.jpeg"
+      },
+      {
+        "title": "Benefits of Health Insurance",
+        "content": [
+          "Health insurance provides access to high-quality medical care at reduced costs and peace of mind. Students can focus on their studies knowing they are protected against unexpected medical expenses.",
+          "Insurance plans offer a mix of benefits, coverage, and financial value suitable for international students."
+        ],
+        "image": "/images/HealthInsuranceUSABenefitsofHealthInsuranc.jpeg"
+      },
+      {
+        "title": "Cost and Providers",
+        "content": [
+          "Costs vary depending on the study duration, coverage type, and age of the student. Annual premiums generally range from USD 500 to 1,000.",
+          "Students should compare providers such as ISO, Compass, StudentSecure, or private insurers to find plans that meet their needs."
+        ],
+        "image": "/images/HealthInsuranceUSACostandProvider.jpeg"
+      },
+      {
+        "title": "Age and Coverage Options",
+        "content": [
+          "Plans are typically designed for young adult students and may offer individual or family coverage. Premiums are adjusted based on the student's age and level of coverage required."
+        ],
+        "image": "/images/HealthInsuranceUSAAgeandCoverageOption.jpeg"
+      },
+      {
+        "title": "Length and Level of Coverage",
+        "content": [
+          "University-sponsored plans often cover students until they finish their studies at that institution, including accident, emergency, ambulance, GP services, and treatment of new illnesses.",
+          "Dental and vision care may not be included, so students can purchase additional private insurance for full coverage."
+        ],
+        "image": "/images/HealthInsuranceUSALengthandLevelofCoverag.jpeg"
+      },
+      {
+        "title": "How to Apply",
+        "content": [
+          "Check whether your university has a mandatory group insurance plan and how it is billed (tuition or separate payment).",
+          "If a waiver is allowed, submit the form with proof of existing coverage.",
+          "If the university does not provide coverage or it is insufficient, research private insurers, compare benefits, select a plan, and pay the premium before arrival."
+        ]
+      }
+    ]
+  },
+  "health-insurance-uk": {
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Health Insurance for Students",
+          "href": "/health-insurance-for-students"
+        },
+        {
+          "label": "Health Insurance in UK",
+          "href": ""
+        }
+      ],
+      "heading": "Health Insurance for Students in",
+      "colorText": "UK",
+      "description": "Comprehensive guidance for international students on healthcare in the UK, including NHS registration, Immigration Health Surcharge, and private insurance options.",
+      "image": "/images/uk/banner.png"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The United Kingdom offers one of the world's best and most advanced healthcare systems, making it safe and convenient for international students to study there.",
+          "International students benefit from the National Health Service (NHS) and can also choose private health insurance depending on course length or personal preference."
+        ]
+      },
+      {
+        "title": "NHS and How it Works",
+        "content": [
+          "The National Health Service (NHS) provides first-class medical treatment to all legal residents, including international students.",
+          "Students should register with a local General Practitioner (GP) clinic upon arrival. This is the primary point for medical consultations and treatment."
+        ],
+        "image": "/images/uk/HealthInsuranceUKNHSandHowitWork.jpeg"
+      },
+      {
+        "title": "Why Health Insurance is Required",
+        "content": [
+          "Health insurance ensures international students can access healthcare without worrying about unexpected medical costs.",
+          "Most UK visa applications require proof of health insurance, either through NHS or private coverage."
+        ],
+        "image": "/images/uk/HealthInsuranceUKWhyHealthInsuranceisRequire.jpeg"
+      },
+      {
+        "title": "Types of Health Insurance Plans",
+        "content": [
+          "Students are generally entitled to NHS coverage if their course is six months or longer. Private insurance is optional for shorter courses or additional coverage."
+        ],
+        "subsections": [
+          {
+            "subtitle": "NHS Coverage",
+            "content": [
+              "Automatic healthcare access for eligible international students. Covers GP visits, hospital treatment, and emergency care."
+            ]
+          },
+          {
+            "subtitle": "Private Healthcare Insurance",
+            "content": [
+              "Optional coverage for students on shorter courses or for services not included under NHS, such as dental and optical care."
+            ]
+          }
+        ],
+        "image": "/images/uk/HealthInsuranceUKNHSandHowitWork.jpeg"
+      },
+      {
+        "title": "Benefits of Health Insurance",
+        "content": [
+          "Provides access to high-quality medical care, emergency support, and financial protection.",
+          "Peace of mind allows students to focus on studies and maintain overall well-being while in the UK."
+        ],
+        "image": "/images/uk/HealthInsuranceUKBenefitsofHealthInsuranc.jpeg"
+      },
+      {
+        "title": "Cost and Immigration Health Surcharge (IHS)",
+        "content": [
+          "Students must pay the Immigration Health Surcharge (IHS) as part of the visa application. This funds the NHS and gives access to free healthcare during their stay.",
+          "Fees vary by course length: e.g., £235 for courses under six months, £470 per year for courses longer than six months. Dependent visa holders also pay a surcharge."
+        ],
+        "image": "/images/uk/HealthInsuranceUKCostandImmigrationHealthSurchargeIH.jpeg"
+      },
+      {
+        "title": "Age and Coverage Options",
+        "content": [
+          "Coverage applies to all international students and accompanying family members for the duration of their studies."
+        ],
+        "image": "/images/uk/HealthInsuranceUKAgeandCoverageOption.jpeg"
+      },
+      {
+        "title": "Length and Level of Coverage",
+        "content": [
+          "Students studying six months or longer receive full NHS coverage.",
+          "Private insurance is available for short-term courses or additional coverage, covering services not included under NHS."
+        ],
+        "image": "/images/uk/HealthInsuranceUKLengthandLevelofCoverag.jpeg"
+      },
+      {
+        "title": "How to Apply",
+        "content": [
+          "Pay the healthcare surcharge as part of the visa application process, either online or by mail.",
+          "Provide course dates and sponsorship certificate details (if applicable) when applying online.",
+          "Provide email, visa type, and passport number when applying by mail."
+        ]
+      }
+    ]
+  },
+  "health-insurance-newzealand": {
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "Health Insurance for Students",
+          "href": "/health-insurance-for-students"
+        },
+        {
+          "label": "Health Insurance in New Zealand",
+          "href": ""
+        }
+      ],
+      "heading": "Health Insurance for Students in",
+      "colorText": "New Zealand",
+      "description": "Comprehensive guidance for international students on healthcare in New Zealand, including ACC coverage, private insurance options, and visa requirements.",
+      "image": "/images/new-zealand/banner.png"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "New Zealand offers a high-quality healthcare system that is safe and accessible for international students.",
+          "Students benefit from publicly funded healthcare services, as well as the option to purchase private health insurance for additional coverage and peace of mind."
+        ]
+      },
+      {
+        "title": "Public Healthcare System",
+        "content": [
+          "The New Zealand public healthcare system provides essential medical services, including hospital care, emergency services, and some GP visits.",
+          "International students are eligible for subsidised services under the Accident Compensation Corporation (ACC) for accidents, but may require private health insurance for non-accident-related treatments."
+        ],
+        "image": "/images/new-zealand/HealthInsurancenewzealandPublicHealthcareSyste.jpeg"
+      },
+      {
+        "title": "Why Health Insurance is Required",
+        "content": [
+          "Health insurance ensures students can access medical care without incurring high costs.",
+          "Although public services are available, private insurance is recommended to cover specialist care, elective treatments, dental, and optical services."
+        ],
+        "image": "/images/new-zealand/HealthInsurancenewzealandWhyHealthInsuranceisRequire.jpeg"
+      },
+      {
+        "title": "Types of International Student Health Insurance Plans",
+        "content": [
+          "Students can choose from private health insurance plans that cover general medical care, hospital treatment, emergency care, and additional services like dental or optical care."
+        ],
+        "subsections": [
+          {
+            "subtitle": "Private Health Insurance",
+            "content": [
+              "Optional coverage for services not fully covered by the public system, including elective procedures, specialist consultations, and routine dental or optical care."
+            ]
+          },
+          {
+            "subtitle": "ACC Coverage",
+            "content": [
+              "ACC provides accident-related medical coverage for all residents and visitors, including international students. This covers treatment and rehabilitation for injuries sustained in accidents."
+            ]
+          }
+        ],
+        "image": "/images/new-zealand/HealthInsurancenewzealandTypesofInternationalStudentHealthInsurancePlan.jpeg"
+      },
+      {
+        "title": "Benefits of Health Insurance",
+        "content": [
+          "Provides access to high-quality medical care and emergency support.",
+          "Reduces financial burden from unexpected medical expenses and allows students to focus on their studies."
+        ],
+        "image": "/images/new-zealand/HealthInsurancenewzealandBenefitsofHealthInsuranc.jpeg"
+      },
+      {
+        "title": "Cost and Providers",
+        "content": [
+          "Private health insurance costs depend on coverage level, duration, and insurer. Recommended providers include Southern Cross, UniMed, and Accuro.",
+          "Students should compare plans to select one that meets their healthcare needs and budget."
+        ],
+        "image": "/images/new-zealand/HealthInsurancenewzealandCostandProvider.jpeg"
+      },
+      {
+        "title": "Age and Coverage Options",
+        "content": [
+          "International students of all ages can purchase health insurance.",
+          "Coverage can include dependents, such as spouses or children, if applicable."
+        ],
+        "image": "/images/new-zealand/HealthInsurancenewzealandAgeandCoverageOption.jpeg"
+      },
+      {
+        "title": "Length and Level of Coverage",
+        "content": [
+          "Insurance plans should cover the entire duration of the student’s stay.",
+          "Students can select single coverage or family coverage, depending on their personal requirements."
+        ],
+        "image": "/images/new-zealand/HealthInsurancenewzealandLengthandLevelofCoverag.jpeg"
+      },
+      {
+        "title": "How to Apply",
+        "content": [
+          "Purchase private health insurance online through approved providers before arrival, or through your education provider if offered.",
+          "Ensure continuous coverage throughout the study period.",
+          "For ACC-related coverage, registration is automatic upon arrival in New Zealand."
+        ]
+      }
+    ]
+  }
+}

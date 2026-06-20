@@ -1,0 +1,296 @@
+{
+  "general": [
+    {
+      "question": "What is the overall admission process?",
+      "answer": "The general admission process involves selecting a program, preparing necessary documents such as transcripts, letters of recommendation, and proof of language proficiency, submitting an application, and awaiting confirmation from the institution. After receiving an offer, students must complete enrollment procedures, including paying tuition fees and obtaining the necessary visa or permit to study in the destination country."
+    },
+    {
+      "question": "How long does it take to receive an admission decision?",
+      "answer": "Admission decisions vary by institution and program. Typically, it can take anywhere from 2 to 12 weeks for universities to review applications and provide a decision. Factors affecting this timeline include application completeness, program demand, and document verification processes."
+    },
+    {
+      "question": "What are the tuition payment options?",
+      "answer": "Most institutions offer multiple payment options, including full upfront payment, installment plans, and online bank transfers. Some universities also provide international payment gateways and credit card facilities. It is important to check with the financial office of the respective institution for specific deadlines and accepted currencies."
+    },
+    {
+      "question": "Are scholarships available for international students?",
+      "answer": "Yes, many universities provide merit-based, need-based, or country-specific scholarships. Students should check eligibility criteria, application deadlines, and required documentation. Scholarships can cover tuition partially or fully, and some may also include accommodation and living allowances."
+    },
+    {
+      "question": "Do I need to provide proof of English proficiency?",
+      "answer": "Most English-speaking countries require proof of proficiency in English, usually through standardized tests such as IELTS, TOEFL, or PTE. Accepted scores vary by institution and program level. Some universities may waive this requirement if the student has completed prior education in English."
+    },
+    {
+      "question": "Can I change my program after enrollment?",
+      "answer": "Changing programs is usually possible but depends on university policies. It often requires submitting a formal request, meeting eligibility criteria, and ensuring the new program has available seats. Additional fees or document updates may be necessary."
+    },
+    {
+      "question": "What support services are available for international students?",
+      "answer": "Universities provide comprehensive support services, including academic advising, counseling, housing assistance, orientation programs, career services, and student clubs. These services are designed to help international students adapt to new academic and cultural environments smoothly."
+    },
+    {
+      "question": "How can I apply for accommodation?",
+      "answer": "Accommodation options include on-campus dormitories, university-managed apartments, or private rentals. Application usually requires submitting forms, paying deposits, and providing proof of enrollment. Early applications are recommended as availability may be limited, especially during peak admission periods."
+    },
+    {
+      "question": "What are the health insurance requirements?",
+      "answer": "Most countries require international students to have valid health insurance. This can be purchased through the university, government programs, or private providers. Health coverage typically includes emergency care, hospitalization, and sometimes routine medical visits."
+    },
+    {
+      "question": "Can I transfer credits from my previous studies?",
+      "answer": "Credit transfer policies vary by institution and program. Students must provide official transcripts, course descriptions, and syllabi. The university will evaluate if prior coursework meets their academic standards and determine the number of transferable credits."
+    }
+  ],
+  "australia": [
+    {
+      "question": "Do I need a visa to study in Australia?",
+      "answer": "Yes, international students must obtain a student visa (Subclass 500) before entering Australia. The process includes providing an acceptance letter from a recognized institution, proof of sufficient financial resources, English proficiency evidence, and health insurance coverage. The visa is usually granted for the duration of your study program."
+    },
+    {
+      "question": "Can I work while studying in Australia?",
+      "answer": "Student visa holders can work up to 40 hours per fortnight during semester and unlimited hours during semester breaks. On-campus employment may have different rules. Work experience can help students gain practical skills and offset living expenses."
+    },
+    {
+      "question": "What are the living costs in Australia?",
+      "answer": "Living costs vary by city and lifestyle but typically range between AUD 20,000 and 30,000 per year. This includes accommodation, food, transportation, study materials, and personal expenses. Major cities like Sydney and Melbourne tend to be more expensive than regional towns."
+    },
+    {
+      "question": "Is health insurance mandatory?",
+      "answer": "Yes, Overseas Student Health Cover (OSHC) is mandatory for the entire duration of your stay. It ensures coverage for medical and hospital care, prescription medications, and some emergency services. Insurance must be purchased before applying for a student visa."
+    },
+    {
+      "question": "What types of programs are offered for international students?",
+      "answer": "Australia offers undergraduate, postgraduate, vocational, and English language programs. Institutions provide flexible course structures, research opportunities, and practical internships. Students can select programs aligned with their career goals and educational background."
+    },
+    {
+      "question": "Can I bring my family with me?",
+      "answer": "Yes, student visa holders can apply for dependent visas for spouses and children. Dependents may be allowed to study and work with certain restrictions. Adequate financial resources must be demonstrated to support all accompanying family members."
+    },
+    {
+      "question": "Are scholarships available for international students?",
+      "answer": "Many universities offer merit-based and need-based scholarships for international students, which may cover full or partial tuition. Some scholarships also include living allowances and research grants. Application deadlines and eligibility criteria vary, so students must check individual university websites."
+    },
+    {
+      "question": "What support services are available for students?",
+      "answer": "Universities provide orientation programs, academic counseling, career guidance, accommodation support, and cultural integration activities. These services help students adapt academically and socially while studying in Australia."
+    },
+    {
+      "question": "What is the grading system in Australia?",
+      "answer": "Australian universities generally use a grading scale from High Distinction (HD) to Fail (F). HD: 85–100%, Distinction (D): 75–84%, Credit (C): 65–74%, Pass (P): 50–64%, Fail (F): below 50%. Grades influence academic standing and eligibility for scholarships or further studies."
+    },
+    {
+      "question": "How can I extend my student visa?",
+      "answer": "Visa extensions require a valid offer for further study, updated financial proof, and satisfactory academic performance. Students must apply before their current visa expires and comply with all Australian immigration requirements."
+    }
+  ],
+  "canada": [
+    {
+      "question": "What are the requirements for a study permit in Canada?",
+      "answer": "Applicants must provide an acceptance letter from a Canadian institution, proof of financial support covering tuition, living expenses, and return transportation, a valid passport, and sometimes biometrics. The permit allows you to study for the duration of your program and work under certain conditions."
+    },
+    {
+      "question": "Can I work while studying in Canada?",
+      "answer": "Yes, international students with a valid study permit can work up to 20 hours per week during regular academic sessions and full-time during breaks. Certain programs may offer co-op or internship opportunities that require additional work authorization."
+    },
+    {
+      "question": "Can I bring my family?",
+      "answer": "Yes, spouses and dependent children can accompany you. Spouses may be eligible for an open work permit, and children can attend school. Proof of sufficient funds to support the family is required."
+    },
+    {
+      "question": "Is health insurance mandatory?",
+      "answer": "Health coverage varies by province. Some provinces provide free coverage to international students, while others require private insurance. It is essential to check the provincial health requirements and arrange coverage accordingly."
+    },
+    {
+      "question": "Are scholarships available?",
+      "answer": "Canadian institutions offer merit-based scholarships, bursaries, and grants for international students. Some scholarships cover tuition fully, while others provide partial funding. Early application is recommended as competition is high."
+    },
+    {
+      "question": "How long does it take to process a study permit?",
+      "answer": "Processing times vary by country of application and season, typically ranging from 4 to 12 weeks. It is advisable to apply well in advance of program start dates to ensure timely approval."
+    },
+    {
+      "question": "Can I apply for permanent residency after studying?",
+      "answer": "Yes, many international students are eligible for the Post-Graduation Work Permit (PGWP), which allows them to gain work experience in Canada. This experience can contribute to eligibility for permanent residency through programs such as Express Entry."
+    },
+    {
+      "question": "Are there language requirements?",
+      "answer": "Students must demonstrate English or French proficiency depending on the program. Accepted tests include IELTS, TOEFL, or CELPIP for English, and TEF or TCF for French. Minimum scores vary by institution."
+    },
+    {
+      "question": "How do I find accommodation?",
+      "answer": "Options include on-campus dormitories, shared apartments, homestays, or private rentals. Early application is crucial, especially for university-managed housing. Cost varies by city and proximity to campus."
+    },
+    {
+      "question": "What support services are available?",
+      "answer": "Universities provide orientation sessions, academic support, career counseling, mental health services, and international student offices. These services help students adapt academically and socially in Canada."
+    }
+  ],
+  "ireland": [
+    {
+      "question": "Do I need a visa to study in Ireland?",
+      "answer": "Yes, most non-EU/EEA students require a study visa, also known as a 'Stamp 2'. To apply, you must provide an acceptance letter from an accredited institution, proof of sufficient financial resources, a valid passport, and health insurance coverage. Visa approval can take several weeks, so early application is recommended."
+    },
+    {
+      "question": "Can I work while studying in Ireland?",
+      "answer": "Yes, students on a Stamp 2 visa can work up to 20 hours per week during term time and full-time during official holidays. Part-time work can provide additional income and work experience relevant to your field of study."
+    },
+    {
+      "question": "What are the tuition fees in Ireland?",
+      "answer": "Tuition fees vary by institution and program. Undergraduate fees for international students typically range from €10,000 to €25,000 per year, while postgraduate programs may cost €12,000 to €30,000 annually. Fees for professional or specialized programs may be higher."
+    },
+    {
+      "question": "Is health insurance required?",
+      "answer": "Yes, international students must have private health insurance covering the entire duration of their stay in Ireland. Coverage should include hospitalization, emergency services, and prescription medications. Some universities offer student-specific insurance plans."
+    },
+    {
+      "question": "Are scholarships available for international students?",
+      "answer": "Yes, Irish institutions offer merit-based and need-based scholarships, which can cover partial or full tuition. Some scholarships may also provide living stipends. It is essential to check each university’s eligibility criteria and deadlines."
+    },
+    {
+      "question": "Can I bring my family?",
+      "answer": "Yes, dependents may accompany you on a separate visa. Spouses may be allowed to work full-time or part-time depending on visa type, and children can attend school. Proof of sufficient funds is required to support accompanying family members."
+    },
+    {
+      "question": "How do I find accommodation in Ireland?",
+      "answer": "Students can choose on-campus residence halls, private student housing, or shared apartments. It is recommended to apply early, especially for on-campus housing, as availability is limited. Rental costs vary significantly by city, with Dublin being the most expensive."
+    },
+    {
+      "question": "What is the grading system in Ireland?",
+      "answer": "Irish universities typically use a percentage-based grading system, converted into classifications such as First Class Honours (70%+), Second Class Honours Grade 1 (60–69%), Second Class Honours Grade 2 (50–59%), and Third Class Honours (45–49%). Failing grades are below 45%."
+    },
+    {
+      "question": "Can I transfer credits from my previous studies?",
+      "answer": "Credit transfer is possible but depends on the institution and program. Students must submit official transcripts and course descriptions for evaluation. The university will determine how many credits can be recognized towards the degree program in Ireland."
+    },
+    {
+      "question": "What support services are available for international students?",
+      "answer": "Universities provide academic advising, orientation programs, mental health services, career counseling, and cultural integration support. Dedicated international offices assist with visa queries, accommodation, and adapting to life in Ireland."
+    }
+  ],
+  "new-zealand": [
+    {
+      "question": "Do I need a visa to study in New Zealand?",
+      "answer": "Yes, international students must obtain a student visa before arriving. Requirements include an offer of admission from a recognized institution, proof of financial support, English proficiency, and health insurance coverage. Visa processing times vary, so early application is recommended."
+    },
+    {
+      "question": "Can I work while studying in New Zealand?",
+      "answer": "Yes, student visa holders can work up to 20 hours per week during academic sessions and full-time during scheduled breaks. Work experience gained can enhance employability and help offset living costs."
+    },
+    {
+      "question": "What are the tuition fees in New Zealand?",
+      "answer": "Tuition fees depend on the institution and course type. Undergraduate fees for international students generally range from NZD 22,000 to 32,000 per year, while postgraduate programs can cost between NZD 26,000 and 37,000. Fees may vary for professional courses."
+    },
+    {
+      "question": "Is health insurance mandatory?",
+      "answer": "Yes, students must maintain comprehensive health insurance throughout their stay. Coverage must include medical care, hospitalization, and emergency services. Institutions often provide guidance on purchasing student-specific insurance plans."
+    },
+    {
+      "question": "Are scholarships available?",
+      "answer": "Yes, merit-based, country-specific, and need-based scholarships are available. Scholarships may cover tuition partially or fully, and some offer additional living allowances. Deadlines and eligibility vary by institution."
+    },
+    {
+      "question": "Can I bring my family with me?",
+      "answer": "Dependents can accompany students under certain visa conditions. Spouses may be eligible for work permits, and children can enroll in schools. Proof of sufficient funds to support dependents is mandatory."
+    },
+    {
+      "question": "How can I find accommodation?",
+      "answer": "Accommodation options include on-campus halls, private apartments, homestays, and shared rentals. Costs vary by city, with Auckland being the most expensive. Early application is recommended for guaranteed housing."
+    },
+    {
+      "question": "What is the grading system in New Zealand?",
+      "answer": "New Zealand universities use a letter and percentage-based grading system. For example, A+ (90–100%), A (85–89%), B+ (80–84%), B (75–79%), C+ (70–74%), C (65–69%), and so on. Grades impact academic progression and eligibility for scholarships."
+    },
+    {
+      "question": "Can I transfer credits from previous studies?",
+      "answer": "Credit transfer is evaluated on a case-by-case basis. Students must submit transcripts and detailed course descriptions. The receiving institution determines the number of credits that can be applied towards the New Zealand program."
+    },
+    {
+      "question": "What support services are offered?",
+      "answer": "Universities provide orientation, academic advising, counseling, career services, and international student support offices. These services help students adapt socially and academically to life in New Zealand."
+    }
+  ],
+  "uk": [
+    {
+      "question": "Do I need a visa to study in the UK?",
+      "answer": "Yes, international students generally require a Student visa (formerly Tier 4). To apply, you must provide an offer from a licensed institution, proof of financial support, English language proficiency, and a valid passport. Visa approval timelines vary depending on your country of residence."
+    },
+    {
+      "question": "Can I work while studying in the UK?",
+      "answer": "Yes, students on a valid Student visa can work up to 20 hours per week during term time and full-time during vacations. Work opportunities include part-time jobs, internships, and university placements."
+    },
+    {
+      "question": "What are the tuition fees in the UK?",
+      "answer": "Tuition fees vary depending on the institution and course. Undergraduate fees for international students typically range from £12,000 to £30,000 per year, while postgraduate programs can cost £13,000 to £35,000. Fees for professional programs, such as medicine, can be significantly higher."
+    },
+    {
+      "question": "Is health insurance required?",
+      "answer": "Yes, international students must pay the Immigration Health Surcharge (IHS) as part of their visa application. This provides access to the UK’s National Health Service (NHS) for the duration of the visa, covering medical treatment and emergency care."
+    },
+    {
+      "question": "Are scholarships available?",
+      "answer": "Yes, UK universities and external organizations offer scholarships based on merit, financial need, or country-specific criteria. Some programs cover full tuition and living costs, while others provide partial assistance. Early application is recommended."
+    },
+    {
+      "question": "Can I bring my family?",
+      "answer": "Certain Student visas allow dependents to accompany the primary student. Spouses may have limited work rights, and children can attend school. Proof of adequate funds for family support is required."
+    },
+    {
+      "question": "How can I find accommodation?",
+      "answer": "Accommodation options include university halls of residence, private rentals, and shared flats. Costs vary by location, with London being the most expensive. Early booking is recommended to secure affordable housing."
+    },
+    {
+      "question": "What is the grading system in the UK?",
+      "answer": "UK universities typically use degree classifications: First-Class Honours (70%+), Upper Second-Class (60–69%), Lower Second-Class (50–59%), Third-Class (40–49%), and Fail (<40%). Grades affect academic standing, scholarship eligibility, and further study options."
+    },
+    {
+      "question": "Can I transfer credits from previous studies?",
+      "answer": "Credit transfer is possible but limited. Universities evaluate previous coursework to determine equivalence. Students must submit transcripts and syllabi for assessment, and only recognized courses may be accepted."
+    },
+    {
+      "question": "What support services are offered for international students?",
+      "answer": "UK universities provide orientation programs, academic advising, counseling services, career support, student societies, and dedicated international student offices to help with cultural integration, housing, and academic success."
+    }
+  ],
+  "usa": [
+    {
+      "question": "Do I need a visa to study in the USA?",
+      "answer": "Yes, international students must obtain an F-1 student visa. This requires an I-20 form from a SEVP-approved institution, proof of financial support, and English proficiency. Visa interviews and background checks are part of the process."
+    },
+    {
+      "question": "Can I work while studying in the USA?",
+      "answer": "F-1 visa holders can work on-campus up to 20 hours per week during semesters and full-time during breaks. Off-campus employment requires authorization through programs such as CPT or OPT, which provide practical training in your field of study."
+    },
+    {
+      "question": "What are the tuition fees in the USA?",
+      "answer": "Tuition fees vary widely depending on public vs. private institutions and program type. Undergraduate international fees typically range from $20,000 to $50,000 per year, while graduate programs may cost $25,000 to $60,000 annually. Additional costs include health insurance, accommodation, and living expenses."
+    },
+    {
+      "question": "Is health insurance mandatory?",
+      "answer": "Yes, most universities require international students to have comprehensive health insurance. Plans must cover hospitalization, emergency care, and routine medical visits. Some universities offer their own plans, while others allow private coverage."
+    },
+    {
+      "question": "Are scholarships available for international students?",
+      "answer": "Yes, US universities provide merit-based, need-based, and country-specific scholarships. Some cover full tuition and living expenses, while others provide partial support. Competitive scholarships often require early application and demonstration of academic excellence."
+    },
+    {
+      "question": "Can I bring my family with me?",
+      "answer": "F-2 dependent visas allow spouses and children to accompany the student. Spouses cannot work, while children can attend school. Sufficient financial resources must be demonstrated to support the family."
+    },
+    {
+      "question": "What is the grading system in the USA?",
+      "answer": "US universities typically use a GPA scale from 0 to 4.0. Letter grades correspond to numeric values: A=4.0, B=3.0, C=2.0, D=1.0, F=0. Grades impact academic standing, scholarship eligibility, and opportunities for graduate studies."
+    },
+    {
+      "question": "Can I transfer credits from previous studies?",
+      "answer": "Credit transfer depends on the institution and program. Students must provide official transcripts, syllabi, and course descriptions. Evaluation determines which credits are accepted toward the degree in the US."
+    },
+    {
+      "question": "What support services are available?",
+      "answer": "Universities offer orientation programs, academic advising, mental health services, career counseling, and international student offices. These resources help students navigate academic, cultural, and legal aspects of studying in the USA."
+    },
+    {
+      "question": "How long can I stay in the USA after graduation?",
+      "answer": "International students on F-1 visas may apply for Optional Practical Training (OPT), which allows up to 12 months of work in their field of study. STEM graduates may extend OPT by an additional 24 months. OPT experience can help in transitioning to work visas or permanent residency."
+    }
+  ]
+}

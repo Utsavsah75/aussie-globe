@@ -1,0 +1,831 @@
+{
+  "skilled-visa": {
+    "hero": {
+      "heading": "Apply for Your Australian",
+      "colorText": "Skilled Visa",
+      "description": "Get expert guidance to migrate to Australia through the skilled migration program. We help skilled professionals secure long-term opportunities in one of the world’s most dynamic economies.",
+      "image": "/images/hero/skilled-visa.svg",
+      "testimonial": {
+        "text": "Best services. Really happy with the help and services provided, I recommend everyone to choose AUSSIEGLOBE.",
+        "author": "Anish Subedi",
+        "image": "/images/testimonial/anish.png",
+        "stars": 5
+      }
+    },
+    "knowVisa": {
+      "heading": "What is the Skilled Visa?",
+      "description": "The Skilled Visa program allows qualified professionals to live and work in Australia based on their skills, work experience, and occupation demand.",
+      "types": [
+        {
+          "title": "Work Opportunities",
+          "description": "Apply independently based on your skills.",
+          "icon": "BriefcaseIcon"
+        },
+        {
+          "title": "Professional Growth",
+          "description": "Enhance your career in a booming economy.",
+          "icon": "ChartBarIcon"
+        },
+        {
+          "title": "Permanent Residency Pathway",
+          "description": "Eligible applicants may obtain PR after meeting requirements.",
+          "icon": "ShieldCheckIcon"
+        },
+        {
+          "title": "High Demand Occupations",
+          "description": "Apply in occupations currently in shortage across Australia.",
+          "icon": "AcademicCapIcon"
+        }
+      ]
+    },
+    "categories": {
+      "heading": "Skilled Visa Categories",
+      "types": [
+        {
+          "icon": "/icons/university.svg",
+          "title": "University Admissions",
+          "description": "Expert guidance for admissions into prestigious Australian universities.",
+          "list": [
+            "University Selection",
+            "Application Assistance",
+            "Scholarship Guidance"
+          ],
+          "button": "Explore Australian Universities"
+        },
+        {
+          "icon": "/icons/plane.svg",
+          "title": "Study & Migration Visa",
+          "description": "Comprehensive support for both study and migration pathways.",
+          "list": [
+            "Visa Application Support",
+            "Document Preparation",
+            "Interview Coaching"
+          ],
+          "button": "Explore Visa Options"
+        },
+        {
+          "icon": "/icons/copy.svg",
+          "title": "Test Preparation Courses",
+          "description": "Courses to help you excel in required tests like IELTS or PTE.",
+          "list": [
+            "IELTS Coaching",
+            "PTE Preparation",
+            "Mock Tests"
+          ],
+          "button": "Enroll in Test Prep Courses"
+        },
+        {
+          "icon": "/icons/safeguard.svg",
+          "title": "Health Cover Services",
+          "description": "Ensure proper health coverage while applying for visas.",
+          "list": [
+            "Insurance Selection",
+            "Policy Guidance",
+            "Claims Support"
+          ],
+          "button": "Get Health Cover Advice"
+        },
+        {
+          "icon": "/icons/writenote.svg",
+          "title": "Professional Year & Skill Assessment",
+          "description": "Advance your career with professional year programs and skill assessments.",
+          "list": [
+            "Skill Assessment",
+            "Professional Year Enrollment",
+            "Career Coaching"
+          ],
+          "button": "Advance Your Career"
+        },
+        {
+          "icon": "/icons/graph.svg",
+          "title": "Tax Return & Accounting Services",
+          "description": "Professional tax and accounting guidance for skilled migrants.",
+          "list": [
+            "Tax Return Filing",
+            "Accounting Support",
+            "Compliance Assistance"
+          ],
+          "button": "Consult Our Tax Experts"
+        }
+      ]
+    },
+    "eligibility": [
+      {
+        "icon": "MapPinIcon",
+        "title": "Age Requirement",
+        "description": "Must be under 45 years of age at the time of invitation."
+      },
+      {
+        "icon": "BookOpenIcon",
+        "title": "Education Requirement",
+        "description": "Bachelor or higher qualification relevant to occupation."
+      },
+      {
+        "icon": "BriefcaseIcon",
+        "title": "Work Experience",
+        "description": "Minimum 3 years of relevant professional experience."
+      },
+      {
+        "icon": "BriefcaseIcon",
+        "title": "Skill Assessment",
+        "description": "Must pass a formal skill assessment for your occupation."
+      },
+      {
+        "icon": "ShieldCheckIcon",
+        "title": "English Language",
+        "description": "Competent, Proficient, or Superior level required depending on points."
+      }
+    ],
+    "pointTest": [
+      {
+        "topic": "Age",
+        "subpoints": [
+          "Maximum points for 25–32 year olds",
+          "Points range: 15–25 pts"
+        ]
+      },
+      {
+        "topic": "English Language Proficiency",
+        "subpoints": [
+          "Competent English: 0 points",
+          "Proficient English: 10 points",
+          "Superior English: 20 points"
+        ]
+      },
+      {
+        "topic": "Work Experience",
+        "subpoints": [
+          "3–4 years: 5 points",
+          "5–7 years: 10 points",
+          "8+ years: 15 points"
+        ]
+      },
+      {
+        "topic": "Education",
+        "subpoints": [
+          "Bachelor degree: 15 points",
+          "Master degree: 20 points",
+          "PhD: 25 points"
+        ]
+      },
+      {
+        "topic": "Australian Study Requirement",
+        "subpoints": [
+          "Studied in Australia for 2+ years: 5 points"
+        ]
+      }
+    ],
+    "documents": [
+      "Passport copy",
+      "English language test results",
+      "Educational certificates",
+      "Work reference letters",
+      "Skills assessment",
+      "CV/Resume",
+      "Identity documents",
+      "Proof of employment",
+      "Police clearance certificate",
+      "Health/medical reports"
+    ]
+  },
+  "employer-visa": {
+    "hero": {
+      "heading": "Secure Your Australian",
+      "colorText": "Employer-Sponsored Visa",
+      "description": "Work in Australia through employer sponsorship. We provide expert guidance for skilled professionals to obtain employer-nominated visas.",
+      "image": "/images/hero/employer-visa.svg",
+      "testimonial": {
+        "text": "I am incredibly grateful to Aussieglobe Education and Migration for their outstanding support throughout my visa application process. From the initial consultation to the final visa grant, their team was professional, knowledgeable, and always ready to assist.",
+        "author": "Sambriddha Adhikari",
+        "image": "/images/testimonial/samriddha.png",
+        "stars": 5
+      }
+    },
+    "knowVisa": {
+      "heading": "What is the Employer-Sponsored Visa?",
+      "description": "This visa allows Australian employers to sponsor qualified professionals for temporary or permanent work positions.",
+      "types": [
+        {
+          "title": "Temporary Work",
+          "description": "Short-term visa for sponsored employment.",
+          "icon": "BriefcaseIcon"
+        },
+        {
+          "title": "Permanent Work",
+          "description": "Pathway to permanent residency via employer sponsorship.",
+          "icon": "ShieldCheckIcon"
+        },
+        {
+          "title": "Skill-Based Selection",
+          "description": "Eligible occupations required for sponsorship.",
+          "icon": "AcademicCapIcon"
+        },
+        {
+          "title": "Career Growth",
+          "description": "Opportunities to advance within Australian companies.",
+          "icon": "ChartBarIcon"
+        }
+      ]
+    },
+    "categories": {
+      "heading": "Employer Visa Services",
+      "types": [
+        {
+          "icon": "/icons/briefcase.svg",
+          "title": "Employer Nomination",
+          "description": "Assistance with securing an employer nomination for your occupation.",
+          "list": [
+            "Document Preparation",
+            "Employer Liaison",
+            "Occupation Match"
+          ],
+          "button": "Apply for Employer Nomination"
+        },
+        {
+          "icon": "/icons/graph.svg",
+          "title": "Permanent Residency Pathway",
+          "description": "Guidance on converting temporary visas to permanent residency.",
+          "list": [
+            "PR Eligibility Check",
+            "Application Support",
+            "Document Verification"
+          ],
+          "button": "Explore PR Options"
+        }
+      ]
+    },
+    "eligibility": [
+      {
+        "icon": "MapPinIcon",
+        "title": "Age",
+        "description": "Generally under 45 years of age at application."
+      },
+      {
+        "icon": "BriefcaseIcon",
+        "title": "Work Experience",
+        "description": "Minimum 3 years relevant work experience required."
+      },
+      {
+        "icon": "ShieldCheckIcon",
+        "title": "English Proficiency",
+        "description": "Competent or higher English level required."
+      },
+      {
+        "icon": "CheckBadgeIcon",
+        "title": "Skills & Qualification",
+        "description": "Relevant skills and qualifications for nominated occupation."
+      }
+    ],
+    "pointTest": [
+      {
+        "topic": "Age",
+        "subpoints": [
+          "Maximum points for 25–32 year olds"
+        ]
+      },
+      {
+        "topic": "Work Experience",
+        "subpoints": [
+          "3–4 years: 5 points",
+          "5–7 years: 10 points",
+          "8+ years: 15 points"
+        ]
+      },
+      {
+        "topic": "Education",
+        "subpoints": [
+          "Bachelor degree: 15 points",
+          "Master degree: 20 points",
+          "PhD: 25 points"
+        ]
+      }
+    ],
+    "documents": [
+      "Passport copy",
+      "Employer nomination letter",
+      "Skills assessment",
+      "Educational certificates",
+      "Work reference letters",
+      "English proficiency results",
+      "CV/Resume",
+      "Health/medical reports"
+    ]
+  },
+  "refugee-visa": {
+  "hero": {
+    "heading": "Apply for Your Australian",
+    "colorText": "Refugee Visa",
+    "description": "We provide professional assistance for individuals seeking protection and asylum in Australia under humanitarian grounds. Our team ensures your application is accurate and submitted with maximum support.",
+    "image": "/images/hero/refugee-visa.svg",
+    "testimonial": {
+      "text": "The Visa team handled my application with exceptional care. They guided me through every step and addressed all my concerns. I felt supported and confident throughout the process.",
+      "author": "Ishrak",
+      "image": "/images/testimonial/ishrak.png",
+      "stars": 5
+    }
+  },
+  "knowVisa": {
+    "heading": "What is the Refugee Visa?",
+    "description": "Refugee visas provide protection to individuals facing persecution or danger in their home country, allowing them to live, work, and integrate safely in Australia.",
+    "types": [
+      {
+        "title": "Protection Visa",
+        "description": "Grants humanitarian protection for eligible applicants under Australian law.",
+        "icon": "ShieldCheckIcon"
+      },
+      {
+        "title": "Asylum Application",
+        "description": "Guidance and support for filing refugee and asylum claims in Australia.",
+        "icon": "UserGroupIcon"
+      },
+      {
+        "title": "Temporary Protection Visa",
+        "description": "Short-term protection with work rights while permanent decisions are pending.",
+        "icon": "ClockIcon"
+      }
+    ]
+  },
+  "categories": {
+    "heading": "Refugee Support Services",
+    "types": [
+  {
+    "icon": "/icons/note.svg",
+    "title": "Legal Assistance",
+    "description": "Expert legal guidance to navigate refugee and asylum applications successfully.",
+    "list": [
+      "Case Assessment & Eligibility Check",
+      "Application Filing Assistance",
+      "Appeals & Review Support"
+    ],
+    "button": "Get Legal Help",
+    "href": "/contact#location"
+  },
+  {
+    "icon": "/icons/home.svg",
+    "title": "Settlement Support",
+    "description": "Practical support for housing, employment, and social integration.",
+    "list": [
+      "Accommodation Assistance",
+      "Employment Support & Training",
+      "Community & Language Programs"
+    ],
+    "button": "Access Settlement Support",
+"href": "/contact#location"  },
+  {
+    "icon": "/icons/note.svg",
+    "title": "Psychosocial Support",
+    "description": "Support services to address trauma, stress, and adaptation challenges.",
+    "list": [
+      "Counseling Services",
+      "Support Groups",
+      "Referrals to Specialists"
+    ],
+    "button": "Request Support",
+"href": "/contact#location"  },
+  {
+    "icon": "/icons/note.svg",
+    "title": "Documentation & Compliance",
+    "description": "Ensure all documents meet Australian immigration requirements for refugee claims.",
+    "list": [
+      "Identification Verification",
+      "Form & Evidence Preparation",
+      "Follow-up on Immigration Requests"
+    ],
+    "button": "Prepare Documents",
+"href": "/contact#location"  }
+]
+
+  },
+  "eligibility": [
+    {
+      "icon": "MapPinIcon",
+      "title": "Eligibility",
+      "description": "Applicants must meet UNHCR and Australian criteria for refugee or humanitarian protection."
+    },
+    {
+      "icon": "BookOpenIcon",
+      "title": "Identity & History",
+      "description": "Provide valid identification and personal history documents for assessment."
+    },
+    {
+      "icon": "ShieldCheckIcon",
+      "title": "Security & Character",
+      "description": "Applicants must meet health, character, and security checks."
+    }
+  ],
+  "pointTest": [
+  {
+    "topic": "UNHCR Eligibility Criteria",
+    "subpoints": [
+      "Applicant must demonstrate a well-founded fear of persecution in their home country",
+      "Persecution may be based on race, religion, nationality, political opinion, or membership in a particular social group"
+    ]
+  },
+  {
+    "topic": "Evidence of Refugee Claim",
+    "subpoints": [
+      "Provide personal statements describing persecution or threat",
+      "Include supporting documents such as letters, reports, or photos where possible"
+    ]
+  },
+  {
+    "topic": "Health & Security Checks",
+    "subpoints": [
+      "Applicants must undergo medical examinations",
+      "Security and character assessments are required to ensure eligibility"
+    ]
+  },
+  {
+    "topic": "Asylum Application Processing",
+    "subpoints": [
+      "Temporary Protection Visa may be issued while the application is assessed",
+      "Timely submission of additional documents may affect processing outcomes"
+    ]
+  }
+]
+,
+  "documents": [
+    "Passport or travel documents",
+    "Identity proof",
+    "Refugee/asylum application forms",
+    "Personal statements describing persecution",
+    "Supporting evidence for claims (photos, letters, reports)",
+    "Medical and psychological reports if available",
+    "Police clearance or relevant legal documents if applicable"
+  ]
+}
+,
+ "visitor-visa": {
+  "hero": {
+    "heading": "Apply for",
+    "colorText": "Visitor Visa",
+    "description": "Short-term visa for tourism, family visits, or business purposes in Australia.",
+    "image": "/images/hero/visitor-visa.svg",
+    "testimonial": {
+      "text": "I am absolutely delighted with the exceptional service provided by Mr. Chintan Dhungel and his team at Aussieglobe.",
+      "author": "Nitisha Swornakar",
+      "image": "/images/testimonial/nitisha.png",
+      "stars": 5
+    }
+  },
+  "knowVisa": {
+    "heading": "What is the Visitor Visa?",
+    "description": "Allows individuals to enter Australia for temporary visits for tourism, business, or family purposes.",
+    "types": [
+      {
+        "title": "Tourist Visa",
+        "description": "Visit Australia for leisure, sightseeing, or tourism activities.",
+        "icon": "UserIcon"
+      },
+      {
+        "title": "Business Visa",
+        "description": "Short-term entry for business meetings, conferences, or negotiations.",
+        "icon": "BriefcaseIcon"
+      },
+      {
+        "title": "Family Visit Visa",
+        "description": "Temporary stay to visit family members residing in Australia.",
+        "icon": "UsersIcon"
+      }
+    ]
+  },
+  "categories": {
+    "heading": "Visitor Services",
+    "types": [
+      {
+        "icon": "/icons/plane.svg",
+        "title": "Tour Packages",
+        "description": "Full support for sightseeing and travel planning.",
+        "list": [
+          "Flight Booking Assistance",
+          "Hotel Reservations",
+          "Complete Itinerary Planning"
+        ],
+        "button": "Plan Your Visit"
+      },
+      {
+        "icon": "/icons/document.svg",
+        "title": "Visa Application Support",
+        "description": "Help with visitor visa paperwork, submission, and compliance.",
+        "list": [
+          "Application Form Guidance",
+          "Document Checklist Preparation",
+          "Submission & Follow-up Assistance"
+        ],
+        "button": "Apply for Visa"
+      },
+      {
+        "icon": "/icons/home.svg",
+        "title": "Accommodation & Travel Guidance",
+        "description": "Support for temporary housing, local transport, and travel advice.",
+        "list": [
+          "Temporary Accommodation Support",
+          "Local Transportation Planning",
+          "Travel Safety and Tips"
+        ],
+        "button": "Get Support"
+      }
+    ]
+  },
+  "eligibility": [
+    {
+      "icon": "MapPinIcon",
+      "title": "Age",
+      "description": "No specific age restriction applies."
+    },
+    {
+      "icon": "BookOpenIcon",
+      "title": "Financial Capacity",
+      "description": "Must have sufficient funds to cover travel and stay expenses."
+    },
+    {
+      "icon": "ShieldCheckIcon",
+      "title": "Good Character",
+      "description": "No criminal record or history of visa violations."
+    },
+    {
+      "icon": "BriefcaseIcon",
+      "title": "Temporary Stay Assurance",
+      "description": "Applicants must intend to leave Australia at the end of their visit."
+    }
+  ],
+  "pointTest": [
+    {
+      "topic": "Purpose of Visit",
+      "subpoints": [
+        "Tourism, business, or family visit clearly stated",
+        "Supporting evidence like itinerary, invitation letters, or meeting schedules"
+      ]
+    },
+    {
+      "topic": "Financial Capacity",
+      "subpoints": [
+        "Bank statements, sponsorship letters, or proof of assets required",
+        "Ability to cover all travel and living expenses"
+      ]
+    },
+    {
+      "topic": "Health & Character",
+      "subpoints": [
+        "No serious medical conditions affecting stay",
+        "No prior criminal or immigration violations"
+      ]
+    },
+    {
+      "topic": "Temporary Stay Evidence",
+      "subpoints": [
+        "Proof of ties to home country (employment, property, family)",
+        "Return flight booking or commitments abroad"
+      ]
+    }
+  ],
+  "documents": [
+    "Valid passport copy",
+    "Proof of funds (bank statements, sponsorship letters)",
+    "Travel itinerary with dates",
+    "Invitation letter from family or business hosts",
+    "Travel insurance",
+    "Accommodation booking confirmation",
+    "Return flight ticket (if available)",
+    "Health certificates (if required)"
+  ]
+}
+,
+ "parent-visa": {
+  "hero": {
+    "heading": "Apply for Your Australian",
+    "colorText": "Parent Visa",
+    "description": "Reunite with your children in Australia through parent migration pathways. We provide professional guidance to simplify the process and maximize your chances of approval.",
+    "image": "/images/hero/partner-visa.svg",
+    "testimonial": {
+      "text": "Chintan made the Parent Visa process seamless. Their guidance and support throughout the application gave us complete confidence, and we received approval much faster than expected.",
+      "author": "Pedro Ardenghi",
+      "image": "/images/testimonial/pedro.png",
+      "stars": 5
+    }
+  },
+  "knowVisa": {
+    "heading": "What is the Parent Visa?",
+    "description": "Parent visas allow parents of Australian citizens or permanent residents to join their children in Australia. Different subclasses offer varying processing times and fees.",
+    "types": [
+      {
+        "title": "Contributory Parent Visa",
+        "description": "Faster processing time at higher costs. Suitable for applicants seeking quicker reunification.",
+        "icon": "ShieldCheckIcon"
+      },
+      {
+        "title": "Non-Contributory Parent Visa",
+        "description": "Standard processing time at lower cost. Ideal for those who can wait longer for approval.",
+        "icon": "UserGroupIcon"
+      }
+    ]
+  },
+  "categories": {
+    "heading": "Parent Visa Services",
+    "types": [
+      {
+        "icon": "/icons/note.svg",
+        "title": "Application Assistance",
+        "description": "Expert support to complete visa applications accurately and efficiently.",
+        "list": [
+          "Personalized Document Checklist",
+          "Step-by-step Form Filling Support",
+          "Submission Guidance to avoid errors"
+        ],
+        "button": "Apply Now"
+      },
+      {
+        "icon": "/icons/note.svg",
+        "title": "Eligibility Assessment",
+        "description": "Evaluate your eligibility for all parent visa subclasses and select the best pathway.",
+        "list": [
+          "Visa Subclass Analysis",
+          "Eligibility Criteria Review",
+          "Tailored Recommendations"
+        ],
+        "button": "Check Eligibility"
+      },
+      {
+        "icon": "/icons/note.svg",
+        "title": "Compliance & Documentation",
+        "description": "Ensure all your documents comply with Australian immigration requirements.",
+        "list": [
+          "Certified Translations",
+          "Document Formatting & Authentication",
+          "Compliance with immigration rules"
+        ],
+        "button": "Prepare Documents"
+      },
+      {
+        "icon": "/icons/support.svg",
+        "title": "Post-Submission Support",
+        "description": "Ongoing support to monitor your application and respond to immigration requests.",
+        "list": [
+          "Application Status Updates",
+          "Follow-up on Additional Requests",
+          "Professional Advice for Next Steps"
+        ],
+        "button": "Get Support"
+      }
+    ]
+  },
+  "eligibility": [
+    {
+      "icon": "MapPinIcon",
+      "title": "Relationship",
+      "description": "Applicants must be a parent of an Australian citizen or permanent resident."
+    },
+    {
+      "icon": "BookOpenIcon",
+      "title": "Health & Character",
+      "description": "Applicants must meet Australian health and character requirements."
+    },
+    {
+      "icon": "CheckBadgeIcon",
+      "title": "Sponsorship",
+      "description": "Your child must be able to sponsor your visa application."
+    },
+    {
+      "icon": "CheckBadgeIcon",
+      "title": "Processing Time",
+      "description": "Understand estimated processing times for contributory and non-contributory parent visas."
+    }
+  ],
+  "pointTest": [
+    {
+      "topic": "Assurance of Support (AOS)",
+      "subpoints": [
+        "A financial bond may be required to reduce government risk",
+        "Applies to most parent visa subclasses"
+      ]
+    },
+    {
+      "topic": "Balance of Family Test",
+      "subpoints": [
+        "Majority of children must live in Australia",
+        "Required for eligibility in most parent visas"
+      ]
+    }
+  ],
+  "documents": [
+    "Passport copy of applicant",
+    "Birth certificates of children",
+    "Proof of relationship to Australian child",
+    "Health and character documents (police clearance, medical exams)",
+    "Sponsorship evidence from child",
+    "Marriage certificate if applicable"
+  ]
+}
+,
+  "student-visa": {
+    "hero": {
+      "heading": "Apply for",
+      "colorText": "Student Visa",
+      "description": "Study in Australia with guidance for obtaining a student visa and meeting admission requirements.",
+      "image": "/images/hero/student-visa.svg",
+      "testimonial": {
+        "text": "I’m truly grateful to Aussie globe Sydney, especially Anumesh brother, for his amazing support and guidance in helping me get admitted to the University of New England for the Master of Nursing Practice. ",
+        "author": "Nerazen Khadka",
+        "image": "/images/testimonial/nerazen.png",
+        "stars": 5
+      }
+    },
+    "knowVisa": {
+      "heading": "What is the Student Visa?",
+      "description": "This visa allows international students to study at Australian educational institutions.",
+      "types": [
+        {
+          "title": "Enrollment",
+          "description": "Admission to a recognized course or university.",
+          "icon": "AcademicCapIcon"
+        },
+        {
+          "title": "Work Rights",
+          "description": "Part-time work allowed during study.",
+          "icon": "BriefcaseIcon"
+        },
+        {
+          "title": "Post-Study Opportunities",
+          "description": "Options to work or apply for PR after graduation.",
+          "icon": "ChartBarIcon"
+        }
+      ]
+    },
+    "categories": {
+      "heading": "Services",
+      "types": [
+        {
+          "icon": "/icons/university.svg",
+          "title": "University Admission",
+          "description": "Guidance for admission into Australian universities.",
+          "list": [
+            "University Selection",
+            "Application Assistance",
+            "Scholarship Guidance"
+          ],
+          "button": "Apply for Admission"
+        },
+        {
+          "icon": "/icons/book.svg",
+          "title": "Test Preparation",
+          "description": "Courses and coaching for IELTS, PTE, and other required tests.",
+          "list": [
+            "IELTS Coaching",
+            "PTE Preparation",
+            "Mock Tests",
+            "Study Materials"
+          ],
+          "button": "Enroll in Test Prep"
+        },
+        {
+          "icon": "/icons/house.svg",
+          "title": "Student Accommodation",
+          "description": "Assistance in finding safe and convenient housing.",
+          "list": [
+            "University Hostels",
+            "Private Rentals",
+            "Shared Apartments"
+          ],
+          "button": "Find Accommodation"
+        },
+        {
+          "icon": "/icons/note.svg",
+          "title": "Visa Application Support",
+          "description": "Step-by-step guidance for student visa processing.",
+          "list": [
+            "Document Preparation",
+            "Submission Support",
+            "Follow-up"
+          ],
+          "button": "Apply for Visa"
+        }
+      ]
+    },
+    "eligibility": [
+      {
+        "icon": "BookOpenIcon",
+        "title": "Enrollment",
+        "description": "Must have an offer from an Australian educational institution."
+      },
+      {
+        "icon": "MapPinIcon",
+        "title": "Financial Capacity",
+        "description": "Sufficient funds to cover tuition and living costs."
+      },
+      {
+        "icon": "ShieldCheckIcon",
+        "title": "English Proficiency",
+        "description": "Proof of English language skills through IELTS, PTE, or equivalent."
+      }
+    ],
+    "pointTest": [],
+    "documents": [
+      "Passport copy",
+      "University admission letter",
+      "Proof of financial capacity",
+      "English language test results",
+      "Educational certificates",
+      "Health insurance documents"
+    ]
+  }
+}

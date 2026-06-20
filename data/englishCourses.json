@@ -1,0 +1,363 @@
+{
+  "ielts": {
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "English Coaching",
+          "href": "/english-coaching"
+        },
+        {
+          "label": "IELTS",
+          "href": ""
+        }
+      ],
+      "heading": "IELTS - International English Language Testing System",
+      "colorText": "",
+      "description": "The IELTS exam measures English proficiency for study, work, and migration globally."
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "At the heart of global education and migration, the International English Language Testing System (IELTS) continues to be the benchmark for English-language proficiency for millions of aspirants worldwide. Since its inception in 1989, IELTS has been administered in over 140 countries, across more than 4,000 test centres globally — a testament to its unparalleled accessibility and reliability.",
+          "Globally each year, more than 4 million IELTS tests are taken, making it the world’s most widely used English exam for academic, professional, and migratory purposes. The exam evaluates four core language skills — reading, writing, listening, and speaking — under standardized, secure testing conditions, ensuring that results remain consistent and trusted regardless of where the test is taken.",
+          "Recognition of IELTS results spans continents. Over 12,000 institutions — including top-ranked universities, immigration departments, professional bodies, and employers — accept IELTS scores. This network includes the full gamut of Australian, UK, Canadian, New Zealand universities and educational institutions. As such, IELTS remains the only major English test accepted by all four major immigration authorities requiring English certification."
+        ]
+      },
+      {
+        "title": "Why This Exam Matters",
+        "content": [
+         "IELTS is accepted by over 10,000 institutions in more than 140 countries, including top destinations such as the UK, Australia, Canada, and New Zealand. It serves as a standard requirement not only for university admissions but also for visa applications and professional registrations, making it a globally recognized benchmark for English proficiency. The exam provides dual functionality: demonstrating academic eligibility while also acting as a migration credential, allowing aspirants to avoid multiple separate tests and streamline their international education or career pathway.",
+  
+  "What sets IELTS apart is its use of human-evaluated speaking and writing sections, which are widely regarded by universities, professional bodies, and immigration authorities as more reliable and accurate than automated assessments. A strong IELTS band score can open doors to global mobility, enabling opportunities for higher education, professional employment, and permanent migration. Additionally, preparing for IELTS equips candidates with practical language skills — reading, writing, listening, and speaking — that are directly applicable in academic, professional, and real-world contexts, ensuring they are well-prepared for international experiences."
+        ]
+      },
+      {
+        "title": "Exam Types",
+        "typeCards": [
+          {
+            "subtitle": "IELTS Academic",
+            "icon": "AcademicCapIcon",
+            "content": "Designed for students pursuing higher education in English-speaking countries."
+          },
+          {
+            "subtitle": "IELTS General Training",
+            "icon": "BriefcaseIcon",
+            "content": "Ideal for work, training programs, and migration pathways."
+          },
+          {
+            "subtitle": "IELTS UKVI",
+            "icon": "ShieldCheckIcon",
+            "content": "A secure English test required for UK visa applications."
+          }
+        ]
+      },
+      {
+        "title": "How to Register",
+        "content": [
+          "Register online via the official IELTS portal or at authorised test centres.",
+          "Ensure you have a valid passport and payment method ready during registration.",
+          "Online registration steps: create an account, choose a centre, select a date, and make payment.",
+          "In-person registration steps: collect form, fill details, submit with payment, provide passport for verification."
+        ]
+      },
+      {
+        "title": "Cancellation Fees",
+        "content": [
+          "Cancellations more than 14 days before the test receive a 75% refund.",
+          "Cancellations within 14 days receive 50% refund.",
+          "Cancellations within 2 days receive 25% refund.",
+          "No refund on the test day or after."
+        ]
+      },
+      {
+        "title": "Rescheduling Your Exam",
+        "content": [
+          "Reschedule at least five weeks before the original date.",
+          "New date must be within three months of the original booking.",
+          "An administrative fee is applicable."
+        ]
+      },
+      {
+        "title": "IELTS vs Other Exams",
+        "content": [
+          "IELTS is widely accepted in the UK, Australia, and New Zealand, while TOEFL is more recognised in the US and Canada.",
+          "IELTS preparation is often considered more aligned with real-life communication.",
+          "IELTS offers flexible dates, two formats, and human evaluation for speaking and writing."
+        ]
+      }
+    ]
+  },
+  "toefl": {
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "English Coaching",
+          "href": "/english-coaching"
+        },
+        {
+          "label": "TOEFL",
+          "href": ""
+        }
+      ],
+      "heading": "TOEFL - Test of English as a Foreign Language",
+      "colorText": "",
+      "description": "TOEFL evaluates the English proficiency of non-native speakers to ensure they can succeed in an academic environment where English is the medium of instruction."
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The TOEFL exam is one of the most widely recognized English-language proficiency tests in the world, designed to assess the ability of non-native speakers to understand and use English in academic settings. Administered in over 150 countries through thousands of authorized test centres, TOEFL ensures consistent, reliable, and standardized assessment of reading, writing, listening, and speaking skills.",
+          "TOEFL has a strong reputation among higher education institutions, especially in the United States, Canada, and increasingly in Europe and Asia. The exam can be taken online (TOEFL iBT) or in paper-based format where internet access is limited, making it accessible to a global audience. With millions of tests conducted annually, TOEFL serves as a trusted benchmark for evaluating English-language readiness for university-level studies.",
+          "Scores are accepted by over 10,000 universities, colleges, and scholarship programs worldwide. It provides a robust and measurable way to demonstrate English proficiency for academic admissions, scholarships, and sometimes for professional licensing requirements."
+        ]
+      },
+      {
+        "title": "Why This Exam Matters",
+        "content": [
+          "TOEFL is recognized by universities and institutions around the world as an indicator of academic English readiness. Most institutions in the US, Canada, and some in the UK and Australia require TOEFL scores as part of their admissions process for undergraduate and postgraduate programs.",
+          "A strong TOEFL score provides aspirants with a clear competitive advantage when applying for higher education, scholarships, and academic exchange programs. The test evaluates real-life academic English skills, ensuring that students are prepared for lectures, assignments, research, and group discussions in an English-speaking environment.",
+          "TOEFL uses rigorous scoring standards to ensure fairness and accuracy. All test sections are carefully developed to measure comprehension, language usage, and practical communication skills, giving universities confidence in applicants’ abilities."
+        ]
+      },
+      {
+        "title": "Exam Types",
+        "typeCards": [
+          {
+            "subtitle": "TOEFL iBT",
+            "icon": "ComputerDesktopIcon",
+            "content": "The internet-based TOEFL (iBT) is the most common format and is designed to evaluate all four English-language skills—reading, listening, speaking, and writing—in an academic context. It is widely accepted by universities and colleges worldwide."
+          },
+          {
+            "subtitle": "TOEFL Paper-based Test",
+            "icon": "DocumentTextIcon",
+            "content": "This is available in areas where internet access is limited. The paper-based TOEFL covers reading, writing, and listening sections, while speaking is assessed through structured interviews."
+          }
+        ]
+      },
+      {
+        "title": "How to Register",
+        "content": [
+          "TOEFL registration is conducted online through the official ETS website, where candidates can create an account, select a test centre, choose a preferred date, and make payment using a valid card. It is essential to have a valid passport or government-issued ID ready before beginning the registration process.",
+          "Candidates should carefully review available test dates and locations, as popular centres may have limited availability. Early registration is recommended to secure a preferred slot. Additionally, TOEFL allows for test rescheduling under specific conditions with applicable fees."
+        ]
+      },
+      {
+        "title": "Cancellation and Rescheduling Fees",
+        "content": [
+          "Candidates who cancel more than 14 days before the test date are eligible for a partial refund, typically around 75% of the test fee. Cancellations within 14 days but more than 2 days before the test are eligible for 50% refund, and those within 2 days receive 25%. No refunds are issued on or after the day of the test.",
+          "Rescheduling is permitted if requested at least five weeks before the original date. An administrative fee is applicable, and the new date must be within three months of the original registration."
+        ]
+      },
+      {
+        "title": "TOEFL vs Other Exams",
+        "content": [
+          "TOEFL is highly regarded in North America and emphasizes academic English skills, particularly in listening and writing. In contrast, IELTS is widely accepted in the UK, Australia, and New Zealand and evaluates both academic and general English skills.",
+          "TOEFL is generally computer-based, providing a structured, standardized environment with automated scoring for most sections and human scoring for speaking and writing. Candidates often find TOEFL preparation aligns closely with academic tasks such as reading research articles, composing essays, and participating in academic discussions."
+        ]
+      }
+    ]
+  },
+  "pte": {
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "English Coaching",
+          "href": "/english-coaching"
+        },
+        {
+          "label": "PTE",
+          "href": ""
+        }
+      ],
+      "heading": "PTE - Pearson Test of English",
+      "colorText": "",
+      "description": "PTE is a computer-based English language test recognized globally for academic admissions and professional requirements."
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The Pearson Test of English (PTE) is an international computer-based test designed to evaluate English proficiency in speaking, listening, reading, and writing. It is used by universities, governments, and professional organizations worldwide to assess English-language readiness for study, work, or migration.",
+          "PTE is particularly popular for its fully automated scoring system, which ensures objective results and a faster turnaround time for receiving scores. The test is delivered in authorized centers worldwide, providing candidates with flexibility and convenience.",
+          "The assessment covers practical communication, academic comprehension, and the ability to respond to real-life scenarios, making it highly relevant for students and professionals seeking opportunities abroad."
+        ]
+      },
+      {
+        "title": "Why This Exam Matters",
+        "content": [
+          "PTE scores are accepted by thousands of institutions, including top-ranked universities and immigration authorities. A high PTE score allows aspirants to pursue higher education, apply for professional certifications, or meet visa requirements for migration.",
+          "The exam measures real-world language ability rather than rote knowledge, providing universities and employers confidence that candidates can communicate effectively in English-speaking environments. PTE’s rapid scoring system ensures that results are available quickly, which can accelerate application processes for students and professionals alike."
+        ]
+      },
+      {
+        "title": "Exam Types",
+        "typeCards": [
+          {
+            "subtitle": "PTE Academic",
+            "icon": "AcademicCapIcon",
+            "content": "The PTE Academic test is intended for higher education and professional purposes. It evaluates listening, reading, speaking, and writing skills in a fully computer-based environment."
+          },
+          {
+            "subtitle": "PTE General",
+            "icon": "BriefcaseIcon",
+            "content": "PTE General focuses on practical English language use and is often taken by candidates seeking employment or migration pathways."
+          }
+        ]
+      },
+      {
+        "title": "How to Register",
+        "content": [
+          "PTE registration is completed online via the official Pearson portal. Candidates must select the test type, test center, and available date, and make payment using a valid card.",
+          "It is essential to have valid identification ready and to confirm the registration details carefully, as rescheduling or cancellations are subject to specific policies and fees."
+        ]
+      },
+      {
+        "title": "Cancellation and Rescheduling",
+        "content": [
+          "Cancellations must be made at least a week before the test to receive partial refunds, with fees varying based on timing and test type.",
+          "Rescheduling requests are subject to availability and administrative fees. Candidates should plan ahead to avoid last-minute changes that might affect preparation."
+        ]
+      },
+      {
+        "title": "PTE vs Other Exams",
+        "content": [
+          "Unlike TOEFL and IELTS, PTE is entirely computer-based and uses automated scoring for all sections, providing a highly objective evaluation of English-language proficiency.",
+          "PTE’s focus on real-world communication tasks and rapid reporting of scores makes it a practical choice for students and professionals seeking timely results and clear proof of English proficiency."
+        ]
+      }
+    ]
+  },
+  "sat": {
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "English Coaching",
+          "href": "/english-coaching"
+        },
+        {
+          "label": "SAT",
+          "href": ""
+        }
+      ],
+      "heading": "SAT - Scholastic Assessment Test",
+      "colorText": "",
+      "description": "The SAT is a standardized test widely used for college admissions in the United States, assessing literacy, numeracy, and writing skills."
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The SAT is a globally recognized standardized test primarily used for undergraduate admissions in the United States. It measures critical reading, writing, and mathematics skills to evaluate students’ academic readiness for college-level study.",
+          "Administered by the College Board, the SAT has a long-standing reputation for providing universities with a consistent benchmark to compare students from diverse educational backgrounds. Millions of students take the SAT annually, with scores accepted by over 4,000 colleges and universities worldwide.",
+          "In addition to evaluating core academic skills, the SAT also serves as a gateway for scholarship programs and merit-based awards, making strong performance a key factor in higher education planning."
+        ]
+      },
+      {
+        "title": "Why This Exam Matters",
+        "content": [
+          "SAT scores are a critical component of the college admissions process in the United States. Universities use SAT results to assess applicants’ preparedness for academic challenges, alongside high school GPA, extracurricular activities, and essays.",
+          "A competitive SAT score increases the likelihood of acceptance to top-ranked institutions and can also influence eligibility for merit-based financial aid and scholarships. The exam tests critical reasoning, problem-solving, and analytical skills that are essential for academic success."
+        ]
+      },
+      {
+        "title": "Exam Types",
+        "typeCards": [
+          {
+            "subtitle": "SAT Reasoning Test",
+            "icon": "DocumentTextIcon",
+            "content": "The standard SAT assesses reading, writing, and mathematics skills. It is widely used for college admissions and scholarship applications."
+          },
+          {
+            "subtitle": "SAT Subject Tests",
+            "icon": "AcademicCapIcon",
+            "content": "Optional tests focusing on individual subjects, allowing students to demonstrate expertise in areas like mathematics, science, literature, and foreign languages."
+          }
+        ]
+      },
+      {
+        "title": "How to Register",
+        "content": [
+          "SAT registration is conducted through the official College Board website. Candidates must create an account, select a test date and centre, and pay the registration fee.",
+          "Students should plan registration well in advance due to limited seating at popular test centres and to allow ample time for preparation."
+        ]
+      },
+      {
+        "title": "Cancellation and Rescheduling",
+        "content": [
+          "Cancellations and rescheduling are subject to strict deadlines. Partial refunds may be available if changes are made within a specified period before the test date.",
+          "Students should carefully review the College Board policies to avoid penalties and ensure test-day readiness."
+        ]
+      }
+    ]
+  },
+  "oet": {
+    "hero": {
+      "breadcrumb": [
+        {
+          "label": "English Coaching",
+          "href": "/english-coaching"
+        },
+        {
+          "label": "OET",
+          "href": ""
+        }
+      ],
+      "heading": "OET - Occupational English Test",
+      "colorText": "",
+      "description": "OET evaluates English-language skills in healthcare professions, ensuring candidates can communicate effectively in professional medical environments."
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "content": [
+          "The Occupational English Test (OET) is specifically designed for healthcare professionals including doctors, nurses, dentists, pharmacists, and allied health practitioners. It evaluates the ability to communicate effectively in English in a clinical context.",
+          "The exam covers listening, reading, writing, and speaking, with tasks tailored to healthcare scenarios such as patient consultations, medical documentation, and professional discussions. OET is recognized by regulatory healthcare bodies in countries including Australia, the UK, New Zealand, and Singapore.",
+          "By focusing on real-world healthcare communication, OET ensures that professionals are prepared to deliver safe and effective care while meeting English-language requirements for licensure and employment."
+        ]
+      },
+      {
+        "title": "Why This Exam Matters",
+        "content": [
+          "OET is essential for healthcare professionals seeking to work in English-speaking countries. Its scores are accepted by regulatory authorities, hospitals, and professional boards to ensure that practitioners can communicate with patients, colleagues, and supervisors safely and effectively.",
+          "A strong OET score not only facilitates registration with healthcare regulators but also demonstrates proficiency in profession-specific English, which is critical for delivering high-quality patient care."
+        ]
+      },
+      {
+        "title": "Exam Types",
+        "typeCards": [
+          {
+            "subtitle": "OET for Nursing",
+            "icon": "UserGroupIcon",
+            "content": "Assesses English skills required for nurses, including patient interaction, documentation, and team communication."
+          },
+          {
+            "subtitle": "OET for Medicine",
+            "icon": "UserCircleIcon",
+            "content": "Assesses English proficiency for doctors, including case histories, consultations, and professional reporting."
+          },
+          {
+            "subtitle": "OET for Dentistry",
+            "icon": "ClipboardDocumentCheckIcon",
+            "content": "Evaluates English-language competence for dental professionals in clinical and administrative contexts."
+          }
+        ]
+      },
+      {
+        "title": "How to Register",
+        "content": [
+          "Candidates can register online through the official OET website, select their profession, test centre, and preferred date, and make payment securely.",
+          "It is crucial to have identification documents ready for verification at the time of the exam. Candidates are encouraged to plan registration early to secure preferred dates and centres."
+        ]
+      },
+      {
+        "title": "Cancellation and Rescheduling",
+        "content": [
+          "Cancellations and rescheduling must comply with the OET policies. Partial refunds are available if requests are submitted in advance, while late cancellations may forfeit fees.",
+          "Candidates can reschedule their test within the allowed timeframe by paying applicable administrative fees, ensuring flexibility for unforeseen circumstances."
+        ]
+      }
+    ]
+  }
+}

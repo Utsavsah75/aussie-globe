@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["app/*"],
+      "@/components/*": ["components/*"],
+      "@/sections/*": ["components/sections/*"],
+      "@/data/*": ["data/*"],
+      "@/styles/*": ["app/styles/*"]
+    }
+  },
+  "exclude": ["node_modules", ".next"]
+}

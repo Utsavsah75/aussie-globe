@@ -1,0 +1,27 @@
+[
+  {
+    "icon": "CheckBadgeIcon",
+    "title": "Transparent Progress",
+    "description": "Clear milestones and regular updates."
+  },
+  {
+    "icon": "ShieldCheckIcon",
+    "title": "Secure Transactions",
+    "description": "Your data and payments are fully protected."
+  },
+  {
+    "icon": "CheckBadgeIcon",
+    "title": "Timely Delivery",
+    "description": "Projects are completed on schedule without delays."
+  },
+  {
+    "icon": "CheckBadgeIcon",
+    "title": "Trusted Team",
+    "description": "Experienced professionals dedicated to your success."
+  },
+  {
+    "icon": "CheckBadgeIcon",
+    "title": "Quality Assurance",
+    "description": "High standards maintained at every stage of work."
+  }
+]
